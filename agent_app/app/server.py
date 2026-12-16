@@ -132,12 +132,19 @@ class Handler(BaseHTTPRequestHandler):
 def run(open_browser: bool = True):
     db.init_db()
     config.load()
-    publisher.start_scheduler()
-    srv = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
     url = f"http://127.0.0.1:{PORT}"
+    try:
+        srv = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
+    except OSError:
+        # 이미 서버가 실행 중이면 브라우저만 바로 연다
+        print(f"이미 실행 중입니다: {url}", flush=True)
+        if open_browser:
+            webbrowser.open(url)
+        return
+    publisher.start_scheduler()
     print(f"LAND3 Agent Studio 실행 중: {url}", flush=True)
     if open_browser:
-        threading.Timer(0.8, lambda: webbrowser.open(url)).start()
+        threading.Timer(0.6, lambda: webbrowser.open(url)).start()
     try:
         srv.serve_forever()
     except KeyboardInterrupt:

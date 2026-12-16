@@ -11,7 +11,7 @@ from pathlib import Path
 from . import config, db, media_renderer, pack_sync, prompt_builder, publisher
 
 WEB_DIR = config.APP_ROOT / "web"
-PORT = 8787
+PORT = 8789
 
 
 class Handler(BaseHTTPRequestHandler):

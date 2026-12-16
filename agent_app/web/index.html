@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LAND3 Agent Studio — 동문 공인중개사 자동화</title>
+<style>
+  :root { --bg:#161a1d; --panel:#1f2529; --card:#262d32; --or:#f77235; --tx:#f2f4f5; --mut:#9aa5ad; --line:#343d44; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--tx); font:15px/1.6 "Malgun Gothic",system-ui,sans-serif; }
+  header { background:var(--panel); border-bottom:2px solid var(--or); padding:16px 24px; display:flex; justify-content:space-between; align-items:center; }
+  header h1 { margin:0; font-size:20px; }
+  header span { color:var(--or); font-weight:700; }
+  nav { display:flex; gap:8px; padding:14px 24px; background:var(--panel); border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  nav button { background:var(--card); color:var(--tx); border:1px solid var(--line); padding:10px 18px; border-radius:8px; cursor:pointer; font-weight:700; }
+  nav button.active { background:var(--or); border-color:var(--or); color:#fff; }
+  main { max-width:1100px; margin:24px auto; padding:0 20px 60px; }
+  .tab { display:none; }
+  .tab.active { display:block; }
+  .box { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:20px; margin-bottom:18px; }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  @media (max-width:780px) { .row { grid-template-columns:1fr; } }
+  label { display:block; font-size:13px; color:var(--mut); margin-bottom:6px; }
+  input, select, textarea { width:100%; background:#14181b; color:var(--tx); border:1px solid var(--line); border-radius:8px; padding:10px 12px; font:inherit; }
+  textarea { min-height:150px; resize:vertical; }
+  .btn { background:var(--or); color:#fff; border:none; padding:10px 18px; border-radius:8px; cursor:pointer; font-weight:700; }
+  .btn.sub { background:#323c43; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:10px; display:flex; gap:12px; align-items:flex-start; }
+  .item input[type=checkbox] { width:auto; margin-top:4px; }
+  .badge { display:inline-block; font-size:12px; padding:2px 8px; border-radius:99px; background:#323c43; color:var(--or); font-weight:700; margin-right:6px; }
+  .badge.hot { background:var(--or); color:#fff; }
+  .msg { margin-top:10px; color:#7de2c4; font-weight:700; }
+  .grid-img { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:12px; margin-top:12px; }
+  .grid-img img { width:100%; border-radius:8px; border:1px solid var(--line); }
+</style>
+</head>
+<body>
+<header>
+  <h1><span>LAND3</span> Agent Studio · 동문 공인중개사 100인 자동화</h1>
+  <small id="officeBadge" style="color:var(--mut)"></small>
+</header>
+<nav>
+  <button class="active" onclick="showTab('pack', this)">1. 자료팩 &amp; AI 원고</button>
+  <button onclick="showTab('drafts', this)">2. 카드 · 릴스 제작</button>
+  <button onclick="showTab('sched', this)">3. 5채널 예약 현황</button>
+  <button onclick="showTab('cfg', this)">4. 내 사무소 설정</button>
+</nav>
+<main>
+  <!-- TAB 1 -->
+  <section id="tab-pack" class="tab active">
+    <div class="box">
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px">
+        <button class="btn sub" onclick="loadPack('daily')">일간 자료팩</button>
+        <button class="btn sub" onclick="loadPack('weekly')">주간 자료팩</button>
+        <button class="btn sub" onclick="loadPack('monthly')">월간 자료팩</button>
+        <strong id="packLabel" style="margin-left:auto;color:var(--or)"></strong>
+      </div>
+      <div id="packList"></div>
+      <label style="margin-top:12px">추가 지시사항 (선택)</label>
+      <input id="customNote" placeholder="예: 우리 동네 신혼부부 매수자 관점으로 쉽게 설명해 줘">
+      <div style="margin-top:12px;display:flex;gap:10px">
+        <button class="btn" onclick="makePrompt()">내 유료 AI용 프롬프트 생성 &amp; 복사</button>
+      </div>
+      <div id="promptMsg" class="msg"></div>
+      <textarea id="promptOut" style="margin-top:10px" placeholder="여기에 ChatGPT / Claude / Gemini에 붙여넣을 맞춤 프롬프트가 생성됩니다."></textarea>
+    </div>
+    <div class="box">
+      <h3 style="margin-top:0">AI 응답 붙여넣기 (JSON 전체)</h3>
+      <textarea id="aiPaste" placeholder="ChatGPT · Claude · Gemini가 만들어 준 JSON 결과를 통째로 붙여넣고 [원고 저장]을 누르세요."></textarea>
+      <div style="margin-top:12px">
+        <button class="btn" onclick="saveDraft()">원고 저장 → 카드·릴스 제작으로</button>
+        <span id="saveMsg" class="msg"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2 -->
+  <section id="tab-drafts" class="tab">
+    <div class="box">
+      <h3 style="margin-top:0">저장된 내 원고 목록</h3>
+      <div id="draftList"></div>
+    </div>
+  </section>
+
+  <!-- TAB 3 -->
+  <section id="tab-sched" class="tab">
+    <div class="box">
+      <h3 style="margin-top:0">5채널 연결 상태</h3>
+      <div id="chStatus" style="display:flex;gap:10px;flex-wrap:wrap"></div>
+    </div>
+    <div class="box">
+      <h3 style="margin-top:0">예약 발행 대기열</h3>
+      <div id="schedList"></div>
+    </div>
+  </section>
+
+  <!-- TAB 4 -->
+  <section id="tab-cfg" class="tab">
+    <div class="box">
+      <h3 style="margin-top:0">내 사무소 브랜딩 (카드·릴스·프롬프트에 자동 반영)</h3>
+      <div class="row">
+        <div><label>사무소 상호명</label><input id="c_office"></div>
+        <div><label>중개사 이름</label><input id="c_agent"></div>
+        <div><label>담당 지역 (구/동)</label><input id="c_region" placeholder="예: 관악구 봉천동"></div>
+        <div><label>대표 전화번호</label><input id="c_phone"></div>
+        <div><label>말투 / 톤</label>
+          <select id="c_tone">
+            <option>친근한 동네 상담</option>
+            <option>차분한 전문가 브리핑</option>
+            <option>핵심 요약 실무형</option>
+          </select>
+        </div>
+        <div><label>릴스·쇼츠 목소리</label>
+          <select id="c_voice">
+            <option value="male_expert">남성 전문가 (차분한 톤)</option>
+            <option value="female_host">여성 아나운서 (또렷한 톤)</option>
+            <option value="male_young">남성 청년 (밝은 톤)</option>
+          </select>
+        </div>
+        <div><label>브랜드 포인트 색상</label><input id="c_color" type="color" style="height:44px;padding:4px"></div>
+        <div><label>네이버 블로그 ID</label><input id="c_naver_id" placeholder="예: ktma9028"></div>
+      </div>
+      <div style="margin-top:16px">
+        <button class="btn" onclick="saveCfg()">설정 저장</button>
+        <span id="cfgMsg" class="msg"></span>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+let curPack = {items:[]}, curCfg = {};
+
+function showTab(name, btn) {
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + name).classList.add('active');
+  if (btn) btn.classList.add('active');
+  if (name === 'drafts') loadDrafts();
+  if (name === 'sched') loadSched();
+}
+
+async function api(url, body) {
+  const r = await fetch(url, body ? {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)} : {});
+  const d = await r.json();
+  if (!r.ok) throw new Error(d.error || '요청 오류');
+  return d;
+}
+
+async function loadCfg() {
+  curCfg = await api('/api/config');
+  const p = curCfg.profile;
+  document.getElementById('officeBadge').textContent = `${p.office_name} · ${p.agent_name} (${p.region})`;
+  document.getElementById('c_office').value = p.office_name || '';
+  document.getElementById('c_agent').value = p.agent_name || '';
+  document.getElementById('c_region').value = p.region || '';
+  document.getElementById('c_phone').value = p.phone || '';
+  document.getElementById('c_tone').value = p.tone || '친근한 동네 상담';
+  document.getElementById('c_voice').value = p.voice || 'male_expert';
+  document.getElementById('c_color').value = p.brand_color || '#F77235';
+  document.getElementById('c_naver_id').value = (curCfg.channels?.naver?.blog_id) || '';
+}
+
+async function saveCfg() {
+  curCfg.profile = {
+    ...curCfg.profile,
+    office_name: document.getElementById('c_office').value,
+    agent_name: document.getElementById('c_agent').value,
+    region: document.getElementById('c_region').value,
+    phone: document.getElementById('c_phone').value,
+    tone: document.getElementById('c_tone').value,
+    voice: document.getElementById('c_voice').value,
+    brand_color: document.getElementById('c_color').value,
+  };
+  curCfg.channels.naver.blog_id = document.getElementById('c_naver_id').value;
+  await api('/api/config', curCfg);
+  document.getElementById('cfgMsg').textContent = '저장되었습니다!';
+  loadCfg();
+}
+
+async function loadPack(cycle) {
+  curPack = await api('/api/packs?cycle=' + cycle);
+  document.getElementById('packLabel').textContent = `${curPack.label} (${(curPack.items||[]).length}건)`;
+  const el = document.getElementById('packList');
+  el.innerHTML = (curPack.items || []).map((it, i) => `
+    <div class="item">
+      <input type="checkbox" class="pk-chk" value="${i}" ${i < 2 ? 'checked' : ''}>
+      <div>
+        ${it.region_match ? '<span class="badge hot">내 담당 지역</span>' : ''}
+        <span class="badge">${it.category || '부동산'}</span>
+        <strong>${it.title}</strong>
+        <div style="font-size:13px;color:var(--mut);margin-top:4px">${it.source || ''} · ${it.summary || ''}</div>
+      </div>
+    </div>
+  `).join('');
+}
+
+async function makePrompt() {
+  const idxs = [...document.querySelectorAll('.pk-chk:checked')].map(c => Number(c.value));
+  const items = idxs.map(i => curPack.items[i]).filter(Boolean);
+  if (!items.length) return alert('기사를 1건 이상 선택하세요.');
+  const res = await api('/api/prompt', {cycle: curPack.cycle, items, custom_note: document.getElementById('customNote').value});
+  document.getElementById('promptOut').value = res.prompt;
+  try { await navigator.clipboard.writeText(res.prompt); } catch {}
+  document.getElementById('promptMsg').textContent = '프롬프트가 생성·복사되었습니다! 쓰시는 ChatGPT / Claude / Gemini에 붙여넣으세요.';
+}
+
+async function saveDraft() {
+  try {
+    const raw = document.getElementById('aiPaste').value;
+    const res = await api('/api/drafts', {pack_id: curPack.pack_id, cycle: curPack.cycle, raw_ai_output: raw});
+    document.getElementById('saveMsg').textContent = `저장 완료 (#${res.draft_id})`;
+    document.getElementById('aiPaste').value = '';
+    showTab('drafts', document.querySelectorAll('nav button')[1]);
+  } catch (e) { alert(e.message); }
+}
+
+async function renderMedia(id, btn) {
+  btn.disabled = true; btn.textContent = '생성 중 (약 10초)...';
+  try {
+    const res = await api('/api/render', {draft_id: id, with_reels: true});
+    alert('카드 4장 + 릴스·쇼츠 영상 생성 완료!');
+    loadDrafts();
+  } catch (e) { alert(e.message); }
+  finally { btn.disabled = false; btn.textContent = '카드 + 릴스·쇼츠 생성'; }
+}
+
+async function bookDraft(id) {
+  const dt = prompt('발행 예약 일시를 입력하세요 (예: 2026-12-18 09:30)', '2026-12-18 09:30');
+  if (!dt) return;
+  await api('/api/schedule', {draft_id: id, channels: ['naver','blogger','instagram_feed','instagram_reels','youtube_shorts'], scheduled_at: dt});
+  alert('5채널 예약에 등록되었습니다!');
+}
+
+async function loadDrafts() {
+  const res = await api('/api/drafts');
+  const el = document.getElementById('draftList');
+  if (!res.drafts.length) { el.innerHTML = '<p style="color:var(--mut)">아직 저장된 원고가 없습니다. 1번 탭에서 첫 원고를 만들어 보세요.</p>'; return; }
+  el.innerHTML = res.drafts.map(d => `
+    <div class="box" style="background:var(--card)">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+        <div><span class="badge">${d.cycle}</span><strong>#${d.id} ${d.blog_title}</strong></div>
+        <div style="display:flex;gap:8px">
+          <button class="btn" onclick="renderMedia(${d.id}, this)">카드 + 릴스·쇼츠 생성</button>
+          <button class="btn sub" onclick="bookDraft(${d.id})">5채널 예약</button>
+        </div>
+      </div>
+      ${d.reels_path ? `<div style="margin-top:12px">
+        <video controls style="max-height:340px;border-radius:10px" src="/output/draft_${String(d.id).padStart(3,'0')}/draft_${String(d.id).padStart(3,'0')}_reels.mp4"></video>
+      </div>` : ''}
+    </div>
+  `).join('');
+}
+
+async function loadSched() {
+  const res = await api('/api/schedule');
+  document.getElementById('chStatus').innerHTML = Object.values(res.channels).map(c =>
+    `<span class="badge ${c.ready ? 'hot' : ''}">${c.label}: ${c.ready ? '연결됨' : '미연결'}</span>`
+  ).join('');
+  document.getElementById('schedList').innerHTML = res.items.length
+    ? res.items.map(s => `<div class="item"><span class="badge">${s.channel}</span><strong>${s.blog_title}</strong><span style="margin-left:auto;color:var(--mut)">${s.scheduled_at} (${s.status})</span></div>`).join('')
+    : '<p style="color:var(--mut)">예약된 발행이 없습니다.</p>';
+}
+
+loadCfg().then(() => loadPack('daily'));
+</script>
+</body>
+</html>

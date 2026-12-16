@@ -1,0 +1,155 @@
+{
+  "pack_id": "daily_2026-12-16",
+  "cycle": "daily",
+  "label": "일간 부동산 브리핑 (2026.12.16)",
+  "collected_at": "2026-12-16T18:13:20+09:00",
+  "item_count": 12,
+  "hot_districts": [
+    [
+      "종로구",
+      1
+    ],
+    [
+      "강남구",
+      1
+    ],
+    [
+      "노원구",
+      1
+    ],
+    [
+      "중구",
+      1
+    ]
+  ],
+  "items": [
+    {
+      "id": "125e5d1695",
+      "title": "서울 종로 행촌동 일대 신통기획 확정…최고 23층·1590가구 조성",
+      "source": "매일일보",
+      "published_at": "Wed, 16 Dec 2026 04:33:56 GMT",
+      "summary": "서울 종로 행촌동 일대 신통기획 확정…최고 23층·1590가구 조성 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95VzNYV2NkLTNETEt4aVVGalVXVVpUUXV5RFFqT1RRbmJNOTY0akY3djFiV1hXckNfRWttLXVjMlpLSEwxb08wdkFHSlQ5SV9hOEE5UnNTWXB0Z3NXS1Y1RzN0WVY?oc=5",
+      "districts": [
+        "종로구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "1b4039d3a4",
+      "title": "서울 한양도성 옆 행촌동, 1590가구 단지로 재개발",
+      "source": "한국경제",
+      "published_at": "Wed, 16 Dec 2026 02:15:02 GMT",
+      "summary": "서울 한양도성 옆 행촌동, 1590가구 단지로 재개발 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50OXJ1YVhrM3lJcEN3QkVKZ3gwQ0VFeF9JRTZpUlFxNUxTMjRvME40WHlQOG92UFVlQjd0d0FVVWJlbFNqZ0liUjhZUW5waUROT3I3cGV1Ui0xdw?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "7bb5507b5b",
+      "title": "전국재건축조합, 청와대 앞 \"재초환 폐지\" 요구",
+      "source": "조선일보",
+      "published_at": "Wed, 16 Dec 2026 04:03:29 GMT",
+      "summary": "전국재건축조합, 청와대 앞 \"재초환 폐지\" 요구 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUzJDOXVvdVEwMjBjcC1zOHJjZ2xtLWhsbWY4dVBLU2YtMXdlTmczOEFsNmVkSVZieVRzS0MwRkJxaVA3TG53M0RVXzkwX0RSWjV2M1JrMEQ1eHdMb2tndDMzdldORDZYU1pRSUU5aFdlMnYzQ2gyLUJ1ckoxbXk0ZDdUODVIMWlH?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "000644fae5",
+      "title": "[현장] “새집 지어 놓고 팔아야 할 판”…재건축 조합장들 청와대 앞 빗속 삭발",
+      "source": "에너지경제신문",
+      "published_at": "Wed, 16 Dec 2026 05:50:58 GMT",
+      "summary": "[현장] “새집 지어 놓고 팔아야 할 판”…재건축 조합장들 청와대 앞 빗속 삭발 에너지경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GTlZpa0V0cjIwaEtiTjBPczdDQld1OGJtQWkybmFCZkhDOTd1QTdBVXZsczVJOVk3MUoxRXNOc3h2QVZaTHN4V3RBbmxIemZ3T1Jzc0ZpUUFpNDg?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "6225b17780",
+      "title": "“임대주택 저층에 몰지 마라”···강남 재건축 ‘로열층 전쟁’",
+      "source": "시사저널e",
+      "published_at": "Wed, 16 Dec 2026 08:30:59 GMT",
+      "summary": "“임대주택 저층에 몰지 마라”···강남 재건축 ‘로열층 전쟁’ 시사저널e",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aUXh4QW9scDVWaWFIVlljLS1FaUc5SjNwSk9vcU9YVnZ2Ml9xVDFJNGNCMnUxc0pfaDJ2b01vRzVqM0E5c1ZRYVNtSUJHTGx3MmphdG9OVjlISTBrQk0xV05PX2xiVVdjS2Y0dFVHUlgzQdIBdkFVX3lxTFBZOHdvc0xFZHFuclVLbUFhUWpBVVczVHFSY29peE1vbmJxdF9KeFptWmlBclR4V1Ezb3RzVURBb0N1UkNtZ3N1ZkZZQlQxaC1EVDQ2cmdrZlFMQTZPaFpOQzNjY19HUFpuZGQ3ZHZtdHhfX1ktY2c?oc=5",
+      "districts": [
+        "강남구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "6328c2d8d5",
+      "title": "포스코이앤씨, 도시정비 5조원대 수주···내년 목동 재건축 공략",
+      "source": "폴리뉴스 Polinews",
+      "published_at": "Wed, 16 Dec 2026 08:49:05 GMT",
+      "summary": "포스코이앤씨, 도시정비 5조원대 수주···내년 목동 재건축 공략 폴리뉴스 Polinews",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9icVB2Q0tRMU15b21GNlhMR0k2T25jY013aWpVTHZSVUd0UlRsLS1UZGFNTmNubHJfeGFzeU9ZX0syYktHTXpTbXFvMjRYVjgwSlJ0U2pUNDJpT2ZPUEFFMWlKWXJlUHhOcXRiQ0RB?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "aaf4a1f593",
+      "title": "노원구, 상계주공1단지 재건축 조합설립추진위 승인",
+      "source": "연합뉴스",
+      "published_at": "Wed, 16 Dec 2026 06:37:58 GMT",
+      "summary": "노원구, 상계주공1단지 재건축 조합설립추진위 승인 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pVjA2bzVVNTMxWkFtM1ZTRzE1YlU5UThWWVRzbWxDZXRDUzhpcHN6alpQWUZYTVhWSFlMZkFacWVUR2hLUXlLa3QxZTFKd1RLWTJ6RHdPVEh5eknSAWBBVV95cUxQMERaOFRjc1RPWVRRUTRTekd1RUROTFlIbG50dWpRYlY2NTRfS21BUTZfWk5zX0tzdm03Y3hPV2RkZWwzVGtCLWhPQ3pEWWlnUzhkMk9zOTRrUVoxNjJDcEQ?oc=5",
+      "districts": [
+        "노원구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "9028c8e1d7",
+      "title": "재건축조합원들 청와대 앞 집회…\"초과이익 환수는 재산권 침해\"",
+      "source": "매일경제 마켓",
+      "published_at": "Wed, 16 Dec 2026 04:00:01 GMT",
+      "summary": "재건축조합원들 청와대 앞 집회…\"초과이익 환수는 재산권 침해\" 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zd2lmb3Q4NFk3bURSWVpYX1dReHdvSzdxSFN1eDFQM2ZWc3gtSFdoODFWZ2E0SUdPR1hPUUJOaXV3SVczM1hzZ05BaUhDQVJWd1E?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "a264183c7d",
+      "title": "대통령이 '주택 닥공' 외치면 뭐하나…청와대 국토비서관은 5개월째 공석",
+      "source": "땅집고",
+      "published_at": "Wed, 16 Dec 2026 00:24:44 GMT",
+      "summary": "대통령이 '주택 닥공' 외치면 뭐하나…청와대 국토비서관은 5개월째 공석 땅집고",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JVlNrMm5hQXBhRWNqa2l1RlozYnVUNEs5VlJnZFR0TWFDNkdHbEVvcFIyd2h6VmpjUVpKUnlYNTZCNkY3SGZONWxiUVdtejE5YWNvWTZsQnczZmJIZ1dHREI2cGtvTkZZc3RXeEVtWHZfVnN0VlpHbFlxMjdnX03SAXNBVV95cUxObm5zLXpNSDNyNmFZSm9Uams5OE1ibzlLeFJPamFfTEJUOVpwcFBMb2pYcTMxallaX21QT3N3RzZGeFZ3dEl4Vkt0UG1ndmI4VjhmNHU4ejBraDRLSDFxUmk2UVNoMXZJd1lZTkxiai1yUEVj?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "713aa59982",
+      "title": "김이탁 국토부 1차관 “내년은 전월세 예산…20년 장기 민간임대 도입”",
+      "source": "이투데이",
+      "published_at": "Wed, 16 Dec 2026 07:21:00 GMT",
+      "summary": "김이탁 국토부 1차관 “내년은 전월세 예산…20년 장기 민간임대 도입” 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kNGtVdTNuMGZSWDJxRWd5SEJhX0RVa2NKUW1CMV9VYlJpQXZ1M3JQTzB0d0hxa3o5YzdVSU12M19vZTVDZUlXV2tUb094blVnejBkYw?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "712dfd5d8b",
+      "title": "홍지선 국토교통부 장관, 지역 건설경기 활성화, 건설현장 안전 강화 등을 주요 정책 과제로 제시",
+      "source": "정경시사 FOCUS",
+      "published_at": "Wed, 16 Dec 2026 04:36:59 GMT",
+      "summary": "홍지선 국토교통부 장관, 지역 건설경기 활성화, 건설현장 안전 강화 등을 주요 정책 과제로 제시 정경시사 FOCUS",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4ODVkc0FwRFJheldlVTRpU21jWEkyX21oX21KWm1ic2QzVW9EblNIRU83VnBJVE9qeHktN2hHeUktZktKbjZUOUFXeVJNUF94OGlqOFl1eFRJR1VqWERZbm5oaFdRZkMx?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "45d906a27d",
+      "title": "[아주부동산 PICK] 도로 건설에 80조 푼다… 고속도로 69조 중 66조 지방으로 外",
+      "source": "아주경제",
+      "published_at": "Wed, 16 Dec 2026 08:45:22 GMT",
+      "summary": "[아주부동산 PICK] 도로 건설에 80조 푼다… 고속도로 69조 중 66조 지방으로 外 아주경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1UWJFSUx0YlhnV25iRzRfaDh6dUhTQm9ubEp6bFB1d3AycmU0TmxITnFRM1pQbHlja1BaeTg1ZTgyQjNNeEFCSnRla182RTh6SEFvcDFRU3M1QdIBWEFVX3lxTFBicURqZ0xJU2hHbVQzRmROUzRZY1BsSGRjemlKRVlGU0lNSEc3WWZWUWhoRDlRejZyVWVPU1ZTdG1ZdW9xMEx5VkF4dGt6MmxQOXpka1B0czc?oc=5",
+      "districts": [
+        "중구"
+      ],
+      "category": "정책·세금"
+    }
+  ]
+}

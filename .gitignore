@@ -1,0 +1,23 @@
+# Python / venv
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local user data & secrets (never commit agent credentials)
+agent_app/data/
+agent_app/output/
+*.db
+*.db-shm
+*.db-wal
+config.json
+client_secret*.json
+token*.json
+.env
+
+# Temp / OS
+*.tmp
+*.tmp.mp4
+*.tmp.png
+.DS_Store
+Thumbs.db

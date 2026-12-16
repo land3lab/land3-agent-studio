@@ -1,0 +1,285 @@
+{
+  "pack_id": "monthly_2026-12",
+  "cycle": "monthly",
+  "label": "월간 시장 리포트 (2026년 12월)",
+  "collected_at": "2026-12-16T18:13:20+09:00",
+  "item_count": 25,
+  "hot_districts": [
+    [
+      "영등포구",
+      1
+    ],
+    [
+      "용산구",
+      1
+    ],
+    [
+      "양천구",
+      1
+    ],
+    [
+      "중구",
+      1
+    ]
+  ],
+  "items": [
+    {
+      "id": "11553a1d19",
+      "title": "여의도 넘어 당산·문래·양평까지···영등포 재건축 움직임 확산",
+      "source": "시사저널e",
+      "published_at": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "summary": "여의도 넘어 당산·문래·양평까지···영등포 재건축 움직임 확산 시사저널e",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yWmxXc0lrWTBCVlBUTWtOQzRzYzJPdXFRLTlOdkVwRnJidGFfbkZvLVJlQmFSQnY5Z0hrY3UyTjJJTjY2TWR2Rk1PMTFEQ3lQWHJ2M3lPck5SdzNWU1FYZUZZVFpPdFRWbV9zRjVmbTNmZ9IBdkFVX3lxTE92THhOVjhxZDNXdjRNaDJQQ1J2MkxHbkRHZzhSci1KV3FFODFmeXljZjNZeUh2LS00dVlkZ1Y2MEJQcW43dGJ4ZDNrSDRvRk45VGJ2QjViazJlTkZ0UlhndlI0OW9RcUVMNFZqQWlFRjloN0dDTGc?oc=5",
+      "districts": [
+        "영등포구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "c8c8c1d831",
+      "title": "서울시, 재개발·재건축 구역 지정 3년 앞당겼다",
+      "source": "매일일보",
+      "published_at": "Tue, 15 Dec 2026 01:57:08 GMT",
+      "summary": "서울시, 재개발·재건축 구역 지정 3년 앞당겼다 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40LUFpT1o5ME9idnRmdGpNc3Rhd0kzVVZaQ3dybUY2S09HYkRLZW1hNGtuMlRJdmk3d3lmTHcxSy16cUVoSG1rRzlMQ3UtVFJfOXcxNF9mejVoTHJSYVYtbFZkTDc?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "7d2548f0f6",
+      "title": "재개발·재건축 지역도 3년내 9만가구 이주",
+      "source": "조선일보",
+      "published_at": "Sun, 06 Dec 2026 16:01:45 GMT",
+      "summary": "재개발·재건축 지역도 3년내 9만가구 이주 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLXdZV1JuWkhYSk84YlhVdHJDNERkTmo5dFRxbG5QZXRDRzBTRndZMGw4dVY0azdIdEc4SFgxc0FodDhpcWlyQVRUbVVxbkotdHc3ZjZZdHJwTHhBWUhlS2oyZmhsYmF4bHNhN2NyTHBHcFV0X2lTcnBnR211TWZOWGtnRm84MUpW?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "732f7c39e6",
+      "title": "서울 재개발 토지, 부부 공동명의도 입주권 받는다",
+      "source": "한국경제",
+      "published_at": "Tue, 15 Dec 2026 08:48:28 GMT",
+      "summary": "서울 재개발 토지, 부부 공동명의도 입주권 받는다 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBndkRtcjd6eWVQY2ZhOFVzakFTRnFoWXJuVlVTanNmOGNTZUZ3LTl5S1VsQ1hOMmlBcmMwZnRKZnpVeG9pRnlMVWJLYWZ4MWN6djdLQ1dMSEowZw?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "168912ad79",
+      "title": "李 “재건축-재개발 몰리면 전월세 문제 생겨… 순차 정비를”",
+      "source": "동아일보",
+      "published_at": "Wed, 09 Dec 2026 19:30:00 GMT",
+      "summary": "李 “재건축-재개발 몰리면 전월세 문제 생겨… 순차 정비를” 동아일보",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzdDVWeHVUXzBfakQ0bHJKdFhtSmJrVGpFQ1JSaFhRMXNfN1BEVTJaMmliREJGTmlSdlBsM1J6enBFUzdUWUw3bDkxM25xdEFwMEZEQWJuVC1rZjVFNFRZZ3QwUzIyTDhaN2t1SGxpY2I2N2llX2800gFmQVVfeXFMT1Z5LVY3ajNIb3JUNzQ3YVdxMjVUSjNtSDE3SW1KUHpEcGRqVVlIV1NNczVWMGVwOTltM1ZEaWI2NjdhZFRza3ExRVMxYnVXendvZHVrSHBzZ2tlRUJLQm1LU1drcVhn?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "72efedf323",
+      "title": "서울정비구역 63곳 세입자비율 68%…경실련 \"전셋값에 재정착 난항\"",
+      "source": "연합뉴스",
+      "published_at": "Tue, 08 Dec 2026 03:58:43 GMT",
+      "summary": "서울정비구역 63곳 세입자비율 68%…경실련 \"전셋값에 재정착 난항\" 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XUnR6NzBLalhENk5yMmItakwtZGt1ODd5b25EWmtJaE16Ylc1bWZuOGtmTXFEQmtSLXhEeWFjd3BxWUQxenZFbHhGblFWdDhkS3hWbXRrUzhOTVXSAWBBVV95cUxPSWpZM29mckt6bjFRSG1zWlF6MW4yT3UwemRXZEI1U241Y1VQaGI4bVk3bzU2dnljc3pQN0UzM0JaVHI0ZmFsNjVBVXplNXIyUEhJcEt5SEV6V1ZDalBKcjg?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "494ea94c7b",
+      "title": "재건축·재개발 수주 역대 최대…건설사마다 노린 사업 달랐다",
+      "source": "KPI뉴스",
+      "published_at": "Mon, 07 Dec 2026 08:02:59 GMT",
+      "summary": "재건축·재개발 수주 역대 최대…건설사마다 노린 사업 달랐다 KPI뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDeTJHV2FKdjZfa0xJaUxjQUlfcE04emwwYzBEcUNwd2tHT052cFdGekpHU2FpME1VVHRUYm4yVndaQlNmZldPZDEya3MtcUF5T2ZVd0JISdIBU0FVX3lxTE9FOGo5N3lDQWJlSkdmTndOTjNqRVplZG1Hem1nS1ZWTXU3SmNZclktYVRVUDlfWWFWRk5aTmN0N2Q4YUhjT2lPOGZCZUdLanExb193?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "53a713a735",
+      "title": "[심층분석] 두산건설, 도시정비 수주 6조원 돌파…서울 재개발 시장 공략과 수익성 확보가 과제",
+      "source": "뉴스밸류",
+      "published_at": "Mon, 14 Dec 2026 00:25:00 GMT",
+      "summary": "[심층분석] 두산건설, 도시정비 수주 6조원 돌파…서울 재개발 시장 공략과 수익성 확보가 과제 뉴스밸류",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zdVNmM0R0b3VvQ1luWGl4NWRBNnl0ZTdTbmlrVnljaTRGQjNvemJOMzBzdVk4dFc2NUphYnFjVks3NWxxdG51YkF2YktxMlF2cVJmb2pySEZRWUtGTFBOcGYyU2ZxZ1l5elE?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "711746dfe1",
+      "title": "여의도 삼부아파트 최고 59층 재건축…서울 3곳서 3780세대 공급 추진",
+      "source": "디지털데일리",
+      "published_at": "Sun, 13 Dec 2026 04:09:28 GMT",
+      "summary": "여의도 삼부아파트 최고 59층 재건축…서울 3곳서 3780세대 공급 추진 디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05eklFRG1LNlczMGR5c3F1M01HQks5akFGRlRIV21UNkJSLXhFS3FVVFhaWUhzbEkwM3U1QUh1Smx2MW1EcGstZVJBMWY2RVpOaEE5VkNsV2tfRDhSR1NsbmtHaWc?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "b7c227cf41",
+      "title": "[경직된 틀 깨야 서울 미래 공간 열린다④]오세훈 “이재명 정부, 재개발·재건축조차 기업 이익 추구에 거부감…장기 투자 불가능”",
+      "source": "대한경제",
+      "published_at": "Mon, 14 Dec 2026 02:15:50 GMT",
+      "summary": "[경직된 틀 깨야 서울 미래 공간 열린다④]오세훈 “이재명 정부, 재개발·재건축조차 기업 이익 추구에 거부감…장기 투자 불가능” 대한경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xcnloZ0VhWHZKeVNrYnVGSUdXb1FGYXBPdHduR3NVTXprN0hPSUZVNjRZRV85X0J2Y3BMaElsZ2RVTkdXYXp4ZWIweUFTZ0tacjhveVk1R2lnTEhIZlVJVDFUd21NY25PUFFydk9pMkRCWDQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "ad24d437bb",
+      "title": "서울 재건축·재개발 관계기관 협의 10일로 제한…용산·여의도 등 31만 호 공급 속도전",
+      "source": "미디어써치",
+      "published_at": "Tue, 15 Dec 2026 02:28:33 GMT",
+      "summary": "서울 재건축·재개발 관계기관 협의 10일로 제한…용산·여의도 등 31만 호 공급 속도전 미디어써치",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xbXVidmZOejY1TVFCa3VPYUNkbk92ZFpadVprcFZlOTVnN1BjWTJDUTFpME9QZmN0ZzdpSjdwZk82dFZMUVowcDRXanc1M0FoaEV0WFVVMzhvSXR0NmNraDk0OWxweFdVM2E1aWM2cGQ?oc=5",
+      "districts": [
+        "용산구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "776a6c49d1",
+      "title": "[영상] 대한민국 부동산 시장전망 및 서울수도권 재개발",
+      "source": "매일경제",
+      "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "summary": "[영상] 대한민국 부동산 시장전망 및 서울수도권 재개발 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uRXJhc21zV0xERXJUMEl4MHZXOWxRMVo3OVVTM2ZFMVMtb1JLb0tMN0V0RlAwcFFBWmJMS3VFWGR3V3l2TTBJcV9vckhUM3BTT0lQQw?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "23613fafc4",
+      "title": "두산건설, 천호8구역 재개발 수주…연간 수주액 6조원 돌파 ‘창사 이래 최대’",
+      "source": "기후에너지데이터뱅크",
+      "published_at": "Mon, 14 Dec 2026 05:10:02 GMT",
+      "summary": "두산건설, 천호8구역 재개발 수주…연간 수주액 6조원 돌파 ‘창사 이래 최대’ 기후에너지데이터뱅크",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrZ3NzVkN4RXVKTXh3YTNLZUpZQ3U5S0x6OVpGdVRBWWpWNWg5NDloV1c5c01ENzB6NWExOGhEM0JycFNlVGc3NnlGUTMxQUtfSUZ2NDVoV2dxRXJkanc?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "bde0b0b813",
+      "title": "목동신시가지 재건축 14개 단지...\"6개 단지 '무혈' 입성, 나머지는 '조건' 싸움?\"",
+      "source": "주간한국",
+      "published_at": "Mon, 07 Dec 2026 22:30:00 GMT",
+      "summary": "목동신시가지 재건축 14개 단지...\"6개 단지 '무혈' 입성, 나머지는 '조건' 싸움?\" 주간한국",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zOGdXcWM3NkhRbTdOZE1UZEk5XzBad0dPUWtnUUVEdVRaeVdGRmgzX25Kd0NhWFpUb01zd1ZrdzhjaTVlWjJmYmxjaWRYLUZsYlZVQW1Ta0NPclcwSFlJUDl6RHdBRDBmbHBwbUtuaFbSAXRBVV95cUxOOFNNRnRYUTlka0RSQ3d2LUJNYUZ1c21IaDRzQlZwdUNIUnFhYXVBNVo3bXZIQjFuaFI4NjhzWml0bG8zZV9jM0doLURfSXVlMWlxQ01yQjctZHRyZF9jOTdlemE4RVBpdmFSTmlvem9NU1FwQw?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "c5344d2195",
+      "title": "양천구, 재건축·재개발 속도 높이고 내실 다졌다…서울시 정비사업 종합평가 ‘장려상’",
+      "source": "매일일보",
+      "published_at": "Tue, 08 Dec 2026 01:10:09 GMT",
+      "summary": "양천구, 재건축·재개발 속도 높이고 내실 다졌다…서울시 정비사업 종합평가 ‘장려상’ 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BOU0zT0VRQ0laWkdvVFJWZnVFeWZiZFg3aGRlUzE2ZGZSVE1hWGhINkt2U1A5YlNyMXA1ZFJKNWkxT3dFZktualhHcUQwVmdfSUNiTkw4bWxZQkRkVTZvQ3RLV3I?oc=5",
+      "districts": [
+        "양천구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "2c522a65e8",
+      "title": "내년 수도권 공공주택 5만 6000호 모집…최근 5년 평균의 2배",
+      "source": "대한민국 정책브리핑",
+      "published_at": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "summary": "내년 수도권 공공주택 5만 6000호 모집…최근 5년 평균의 2배 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ya2pYMUFpbUZKa3Z0Y0ZqMVdGdExHRk9ld01kRDlITU1lZFVLS2hSQmNrd2F5LVhpal9PYVNnbGNuS1FqZklrTGg0QzNWajJiQlZTUnZ5RWtjWVFGV2laRlRYTTE2WER1QmxyTg?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "23cc46e82a",
+      "title": "국민의힘, 국토부 '10·15 부동산 대책' 취소 행정소송 패소",
+      "source": "연합뉴스",
+      "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "summary": "국민의힘, 국토부 '10·15 부동산 대책' 취소 행정소송 패소 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRQXRqeUxTV0dWai1wWUlSZEZEV1BYbGNRd2FuZHBaLWlBSTA4U0p0blN5bjdUM1pQUTJucy0zRVNvcEg1Qk03RkVTeGtYeVc1R3lfODdMSDdrWEnSAWBBVV95cUxOY0Z6SFpiQzRSWm9Zdnp6S3JXSmc1OE91UmZhUkNoQ3dlREtzd1FWTUI2cTlvOUVjNGhMYVppSlFJTlFwSXBmamtvaUFzUlg2bXVOYnRoQnd3UGptWGZCSms?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "8f36f71d08",
+      "title": "[Who Is ?] 홍지선 국토교통부 장관",
+      "source": "비즈니스포스트",
+      "published_at": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "summary": "[Who Is ?] 홍지선 국토교통부 장관 비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RdUJfc1EyaTVRdnVkbHRaNHptZnNzUGR5QVU3UlJjaGwzR0hZcmJTMDQ1NXdKZXBuUEpFbTNXV0IzVkszU1BvRTI3MzdyOWx3QmkzUFlpNndMdHZCb2hlWS02TlI1YTJsbWpVdVdjUTFJLVE?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "004135d568",
+      "title": "집값 잡으려 갭투자 막았는데…세입자들까지 '속앓이' [시장톡]",
+      "source": "한국경제",
+      "published_at": "Mon, 14 Dec 2026 21:30:05 GMT",
+      "summary": "집값 잡으려 갭투자 막았는데…세입자들까지 '속앓이' [시장톡] 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IU0FOWDQzZXZwRHdtSUdpWWxQZlAyb3l4QUxLdXFoX3AzTnl0V2JXTUp3SVNuTjlsQ3YyZmJ3U3RVelE0MzVwLVl6NzJybzMxU05kVVQwaDQxdw?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "019097a220",
+      "title": "서울시 \"부동산 현장 절박 요구에도 국토부 기존 입장 되풀이\"",
+      "source": "뉴시스",
+      "published_at": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "summary": "서울시 \"부동산 현장 절박 요구에도 국토부 기존 입장 되풀이\" 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oUlhnLWFyREZ2eV8yVGVqRl9GNHpOaFFxMlBHMXZwT2pQdTExYzMzeVR2YUduVGYyWUszMnlhMXlEc0o2UWFiX3NPNkphZEp1WEZZWUVHZHFZWkRZQzFVUNIBeEFVX3lxTE5QTFd1YVVXX3d3YmpTck5DS2dQV2g0TkNjQnZFYmpPOTJ2REx2Q3FMZmZONXNJTXFRaE02aUFuOTFyeklrX0NOSTlLVkZoeEtoTjdranVPQkZWcURrWl9EVkZrZDZHUW40bEEzQUZuTjhCVllvTWU5RQ?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "43acaddfe2",
+      "title": "김영국 국토부 주택토지실장 “시중 자금, 신규 주택 건설로 유도해야”…PF·주택금융 혁신 강조",
+      "source": "에너지경제신문",
+      "published_at": "Thu, 26 Nov 2026 12:01:13 GMT",
+      "summary": "김영국 국토부 주택토지실장 “시중 자금, 신규 주택 건설로 유도해야”…PF·주택금융 혁신 강조 에너지경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YbFg4VEhsMTdjOVczejJfNC0wWXpHWWhrWTJWVUhnRkJqc0xaUVBXcFc1Q0kwa2UwYnVOUmRaX2ZoVTNwcy1tMW5aZU4wbHE3dnc0eWNxNUp6c0U?oc=5",
+      "districts": [
+        "중구"
+      ],
+      "category": "정책·세금"
+    },
+    {
+      "id": "e806bcff78",
+      "title": "[인사] 국토교통부",
+      "source": "SBS Biz",
+      "published_at": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "summary": "[인사] 국토교통부 SBS Biz",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTUmU2aVBEd0h6UFFRLVgybE9sVEFPeTM5Ym5KN2VpdW9BdjV0bW10YkN1VHp4RWtsV1lBeURTcE82dWhLLVZ2blZyejNFSE42VEgw0gFYQVVfeXFMTlFLbzNfVEU5SEh1VGFVUWVyU0pkNzlGbmpveWRHcE9DU29FYy0xTUVycjVwTWpuM0UzZjFfWWozbTBNUkF4LTd3MUFsbWI2UnFleWZNdVIzbA?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "9c3fed47e6",
+      "title": "서울·경기 12곳 토허구역 1년 연장 유력…전월세 불안 우려",
+      "source": "산경투데이",
+      "published_at": "Mon, 14 Dec 2026 00:31:21 GMT",
+      "summary": "서울·경기 12곳 토허구역 1년 연장 유력…전월세 불안 우려 산경투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UajNoN1RlUWFlOGlqN1MwTHA3VFZJVHhucHlXbzZQNkhEU2tuaHdfdkhUbzd1QkhQbnJOc1hqVktkSVVRenZ4OXY0VzJIdXFoUnl0aEtfNnBfalZza05YdDFKdjl6UGRtb2I3Z0tKT2zSAXRBVV95cUxOWU1pdEc3TGJFNmw0NEtmbFZpLUdqY0JHaU1pUGhsWTRVODJ6ajkwX0lTYUEtWE5zQ1U2M1UySldsM1FhcTh0Q1NidUg2MWtXQkVROUNuQk5wUFY5VG9ialFmb19pNnhoN0JiMzc5YkVjTTdUOQ?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "e9d202a20f",
+      "title": "벼랑 끝 지역 주택시장 살릴 ‘특단 정책’ 하루가 급하다",
+      "source": "부산일보",
+      "published_at": "Sun, 29 Nov 2026 08:00:00 GMT",
+      "summary": "벼랑 끝 지역 주택시장 살릴 ‘특단 정책’ 하루가 급하다 부산일보",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CWmRfODJyUzhtdDBxRGxUOUgzMFFBNXlhWHFZOUU3UVotbkxRSWJRcWhKNzRGOUMwdnl5SzJ1YklhX3VxQ0l5WGF5UUVYWWpxZUMtRTlycDlfUE9wTWJmTTNHY1NITHZTbGtSZFFKbUszdzYtOUxLbg?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "a072ad7982",
+      "title": "[2026 브릿지 부동산 포럼] “수도권 수요 분산이 근본적 집값 대책”…국토·건설산업 대전환 필요",
+      "source": "브릿지경제",
+      "published_at": "Mon, 30 Nov 2026 06:16:00 GMT",
+      "summary": "[2026 브릿지 부동산 포럼] “수도권 수요 분산이 근본적 집값 대책”…국토·건설산업 대전환 필요 브릿지경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsNjZ5RWxmZlFmQmVXaHZNOUxkNFdEWHBnal95cTJXRF95VjA5TFhROWp3Yl94bWlnN1FlNzB6QllsbGplU0NrQWpobU8xNEI2enZLelozTVNxdw?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    }
+  ]
+}

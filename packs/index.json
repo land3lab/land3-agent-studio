@@ -1,0 +1,55 @@
+{
+  "latest": {
+    "daily": {
+      "pack_id": "daily_2026-12-16",
+      "cycle": "daily",
+      "label": "일간 부동산 브리핑 (2026.12.16)",
+      "file": "daily_2026-12-16.json",
+      "collected_at": "2026-12-16T18:13:20+09:00",
+      "item_count": 12
+    },
+    "weekly": {
+      "pack_id": "weekly_2026-W51",
+      "cycle": "weekly",
+      "label": "주간 부동산 요약 (2026년 51주차)",
+      "file": "weekly_2026-W51.json",
+      "collected_at": "2026-12-16T18:13:20+09:00",
+      "item_count": 20
+    },
+    "monthly": {
+      "pack_id": "monthly_2026-12",
+      "cycle": "monthly",
+      "label": "월간 시장 리포트 (2026년 12월)",
+      "file": "monthly_2026-12.json",
+      "collected_at": "2026-12-16T18:13:20+09:00",
+      "item_count": 25
+    }
+  },
+  "packs": [
+    {
+      "pack_id": "daily_2026-12-16",
+      "cycle": "daily",
+      "label": "일간 부동산 브리핑 (2026.12.16)",
+      "file": "daily_2026-12-16.json",
+      "collected_at": "2026-12-16T18:13:20+09:00",
+      "item_count": 12
+    },
+    {
+      "pack_id": "weekly_2026-W51",
+      "cycle": "weekly",
+      "label": "주간 부동산 요약 (2026년 51주차)",
+      "file": "weekly_2026-W51.json",
+      "collected_at": "2026-12-16T18:13:20+09:00",
+      "item_count": 20
+    },
+    {
+      "pack_id": "monthly_2026-12",
+      "cycle": "monthly",
+      "label": "월간 시장 리포트 (2026년 12월)",
+      "file": "monthly_2026-12.json",
+      "collected_at": "2026-12-16T18:13:20+09:00",
+      "item_count": 25
+    }
+  ],
+  "updated_at": "2026-12-16T18:13:26+09:00"
+}

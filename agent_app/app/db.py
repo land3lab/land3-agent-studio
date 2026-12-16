@@ -134,3 +134,29 @@ def list_schedule(limit: int = 100):
             (limit,),
         ).fetchall()
         return [dict(r) for r in rows]
+
+
+def get_schedule_item(sched_id: int):
+    init_db()
+    with connect() as conn:
+        r = conn.execute("SELECT * FROM schedule WHERE id=?", (sched_id,)).fetchone()
+        return dict(r) if r else None
+
+
+def get_due_schedule():
+    init_db()
+    ts = now_str()
+    with connect() as conn:
+        rows = conn.execute(
+            "SELECT * FROM schedule WHERE status='scheduled' AND scheduled_at <= ? ORDER BY scheduled_at ASC, id ASC",
+            (ts,),
+        ).fetchall()
+        return [dict(r) for r in rows]
+
+
+def mark_schedule(sched_id: int, status: str, result_url: str = "", error: str = ""):
+    with connect() as conn:
+        conn.execute(
+            "UPDATE schedule SET status=?, result_url=?, error=?, updated_at=? WHERE id=?",
+            (status, result_url, error[:300], now_str(), sched_id),
+        )

@@ -121,6 +121,9 @@ class Handler(BaseHTTPRequestHandler):
                     body.get("scheduled_at", ""),
                 )
                 return self._send_json({"ok": True, **res})
+            if p == "/api/publish-now":
+                res = publisher.execute_schedule_item(int(body["schedule_id"]))
+                return self._send_json({"ok": res.get("status") == "done", **res})
             self.send_error(404)
         except Exception as exc:
             self._send_json({"error": str(exc)}, 400)
@@ -129,6 +132,7 @@ class Handler(BaseHTTPRequestHandler):
 def run(open_browser: bool = True):
     db.init_db()
     config.load()
+    publisher.start_scheduler()
     srv = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
     url = f"http://127.0.0.1:{PORT}"
     print(f"LAND3 Agent Studio 실행 중: {url}", flush=True)

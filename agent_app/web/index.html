@@ -120,6 +120,15 @@
         <div><label>브랜드 포인트 색상</label><input id="c_color" type="color" style="height:44px;padding:4px"></div>
         <div><label>네이버 블로그 ID</label><input id="c_naver_id" placeholder="예: ktma9028"></div>
       </div>
+      <h4 style="margin:22px 0 10px;color:var(--or)">5채널 API 연결 (선택 — 연결한 채널만 자동 발행)</h4>
+      <div class="row">
+        <div><label>구글 블로거 Blog ID</label><input id="c_blog_id" placeholder="예: 3263901008112426760"></div>
+        <div><label>Vercel 미디어 호스팅 토큰 (인스타/블로거용)</label><input id="c_vercel_tok" type="password" placeholder="Vercel Token"></div>
+        <div><label>인스타그램 User ID</label><input id="c_ig_uid" placeholder="예: 178414..."></div>
+        <div><label>인스타그램 Access Token</label><input id="c_ig_tok" type="password" placeholder="Instagram Graph Token"></div>
+        <div><label>구글 블로거 OAuth JSON</label><textarea id="c_blog_oauth" style="min-height:70px" placeholder='{"token":...}'></textarea></div>
+        <div><label>유튜브 쇼츠 OAuth JSON</label><textarea id="c_yt_oauth" style="min-height:70px" placeholder='{"token":...}'></textarea></div>
+      </div>
       <div style="margin-top:16px">
         <button class="btn" onclick="saveCfg()">설정 저장</button>
         <span id="cfgMsg" class="msg"></span>
@@ -158,6 +167,12 @@ async function loadCfg() {
   document.getElementById('c_voice').value = p.voice || 'male_expert';
   document.getElementById('c_color').value = p.brand_color || '#F77235';
   document.getElementById('c_naver_id').value = (curCfg.channels?.naver?.blog_id) || '';
+  document.getElementById('c_blog_id').value = (curCfg.channels?.blogger?.blog_id) || '';
+  document.getElementById('c_blog_oauth').value = (curCfg.channels?.blogger?.oauth_json) || '';
+  document.getElementById('c_ig_uid').value = (curCfg.channels?.instagram?.user_id) || '';
+  document.getElementById('c_ig_tok').value = (curCfg.channels?.instagram?.access_token) || '';
+  document.getElementById('c_yt_oauth').value = (curCfg.channels?.youtube?.oauth_json) || '';
+  document.getElementById('c_vercel_tok').value = (curCfg.channels?.media_host?.vercel_token) || '';
 }
 
 async function saveCfg() {
@@ -172,6 +187,12 @@ async function saveCfg() {
     brand_color: document.getElementById('c_color').value,
   };
   curCfg.channels.naver.blog_id = document.getElementById('c_naver_id').value;
+  curCfg.channels.blogger.blog_id = document.getElementById('c_blog_id').value;
+  curCfg.channels.blogger.oauth_json = document.getElementById('c_blog_oauth').value;
+  curCfg.channels.instagram.user_id = document.getElementById('c_ig_uid').value;
+  curCfg.channels.instagram.access_token = document.getElementById('c_ig_tok').value;
+  curCfg.channels.youtube.oauth_json = document.getElementById('c_yt_oauth').value;
+  curCfg.channels.media_host.vercel_token = document.getElementById('c_vercel_tok').value;
   await api('/api/config', curCfg);
   document.getElementById('cfgMsg').textContent = '저장되었습니다!';
   loadCfg();
@@ -251,13 +272,23 @@ async function loadDrafts() {
   `).join('');
 }
 
+async function publishNow(id, btn) {
+  btn.disabled = true; btn.textContent = '발행 중...';
+  try {
+    const res = await api('/api/publish-now', {schedule_id: id});
+    alert(res.ok ? '발행 완료: ' + (res.result_url || '') : '발행 실패: ' + (res.error || ''));
+    loadSched();
+  } catch (e) { alert(e.message); }
+  finally { btn.disabled = false; btn.textContent = '지금 발행'; }
+}
+
 async function loadSched() {
   const res = await api('/api/schedule');
   document.getElementById('chStatus').innerHTML = Object.values(res.channels).map(c =>
     `<span class="badge ${c.ready ? 'hot' : ''}">${c.label}: ${c.ready ? '연결됨' : '미연결'}</span>`
   ).join('');
   document.getElementById('schedList').innerHTML = res.items.length
-    ? res.items.map(s => `<div class="item"><span class="badge">${s.channel}</span><strong>${s.blog_title}</strong><span style="margin-left:auto;color:var(--mut)">${s.scheduled_at} (${s.status})</span></div>`).join('')
+    ? res.items.map(s => `<div class="item" style="align-items:center"><span class="badge">${s.channel}</span><div><strong>${s.blog_title}</strong><div style="font-size:12px;color:var(--mut)">${s.scheduled_at} · ${s.status}${s.error ? ' (' + s.error + ')' : ''}${s.result_url ? ' · ' + s.result_url : ''}</div></div><button class="btn sub" style="margin-left:auto" onclick="publishNow(${s.id}, this)">지금 발행</button></div>`).join('')
     : '<p style="color:var(--mut)">예약된 발행이 없습니다.</p>';
 }
 

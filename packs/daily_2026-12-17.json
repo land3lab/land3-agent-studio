@@ -1,0 +1,143 @@
+{
+  "pack_id": "daily_2026-12-17",
+  "cycle": "daily",
+  "label": "일간 부동산 브리핑 (2026.12.17)",
+  "collected_at": "2026-12-17T11:05:04+09:00",
+  "item_count": 12,
+  "hot_districts": [
+    [
+      "중구",
+      1
+    ],
+    [
+      "도봉구",
+      1
+    ]
+  ],
+  "items": [
+    {
+      "id": "326484a67b",
+      "title": "\"세계유산 되면 재개발 어쩌라고\"…서울 중구, 등재 철회 요구",
+      "source": "이데일리",
+      "published_at": "Wed, 16 Dec 2026 23:21:33 GMT",
+      "summary": "\"세계유산 되면 재개발 어쩌라고\"…서울 중구, 등재 철회 요구 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbWdYeUE1OERmcjQ1S1l4alNYYi1FTFF6RndTMUVnS2t2azRrMTRSS3I5QUo3bzZKMERLYlBKcllWaGxZZ3RGd2xiU2hMUEh5bmJYWVZqdEdzc2NOTzB3T2U2RmsxUjc4ZW1pYWNxZGVZVkhERkNNcHVBUnJlTU14aw?oc=5",
+      "districts": [
+        "중구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "c18c7a9886",
+      "title": "[단독] 서울시, 재개발·재건축 ‘세대구분형’ 용적률 기준 완화",
+      "source": "메트로신문",
+      "published_at": "Wed, 16 Dec 2026 22:02:27 GMT",
+      "summary": "[단독] 서울시, 재개발·재건축 ‘세대구분형’ 용적률 기준 완화 메트로신문",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBueHlEVkRUVjR3T2pUSTVScFdCSFhRdlNZc2xzUkRDS0N2MmdBbHhtQnBvQ3NXWmZvRFdzYkJBbHA3MThDWXdBRFcwRU1oNEljdWFuOGtBSl9td3JDZWoyXw?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "15a08c1ab9",
+      "title": "자양7구역, 한강변 1,065세대 단지로 재건축",
+      "source": "한국주택경제신문",
+      "published_at": "Thu, 17 Dec 2026 01:28:16 GMT",
+      "summary": "자양7구역, 한강변 1,065세대 단지로 재건축 한국주택경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkMWJ3TXRLc1Q5YWFzcG91dXRnRTE3eFBTNTlqS3pTQnNJMDNtVUxNOEY3eVJ2Q21CcmlOLU1WZElld2tMdjdySzA1aVREaXdVaG5ZRmJmYWJ4OS0zencwT1lEZWNBZ0NE?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "73607a1742",
+      "title": "자양7구역, 최고 45층·1,065세대 한강변 단지로 재건축…‘외로움 없는 서울’ 모델 첫선",
+      "source": "미디어써치",
+      "published_at": "Thu, 17 Dec 2026 01:08:11 GMT",
+      "summary": "자양7구역, 최고 45층·1,065세대 한강변 단지로 재건축…‘외로움 없는 서울’ 모델 첫선 미디어써치",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yWjdzZTJfdWJuRzd2MGVxSVl4UzFaczJDOWk1QWt2RGJLckNFc1JZVk56TjBOd05heC00dmhsbFhEcjJoSjJ4RU93OTM5YTdiaDZyalo4SHNzeGwwdFREOEVwNkpPVnAzd2RLQm80clQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "4daf0e2544",
+      "title": "\"재초환 폐지하라\" 들고일어난 전국 재건축 조합",
+      "source": "조선일보",
+      "published_at": "Wed, 16 Dec 2026 15:42:00 GMT",
+      "summary": "\"재초환 폐지하라\" 들고일어난 전국 재건축 조합 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWi1zRVBzdkliSm9pX2tQSXVsVzUyUUV5TlpUaFd2QTRJQW1JMTJsUFlaNjA4TEFTdmlEYTNWaHhyTXhaS0lvdUU0SzNZV0NMaG91ZUtaZ2psWU5IXzZPQWYyNkctVGNtX1ZicHdEbVE5YW9hbFJRWHlfNGFucjYyajI0MFFnNDRB?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "a2cedc8e73",
+      "title": "\"월세 끊기면 생계는\"…재개발 무산 사당21구역 가보니[르포]",
+      "source": "뉴시스",
+      "published_at": "Wed, 16 Dec 2026 22:00:00 GMT",
+      "summary": "\"월세 끊기면 생계는\"…재개발 무산 사당21구역 가보니[르포] 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EazZlQUFRTE5EdXp6T2ptOTdaWHVPRGxFZ0pmWWRoNVVRYTM4LUFxR2FDQnEtQnZmZFUycWJXTDRnTmIwTk5JRnF0VnBzbXZ5U0lTOHlDNi1VNUhPY3FwRzJUeG9CdEtfdGhrdEdvX3VISmpLN1ptVNIBeEFVX3lxTE9EazZlQUFRTE5EdXp6T2ptOTdaWHVPRGxFZ0pmWWRoNVVRYTM4LUFxR2FDQnEtQnZmZFUycWJXTDRnTmIwTk5JRnF0VnBzbXZ5U0lTOHlDNi1VNUhPY3FwRzJUeG9CdEtfdGhrdEdvX3VISmpLN1ptVA?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "1dc0c08019",
+      "title": "쪽방서 ‘해든집’으로 1년… 서울시, 내몰림 없는 재개발",
+      "source": "천지일보",
+      "published_at": "Thu, 17 Dec 2026 01:29:42 GMT",
+      "summary": "쪽방서 ‘해든집’으로 1년… 서울시, 내몰림 없는 재개발 천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUQktHOTdOQlAzZHRUSzN0TkllTU84bU1BVUJqTWRtZTFGQzFXNDZmMnFIdzQ4UWVfOFpqQkYtNHJwd1U4Y0M5TVIwbDk2QXZkWEJ2bUgxT1U3MTdIdmdaeXNKVlU3NEE0TlE?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "973924d16b",
+      "title": "도봉구, 쌍문5구역 재개발 본궤도…최고 35층·1,087세대",
+      "source": "뉴스파이어",
+      "published_at": "Wed, 16 Dec 2026 21:37:48 GMT",
+      "summary": "도봉구, 쌍문5구역 재개발 본궤도…최고 35층·1,087세대 뉴스파이어",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nXzJxay1WRDB6bXYzVURrVTlCSTJGT2FKcHdaX2dMRDhXeEhLaGhjRlhRQWNQdVlMVmRFQ0FHMVprRDNEc0RKVFdseW52N0Q3MGM3bk0tNU9MY0FieUZmbTFGVUJDNDA2SEw1bERlcw?oc=5",
+      "districts": [
+        "도봉구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "5bb5b4e90d",
+      "title": "한국주택학회, 미래 주택정책 방향 모색…18일 하반기 학술대회 개최",
+      "source": "BBS불교방송",
+      "published_at": "Thu, 17 Dec 2026 00:53:39 GMT",
+      "summary": "한국주택학회, 미래 주택정책 방향 모색…18일 하반기 학술대회 개최 BBS불교방송",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85LWN3STc1aVN0NVNTQlVxbDNUd2JSZW9lejBVbWZQX2Z0MUw0VmdmUGMtdUNWX2dHZmdOODZXWGUwSWpSTTBkZ25VM2lNcXFpeUIzdHZ2VEVHOVVZMElMaVBJUjNaczVnVEZV?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "323e2feb74",
+      "title": "한국주택학회, 고령화·기후위기·AI 시대 주택정책 방향 모색",
+      "source": "뉴스핌",
+      "published_at": "Thu, 17 Dec 2026 00:10:00 GMT",
+      "summary": "한국주택학회, 고령화·기후위기·AI 시대 주택정책 방향 모색 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sdlM1dnRWM01CQXhJRjNtc3h1TVlQQ2NRNFctZDhONjMwOXhpWjBQVlVqQ2g3RDhNVmFmTDlodmtCZl84NmtfUGo4UU9TZUJNRlBuakdLNDRiclA2?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "9d7bc94b35",
+      "title": "국가간선도로망 8,426㎞로 확대…지방권 고속도로 투자 본격화",
+      "source": "https://www.thedailyeconomy.kr/",
+      "published_at": "Thu, 17 Dec 2026 00:25:35 GMT",
+      "summary": "국가간선도로망 8,426㎞로 확대…지방권 고속도로 투자 본격화 https://www.thedailyeconomy.kr/",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZOHZtVVYxMTBnQW10dXFmVkVqNVotYmJMY1B3dW92X1VxLXVyMEJCUm1HNDFnWUJHN1FaTDNVbHBZZVpSamlHZTJEaURFQ05DajlVbnNkbHEzRWFudU5wMllaV0hYb3kzR25XcHJlRUg?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "a264183c7d",
+      "title": "대통령이 '주택 닥공' 외치면 뭐하나…청와대 국토비서관은 5개월째 공석",
+      "source": "땅집고",
+      "published_at": "Wed, 16 Dec 2026 00:24:44 GMT",
+      "summary": "대통령이 '주택 닥공' 외치면 뭐하나…청와대 국토비서관은 5개월째 공석 땅집고",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JVlNrMm5hQXBhRWNqa2l1RlozYnVUNEs5VlJnZFR0TWFDNkdHbEVvcFIyd2h6VmpjUVpKUnlYNTZCNkY3SGZONWxiUVdtejE5YWNvWTZsQnczZmJIZ1dHREI2cGtvTkZZc3RXeEVtWHZfVnN0VlpHbFlxMjdnX03SAXNBVV95cUxObm5zLXpNSDNyNmFZSm9Uams5OE1ibzlLeFJPamFfTEJUOVpwcFBMb2pYcTMxallaX21QT3N3RzZGeFZ3dEl4Vkt0UG1ndmI4VjhmNHU4ejBraDRLSDFxUmk2UVNoMXZJd1lZTkxiai1yUEVj?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    }
+  ]
+}

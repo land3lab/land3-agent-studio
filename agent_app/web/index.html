@@ -21,9 +21,16 @@
   .row { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
   @media (max-width:780px) { .row { grid-template-columns:1fr; } }
   label { display:block; font-size:13px; color:var(--mut); margin-bottom:6px; }
-  .hint-link { float:right; font-size:12px; color:#ff9e6d; text-decoration:none; font-weight:700; }
+  .hint-link { float:right; font-size:12px; color:#ff9e6d; text-decoration:none; font-weight:700; cursor:pointer; background:none; border:none; padding:0; }
   .hint-link:hover { text-decoration:underline; }
   .field-hint { font-size:12px; color:var(--mut); margin-top:4px; line-height:1.45; }
+  .modal-bg { display:none; position:fixed; inset:0; background:rgba(0,0,0,.72); z-index:999; align-items:center; justify-content:center; padding:18px; }
+  .modal-bg.open { display:flex; }
+  .modal-box { background:var(--panel); border:1px solid var(--or); border-radius:14px; max-width:560px; width:100%; padding:22px 24px; max-height:85vh; overflow:auto; }
+  .modal-box h3 { margin:0 0 12px; color:var(--or); font-size:18px; }
+  .modal-box ol { padding-left:20px; margin:8px 0 14px; line-height:1.75; font-size:14px; }
+  .modal-box li { margin-bottom:6px; }
+  .modal-box code { background:#14181b; padding:2px 6px; border-radius:4px; color:#ffd1b8; font-size:13px; }
   input, select, textarea { width:100%; background:#14181b; color:var(--tx); border:1px solid var(--line); border-radius:8px; padding:10px 12px; font:inherit; }
   textarea { min-height:150px; resize:vertical; }
   .btn { background:var(--or); color:#fff; border:none; padding:10px 18px; border-radius:8px; cursor:pointer; font-weight:700; }
@@ -127,7 +134,7 @@
         </div>
         <div><label>브랜드 포인트 색상</label><input id="c_color" type="color" style="height:44px;padding:4px"></div>
         <div>
-          <label>네이버 블로그 ID <a class="hint-link" href="https://blog.naver.com" target="_blank">내 블로그 열기 ↗</a></label>
+          <label>네이버 블로그 ID <button type="button" class="hint-link" onclick="openGuide('naver')">발급·확인 방법 ?</button></label>
           <input id="c_naver_id" placeholder="예: ktma9028">
           <div class="field-hint">별도 키 불필요 · blog.naver.com/<b>내아이디</b> 뒤 영어만 입력</div>
         </div>
@@ -142,9 +149,9 @@
           </select>
         </div>
         <div>
-          <label>AI API 키 <a class="hint-link" href="https://aistudio.google.com/apikey" target="_blank">Gemini ↗</a><a class="hint-link" style="margin-right:8px" href="https://platform.openai.com/api-keys" target="_blank">OpenAI ↗</a><a class="hint-link" style="margin-right:8px" href="https://console.anthropic.com/settings/keys" target="_blank">Claude ↗</a></label>
+          <label>AI API 키 <button type="button" class="hint-link" onclick="openGuide('ai')">발급 방법 ?</button></label>
           <input id="c_ai_key" type="password" placeholder="AIza... 또는 sk-...">
-          <div class="field-hint">비워두면 0원 복붙 모드 · Gemini는 구글 로그인 후 Create API key 무료 발급</div>
+          <div class="field-hint">비워두면 0원 복붙 모드 · Gemini는 구글 로그인만으로 무료 발급</div>
         </div>
         <div><label>매일 자동 생성 시각</label><input id="c_ai_time" placeholder="08:00"></div>
         <div><label>자동 예약 발행 시각</label><input id="c_ai_pub_time" placeholder="09:30"></div>
@@ -157,34 +164,34 @@
       <h4 style="margin:22px 0 10px;color:var(--or)">5채널 API 연결 (선택 — 연결한 채널만 자동 발행)</h4>
       <div class="row">
         <div>
-          <label>구글 블로거 Blog ID <a class="hint-link" href="https://www.blogger.com" target="_blank">Blogger 열기 ↗</a></label>
+          <label>구글 블로거 Blog ID <button type="button" class="hint-link" onclick="openGuide('blog_id')">확인 방법 ?</button></label>
           <input id="c_blog_id" placeholder="예: 3263901008112426760">
           <div class="field-hint">blogger.com 관리 화면 주소창의 .../posts/<b>숫자19자리</b></div>
         </div>
         <div>
-          <label>Vercel 미디어 호스팅 토큰 <a class="hint-link" href="https://vercel.com/account/tokens" target="_blank">무료 발급 ↗</a></label>
+          <label>Vercel 미디어 호스팅 토큰 <button type="button" class="hint-link" onclick="openGuide('vercel')">발급 방법 ?</button></label>
           <input id="c_vercel_tok" type="password" placeholder="Vercel Token">
-          <div class="field-hint">인스타·블로거 이미지/영상 공개 URL용 · Create Token 클릭</div>
+          <div class="field-hint">인스타·블로거 이미지/영상 공개 URL용 (무료)</div>
         </div>
         <div>
-          <label>인스타그램 User ID <a class="hint-link" href="https://developers.facebook.com/apps/" target="_blank">Meta 개발자 ↗</a></label>
+          <label>인스타그램 User ID <button type="button" class="hint-link" onclick="openGuide('insta')">발급 방법 ?</button></label>
           <input id="c_ig_uid" placeholder="예: 178414...">
-          <div class="field-hint">프로페셔널 계정 전환 후 Meta 앱 → Instagram API에서 확인</div>
+          <div class="field-hint">프로페셔널 계정 전환 후 Meta 앱에서 확인</div>
         </div>
         <div>
-          <label>인스타그램 Access Token <a class="hint-link" href="https://developers.facebook.com/apps/" target="_blank">토큰 발급 ↗</a></label>
+          <label>인스타그램 Access Token <button type="button" class="hint-link" onclick="openGuide('insta')">발급 방법 ?</button></label>
           <input id="c_ig_tok" type="password" placeholder="Instagram Graph Token">
-          <div class="field-hint">Meta 앱 → Instagram API with Instagram Login → Generate Token</div>
+          <div class="field-hint">Meta 개발자 센터 → Instagram Login API 토큰</div>
         </div>
         <div>
-          <label>구글 블로거 OAuth JSON <a class="hint-link" href="https://console.cloud.google.com/apis/library/blogger.googleapis.com" target="_blank">Blogger API ↗</a></label>
+          <label>구글 블로거 OAuth JSON <button type="button" class="hint-link" onclick="openGuide('google_oauth')">발급 방법 ?</button></label>
           <textarea id="c_blog_oauth" style="min-height:70px" placeholder='{"token":...}'></textarea>
-          <div class="field-hint">Google Cloud에서 Blogger API v3 사용 → OAuth 사용자 인증 JSON 붙여넣기</div>
+          <div class="field-hint">Google Cloud Blogger API v3 사용자 인증 JSON</div>
         </div>
         <div>
-          <label>유튜브 쇼츠 OAuth JSON <a class="hint-link" href="https://console.cloud.google.com/apis/library/youtube.googleapis.com" target="_blank">YouTube API ↗</a></label>
+          <label>유튜브 쇼츠 OAuth JSON <button type="button" class="hint-link" onclick="openGuide('google_oauth')">발급 방법 ?</button></label>
           <textarea id="c_yt_oauth" style="min-height:70px" placeholder='{"token":...}'></textarea>
-          <div class="field-hint">Google Cloud에서 YouTube Data API v3 사용 → OAuth 사용자 인증 JSON 붙여넣기</div>
+          <div class="field-hint">Google Cloud YouTube Data API v3 사용자 인증 JSON</div>
         </div>
       </div>
       <div style="margin-top:16px">
@@ -194,7 +201,58 @@
     </div>
   </section>
 </main>
+<div id="guideModal" class="modal-bg" onclick="if(event.target===this)closeGuide()">
+  <div class="modal-box">
+    <h3 id="gmTitle">발급 방법 안내</h3>
+    <div id="gmBody"></div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:14px">
+      <a id="gmLink" class="btn" href="#" target="_blank" style="text-decoration:none">발급 페이지 열기 ↗</a>
+      <button type="button" class="btn sub" onclick="closeGuide()">닫기</button>
+    </div>
+  </div>
+</div>
 <script>
+const GUIDES = {
+  naver: {
+    title: '네이버 블로그 ID 확인 방법',
+    url: 'https://blog.naver.com',
+    html: '<ol><li>네이버에 로그인한 뒤 <b>내 블로그</b>로 이동합니다.</li><li>브라우저 주소창의 <code>https://blog.naver.com/<b>내아이디</b></code>에서 맨 뒤 영어(숫자) 아이디만 복사해 붙여넣습니다.</li><li>별도 API 키는 필요 없으며, 첫 자동발행 시 열리는 Edge 브라우저에서 네이버 로그인 1회만 해두면 됩니다.</li></ol>'
+  },
+  ai: {
+    title: 'AI API 키 발급 방법 (Gemini 무료 추천)',
+    url: 'https://aistudio.google.com/apikey',
+    html: '<p style="margin:0 0 8px;color:#ffd1b8"><strong>※ 무료로 시작하려면 Google Gemini를 추천합니다!</strong></p><ol><li><a href="https://aistudio.google.com/apikey" target="_blank" style="color:#ff9e6d">Google AI Studio</a>에 본인 구글 계정으로 로그인합니다.</li><li>우측 상단 <b>Create API key</b> 버튼을 클릭합니다.</li><li>생성된 <code>AIza...</code>로 시작하는 키를 복사해 <b>AI API 키</b> 칸에 붙여넣고 저장합니다.</li><li>(OpenAI는 <a href="https://platform.openai.com/api-keys" target="_blank" style="color:#ff9e6d">platform.openai.com/api-keys</a>, Claude는 <a href="https://console.anthropic.com/settings/keys" target="_blank" style="color:#ff9e6d">console.anthropic.com/settings/keys</a>에서 동일하게 발급)</li></ol>'
+  },
+  blog_id: {
+    title: '구글 블로거 Blog ID 확인 방법',
+    url: 'https://www.blogger.com',
+    html: '<ol><li><a href="https://www.blogger.com" target="_blank" style="color:#ff9e6d">blogger.com</a>에 로그인해 내 블로그 관리 화면으로 들어갑니다.</li><li>브라우저 주소창을 보면 <code>https://www.blogger.com/blog/posts/<b>3263901008112426760</b></code>처럼 19자리 숫자가 보입니다.</li><li>그 <b>19자리 숫자</b>만 복사해서 붙여넣으면 됩니다.</li></ol>'
+  },
+  vercel: {
+    title: 'Vercel 미디어 호스팅 토큰 발급 방법 (무료)',
+    url: 'https://vercel.com/account/tokens',
+    html: '<p style="margin:0 0 8px;color:#cfd8df">인스타그램 API는 PC 파일을 직접 받지 않고 인터넷 공개 주소(URL)만 받기 때문에 무료 Vercel 호스팅을 사용합니다.</p><ol><li><a href="https://vercel.com/account/tokens" target="_blank" style="color:#ff9e6d">vercel.com/account/tokens</a>에서 무료 계정(Hobby)으로 로그인합니다.</li><li>Token Name에 <code>land3</code> 입력 → Scope 선택 → Expiration은 <code>No Expiration</code> 또는 1년 선택 후 <b>Create</b>를 누릅니다.</li><li>화면에 한 번만 표시되는 토큰 문자열을 복사해 붙여넣고 저장하세요.</li></ol>'
+  },
+  insta: {
+    title: '인스타그램 User ID & Access Token 발급 방법',
+    url: 'https://developers.facebook.com/apps/',
+    html: '<ol><li>먼저 스마트폰 인스타 앱 → 설정 → 계정 유형에서 <b>프로페셔널(비즈니스 또는 크리에이터) 계정</b>으로 전환합니다.</li><li><a href="https://developers.facebook.com/apps/" target="_blank" style="color:#ff9e6d">Meta 개발자 센터</a>에서 <b>앱 만들기</b> → 유형: 기타/비즈니스 선택 후 앱을 생성합니다.</li><li>앱 대시보드에서 <b>Instagram API with Instagram Login</b> 제품을 추가합니다.</li><li><b>API 설정 → 토큰 생성(Generate Token)</b>을 눌러 본인 인스타 계정 로그인 후 권한을 허용합니다.</li><li>생성된 <b>User ID(숫자)</b>와 <b>Access Token</b>을 각각 복사해 붙여넣습니다.</li></ol>'
+  },
+  google_oauth: {
+    title: '구글 블로거 · 유튜브 OAuth JSON 발급 방법',
+    url: 'https://console.cloud.google.com/apis/library',
+    html: '<ol><li><a href="https://console.cloud.google.com/apis/library" target="_blank" style="color:#ff9e6d">Google Cloud Console</a>에서 새 프로젝트(예: <code>land3-my-blog</code>)를 만듭니다.</li><li><b>API 및 서비스 → 라이브러리</b>에서 <b>Blogger API v3</b>와 <b>YouTube Data API v3</b>를 검색해 각각 <b>사용(Enable)</b>을 누릅니다.</li><li><b>OAuth 동의 화면</b> → 외부(External) 선택 → <b>테스트 사용자</b>에 본인 Gmail 주소를 추가합니다.</li><li><b>사용자 인증 정보 → OAuth 클라이언트 ID 만들기</b>(유형: 데스크톱 앱) → JSON 다운로드 후 1회 인증을 거쳐 얻은 <code>{"token":..., "refresh_token":..., "client_id":..., "client_secret":...}</code> JSON을 붙여넣습니다.</li><li><em>팁:</em> 동문 파일럿 그룹에서는 운영자가 미리 만들어 둔 테스트 앱에 Gmail만 등록하면 1~3단계를 건너뛸 수 있습니다.</li></ol>'
+  }
+};
+function openGuide(key) {
+  const g = GUIDES[key]; if (!g) return;
+  document.getElementById('gmTitle').textContent = g.title;
+  document.getElementById('gmBody').innerHTML = g.html;
+  document.getElementById('gmLink').href = g.url;
+  document.getElementById('guideModal').classList.add('open');
+}
+function closeGuide() { document.getElementById('guideModal').classList.remove('open'); }
+
 let curPack = {items:[]}, curCfg = {};
 
 function showTab(name, btn) {

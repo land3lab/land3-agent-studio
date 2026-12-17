@@ -25,6 +25,14 @@ DEFAULT_CONFIG = {
         "source_mode": "auto",
         "remote_base": "https://raw.githubusercontent.com/land3lab/land3-agent-studio/main/packs",
     },
+    "ai": {
+        "provider": "gemini",
+        "api_key": "",
+        "model": "",
+        "auto_daily": False,
+        "auto_time": "08:00",
+        "publish_time": "09:30",
+    },
     "channels": {
         "naver": {"enabled": True, "blog_id": "", "category": "부동산 브리핑"},
         "blogger": {"enabled": False, "blog_id": "", "oauth_json": ""},

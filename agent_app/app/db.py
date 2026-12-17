@@ -112,6 +112,13 @@ def get_draft(draft_id: int):
         return d
 
 
+def has_draft_for_pack(pack_id: str) -> bool:
+    init_db()
+    with connect() as conn:
+        r = conn.execute("SELECT 1 FROM drafts WHERE pack_id=? LIMIT 1", (pack_id,)).fetchone()
+        return r is not None
+
+
 def add_schedule(draft_id: int, channels: list[str], scheduled_at: str):
     init_db()
     ts = now_str()

@@ -8,7 +8,7 @@ import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-from . import config, db, media_renderer, pack_sync, prompt_builder, publisher
+from . import ai_client, config, db, media_renderer, pack_sync, prompt_builder, publisher
 
 WEB_DIR = config.APP_ROOT / "web"
 PORT = 8789
@@ -124,6 +124,26 @@ class Handler(BaseHTTPRequestHandler):
             if p == "/api/publish-now":
                 res = publisher.execute_schedule_item(int(body["schedule_id"]))
                 return self._send_json({"ok": res.get("status") == "done", **res})
+            if p == "/api/ai-generate":
+                cfg = config.load()
+                prompt = prompt_builder.build_prompt(
+                    cfg["profile"],
+                    body.get("cycle", "daily"),
+                    body.get("items") or [],
+                    body.get("custom_note", ""),
+                )
+                raw = ai_client.generate_with_api(prompt, cfg.get("ai") or {})
+                parsed_ai = prompt_builder.parse_ai_output(raw)
+                draft_id = db.create_draft(
+                    body.get("pack_id", "auto"),
+                    body.get("cycle", "daily"),
+                    parsed_ai["blog_title"],
+                    parsed_ai,
+                )
+                return self._send_json({"ok": True, "draft_id": draft_id, "draft": db.get_draft(draft_id)})
+            if p == "/api/auto-run-now":
+                res = ai_client.run_auto_pipeline(body.get("cycle", "daily"), force=bool(body.get("force", True)))
+                return self._send_json(res)
             self.send_error(404)
         except Exception as exc:
             self._send_json({"error": str(exc)}, 400)

@@ -295,8 +295,19 @@ def execute_schedule_item(sched_id: int) -> dict:
 
 
 def _scheduler_loop():
+    from datetime import datetime
+    from . import ai_client
+
     while True:
         try:
+            # 1) 완전 자동 AI 모드가 켜져 있으면 매일 지정 시각 이후 새 일간 팩을 자동 처리
+            cfg = config.load()
+            ai_cfg = cfg.get("ai") or {}
+            if ai_cfg.get("auto_daily") and (ai_cfg.get("api_key") or "").strip():
+                now_hm = datetime.now(db.KST).strftime("%H:%M")
+                if now_hm >= (ai_cfg.get("auto_time") or "08:00"):
+                    ai_client.run_auto_pipeline("daily", force=False)
+            # 2) 예약 시각이 도래한 5채널 발행 실행
             for item in db.get_due_schedule():
                 execute_schedule_item(item["id"])
         except Exception:

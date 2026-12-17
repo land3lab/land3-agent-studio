@@ -58,8 +58,9 @@
       <div id="packList"></div>
       <label style="margin-top:12px">추가 지시사항 (선택)</label>
       <input id="customNote" placeholder="예: 우리 동네 신혼부부 매수자 관점으로 쉽게 설명해 줘">
-      <div style="margin-top:12px;display:flex;gap:10px">
-        <button class="btn" onclick="makePrompt()">내 유료 AI용 프롬프트 생성 &amp; 복사</button>
+      <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+        <button class="btn" onclick="makePrompt()">내 유료 AI용 프롬프트 생성 &amp; 복사 (0원)</button>
+        <button class="btn sub" onclick="aiAutoGenerate(this)">API 키로 원고 바로 자동 생성</button>
       </div>
       <div id="promptMsg" class="msg"></div>
       <textarea id="promptOut" style="margin-top:10px" placeholder="여기에 ChatGPT / Claude / Gemini에 붙여넣을 맞춤 프롬프트가 생성됩니다."></textarea>
@@ -120,6 +121,24 @@
         <div><label>브랜드 포인트 색상</label><input id="c_color" type="color" style="height:44px;padding:4px"></div>
         <div><label>네이버 블로그 ID</label><input id="c_naver_id" placeholder="예: ktma9028"></div>
       </div>
+      <h4 style="margin:22px 0 10px;color:var(--or)">완전 자동 AI 모드 (선택 — API 키 입력 시 매일 원고·카드·릴스·발행 100% 자동)</h4>
+      <div class="row">
+        <div><label>AI 제공사</label>
+          <select id="c_ai_provider">
+            <option value="gemini">Google Gemini (무료 티어 지원 · 추천)</option>
+            <option value="openai">OpenAI (GPT-4o-mini)</option>
+            <option value="anthropic">Anthropic (Claude)</option>
+          </select>
+        </div>
+        <div><label>AI API 키 (비워두면 기존 0원 복붙 모드 사용)</label><input id="c_ai_key" type="password" placeholder="AIza... 또는 sk-..."></div>
+        <div><label>매일 자동 생성 시각</label><input id="c_ai_time" placeholder="08:00"></div>
+        <div><label>자동 예약 발행 시각</label><input id="c_ai_pub_time" placeholder="09:30"></div>
+      </div>
+      <label style="margin-top:10px;display:flex;align-items:center;gap:8px;cursor:pointer">
+        <input id="c_ai_auto" type="checkbox" style="width:auto">
+        <span>매일 새 자료팩이 오면 원고 → 카드·릴스 → 연결된 채널 예약까지 100% 자동 실행</span>
+      </label>
+
       <h4 style="margin:22px 0 10px;color:var(--or)">5채널 API 연결 (선택 — 연결한 채널만 자동 발행)</h4>
       <div class="row">
         <div><label>구글 블로거 Blog ID</label><input id="c_blog_id" placeholder="예: 3263901008112426760"></div>
@@ -173,6 +192,11 @@ async function loadCfg() {
   document.getElementById('c_ig_tok').value = (curCfg.channels?.instagram?.access_token) || '';
   document.getElementById('c_yt_oauth').value = (curCfg.channels?.youtube?.oauth_json) || '';
   document.getElementById('c_vercel_tok').value = (curCfg.channels?.media_host?.vercel_token) || '';
+  document.getElementById('c_ai_provider').value = (curCfg.ai?.provider) || 'gemini';
+  document.getElementById('c_ai_key').value = (curCfg.ai?.api_key) || '';
+  document.getElementById('c_ai_time').value = (curCfg.ai?.auto_time) || '08:00';
+  document.getElementById('c_ai_pub_time').value = (curCfg.ai?.publish_time) || '09:30';
+  document.getElementById('c_ai_auto').checked = !!(curCfg.ai?.auto_daily);
 }
 
 async function saveCfg() {
@@ -193,6 +217,14 @@ async function saveCfg() {
   curCfg.channels.instagram.access_token = document.getElementById('c_ig_tok').value;
   curCfg.channels.youtube.oauth_json = document.getElementById('c_yt_oauth').value;
   curCfg.channels.media_host.vercel_token = document.getElementById('c_vercel_tok').value;
+  curCfg.ai = {
+    ...(curCfg.ai || {}),
+    provider: document.getElementById('c_ai_provider').value,
+    api_key: document.getElementById('c_ai_key').value,
+    auto_time: document.getElementById('c_ai_time').value || '08:00',
+    publish_time: document.getElementById('c_ai_pub_time').value || '09:30',
+    auto_daily: document.getElementById('c_ai_auto').checked,
+  };
   await api('/api/config', curCfg);
   document.getElementById('cfgMsg').textContent = '저장되었습니다!';
   loadCfg();
@@ -223,6 +255,19 @@ async function makePrompt() {
   document.getElementById('promptOut').value = res.prompt;
   try { await navigator.clipboard.writeText(res.prompt); } catch {}
   document.getElementById('promptMsg').textContent = '프롬프트가 생성·복사되었습니다! 쓰시는 ChatGPT / Claude / Gemini에 붙여넣으세요.';
+}
+
+async function aiAutoGenerate(btn) {
+  const idxs = [...document.querySelectorAll('.pk-chk:checked')].map(c => Number(c.value));
+  const items = idxs.map(i => curPack.items[i]).filter(Boolean);
+  if (!items.length) return alert('기사를 1건 이상 선택하세요.');
+  btn.disabled = true; btn.textContent = 'AI 원고 생성 중...';
+  try {
+    const res = await api('/api/ai-generate', {pack_id: curPack.pack_id, cycle: curPack.cycle, items, custom_note: document.getElementById('customNote').value});
+    alert('AI 원고 자동 생성 완료! (#' + res.draft_id + ')');
+    showTab('drafts', document.querySelectorAll('nav button')[1]);
+  } catch (e) { alert(e.message); }
+  finally { btn.disabled = false; btn.textContent = 'API 키로 원고 바로 자동 생성'; }
 }
 
 async function saveDraft() {

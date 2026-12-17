@@ -167,3 +167,28 @@ def mark_schedule(sched_id: int, status: str, result_url: str = "", error: str =
             "UPDATE schedule SET status=?, result_url=?, error=?, updated_at=? WHERE id=?",
             (status, result_url, error[:300], now_str(), sched_id),
         )
+
+
+def delete_schedule(sched_id: int):
+    init_db()
+    with connect() as conn:
+        conn.execute("DELETE FROM schedule WHERE id=?", (sched_id,))
+
+
+def clear_all_schedule():
+    init_db()
+    with connect() as conn:
+        conn.execute("DELETE FROM schedule WHERE status != 'done'")
+
+
+def delete_draft(draft_id: int):
+    import shutil
+    init_db()
+    d = get_draft(draft_id)
+    with connect() as conn:
+        conn.execute("DELETE FROM schedule WHERE draft_id=?", (draft_id,))
+        conn.execute("DELETE FROM drafts WHERE id=?", (draft_id,))
+    if d and d.get("media_dir"):
+        p = Path(d["media_dir"])
+        if p.is_dir() and str(p.resolve()).startswith(str(config.OUTPUT_DIR.resolve())):
+            shutil.rmtree(p, ignore_errors=True)

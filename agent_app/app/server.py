@@ -144,6 +144,15 @@ class Handler(BaseHTTPRequestHandler):
             if p == "/api/auto-run-now":
                 res = ai_client.run_auto_pipeline(body.get("cycle", "daily"), force=bool(body.get("force", True)))
                 return self._send_json(res)
+            if p == "/api/drafts/delete":
+                db.delete_draft(int(body["draft_id"]))
+                return self._send_json({"ok": True})
+            if p == "/api/schedule/delete":
+                db.delete_schedule(int(body["schedule_id"]))
+                return self._send_json({"ok": True})
+            if p == "/api/schedule/clear":
+                db.clear_all_schedule()
+                return self._send_json({"ok": True})
             self.send_error(404)
         except Exception as exc:
             self._send_json({"error": str(exc)}, 400)

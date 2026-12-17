@@ -156,6 +156,37 @@
         <button class="btn" onclick="saveCfg()">설정 저장</button>
         <span id="cfgMsg" class="msg"></span>
       </div>
+
+      <details style="margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px">
+        <summary style="cursor:pointer;font-weight:700;color:var(--or)">🔑 각종 API 키 · 토큰 · ID 어디서 받나요? (초간단 발급 안내 보기)</summary>
+        <div style="margin-top:14px;font-size:13.5px;line-height:1.75;color:#d6dde2">
+          <p style="margin:0 0 10px"><strong>※ 처음에는 아무 키도 안 넣어도 됩니다!</strong> (0원 복붙 모드 + 카드·릴스 파일 생성은 키 없이 바로 작동합니다.)</p>
+          <p style="margin:10px 0 4px"><strong style="color:#fff">1. AI API 키 (완전 자동 모드 쓸 때만)</strong></p>
+          <ul style="margin:0 0 10px;padding-left:20px">
+            <li><strong>Google Gemini (무료 티어 추천)</strong>: <a href="https://aistudio.google.com/apikey" target="_blank" style="color:#ff9e6d">aistudio.google.com/apikey</a> 접속 → 구글 로그인 → <em>Create API key</em> 클릭 후 복사</li>
+            <li><strong>OpenAI (ChatGPT)</strong>: <a href="https://platform.openai.com/api-keys" target="_blank" style="color:#ff9e6d">platform.openai.com/api-keys</a> → <em>Create new secret key</em></li>
+            <li><strong>Anthropic (Claude)</strong>: <a href="https://console.anthropic.com/settings/keys" target="_blank" style="color:#ff9e6d">console.anthropic.com/settings/keys</a> → <em>Create Key</em></li>
+          </ul>
+          <p style="margin:10px 0 4px"><strong style="color:#fff">2. 네이버 블로그 ID</strong></p>
+          <ul style="margin:0 0 10px;padding-left:20px">
+            <li>별도 API 키 불필요! 본인 블로그 주소 <code>https://blog.naver.com/<b>내아이디</b></code>에서 맨 뒤 영어 아이디만 입력하면 됩니다.</li>
+          </ul>
+          <p style="margin:10px 0 4px"><strong style="color:#fff">3. Vercel 미디어 호스팅 토큰 (인스타 피드·릴스·블로거 이미지용 · 무료)</strong></p>
+          <ul style="margin:0 0 10px;padding-left:20px">
+            <li><a href="https://vercel.com/account/tokens" target="_blank" style="color:#ff9e6d">vercel.com/account/tokens</a> 접속 → 무료 가입/로그인 → <em>Create Token</em> → 발급된 토큰 복사</li>
+          </ul>
+          <p style="margin:10px 0 4px"><strong style="color:#fff">4. 인스타그램 User ID &amp; Access Token</strong></p>
+          <ul style="margin:0 0 10px;padding-left:20px">
+            <li>먼저 인스타 앱에서 계정을 <strong>프로페셔널(비즈니스/크리에이터)</strong> 계정으로 전환합니다.</li>
+            <li><a href="https://developers.facebook.com/apps/" target="_blank" style="color:#ff9e6d">Meta 개발자 센터</a>에서 앱 생성 → <em>Instagram API with Instagram Login</em> 추가 → 토큰 생성 시 나오는 <code>User ID</code>와 <code>Access Token</code> 복사</li>
+          </ul>
+          <p style="margin:10px 0 4px"><strong style="color:#fff">5. 구글 블로거 Blog ID &amp; OAuth JSON / 유튜브 쇼츠 OAuth JSON</strong></p>
+          <ul style="margin:0;padding-left:20px">
+            <li><strong>블로거 Blog ID</strong>: <a href="https://www.blogger.com" target="_blank" style="color:#ff9e6d">blogger.com</a> 관리 화면 주소창의 <code>.../blog/posts/<b>숫자19자리</b></code>가 Blog ID입니다.</li>
+            <li><strong>구글 OAuth JSON (블로거·유튜브 공용)</strong>: <a href="https://console.cloud.google.com/apis/library" target="_blank" style="color:#ff9e6d">Google Cloud Console</a>에서 <em>Blogger API v3</em> · <em>YouTube Data API v3</em> 사용 설정 → <em>OAuth 동의 화면</em>에 본인 Gmail을 테스트 사용자로 추가 → <em>사용자 인증 정보</em>에서 OAuth 클라이언트 발급 (또는 운영자가 발급한 동문 테스트용 앱으로 1회 인증)</li>
+          </ul>
+        </div>
+      </details>
     </div>
   </section>
 </main>

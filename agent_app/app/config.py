@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """중개사별 로컬 설정 관리 (agent_app/data/config.json)."""
 import json
+import re
 from copy import deepcopy
 from pathlib import Path
 
@@ -70,9 +71,26 @@ def load() -> dict:
         return deepcopy(DEFAULT_CONFIG)
 
 
+def _normalize(cfg: dict) -> dict:
+    ch = cfg.get("channels") or {}
+    # 블로거 주소를 통째로 붙여넣어도 19자리 숫자 Blog ID만 자동 추출
+    bid = str((ch.get("blogger") or {}).get("blog_id") or "").strip()
+    if bid and not bid.isdigit():
+        m = re.search(r"/(\d{10,25})\b", bid) or re.search(r"\b(\d{15,25})\b", bid)
+        if m:
+            ch["blogger"]["blog_id"] = m.group(1)
+    # 네이버 블로그 주소를 통째로 붙여넣어도 아이디만 자동 추출
+    nid = str((ch.get("naver") or {}).get("blog_id") or "").strip()
+    if "blog.naver.com/" in nid:
+        m = re.search(r"blog\.naver\.com/([A-Za-z0-9_-]+)", nid)
+        if m:
+            ch["naver"]["blog_id"] = m.group(1)
+    return cfg
+
+
 def save(cfg: dict) -> dict:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
-    merged = _deep_merge(DEFAULT_CONFIG, cfg)
+    merged = _normalize(_deep_merge(DEFAULT_CONFIG, cfg))
     tmp = CONFIG_PATH.with_suffix(".json.tmp")
     tmp.write_text(json.dumps(merged, ensure_ascii=False, indent=2), encoding="utf-8")
     tmp.replace(CONFIG_PATH)

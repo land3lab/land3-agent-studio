@@ -1,0 +1,139 @@
+{
+  "pack_id": "daily_2026-12-18",
+  "cycle": "daily",
+  "label": "일간 부동산 브리핑 (2026.12.18)",
+  "collected_at": "2026-12-18T10:15:51+09:00",
+  "item_count": 12,
+  "hot_districts": [
+    [
+      "중구",
+      2
+    ]
+  ],
+  "items": [
+    {
+      "id": "a94698d2fc",
+      "title": "목동 이어서 상계·창동 재건축 시동…서울 동북권 정비사업 활기",
+      "source": "글로벌이코노믹",
+      "published_at": "Fri, 18 Dec 2026 01:03:48 GMT",
+      "summary": "목동 이어서 상계·창동 재건축 시동…서울 동북권 정비사업 활기 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV0gwNFVIek1SOUxucnIwU0t1NHpSOEMycmZTajdjXzlvQ3dxNXdacnctTTBqVXlQSkRTaDhHUHVuRkhtRGRqanVOSXlvNUYwYVAwS1RNR2NaZEV0TWdKVnVhVVl0dHI1czM0VTJ0OTBwVHl2OGI2N21McXFuX2lPcHZDRQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "b46b5e45ea",
+      "title": "장위15구역, 최고 36층 아파트 3,311세대로 재개발",
+      "source": "한국주택경제신문",
+      "published_at": "Fri, 18 Dec 2026 01:00:14 GMT",
+      "summary": "장위15구역, 최고 36층 아파트 3,311세대로 재개발 한국주택경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yWTVXcW9TUlZ0OWNBSllSLURDOGNUcXVXM1pUdFBmWFFzWWUxWHBSdjlJZTdTWGp2cTRWX2FRdUFpVE5jZlFfbUVPbmFpcHdBSEpiRXgzRmNJb0tXMDc2VWd2bUh0YTlT?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "4fad11c8b3",
+      "title": "목동 8단지·10단지 재건축 서울시 통합심의 넘었다…6천여 가구 건립",
+      "source": "뉴스핌",
+      "published_at": "Fri, 18 Dec 2026 01:00:00 GMT",
+      "summary": "목동 8단지·10단지 재건축 서울시 통합심의 넘었다…6천여 가구 건립 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DMmlVUy1FSE5oa1FJR2FVdHEtWlBzdU1kVF9RTFpOMmIycWdFcEY3c0FOUzZrNVBEVWp3aWFqQkZyc29YazZ4S3hBQV9DNFJFLTAyUWxqUDRiNlgt?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "8f204219d8",
+      "title": "서울 신촌역 인근에 최고 49층 497가구 공급…재개발 통합심의 통과",
+      "source": "파이낸셜뉴스",
+      "published_at": "Fri, 18 Dec 2026 01:00:00 GMT",
+      "summary": "서울 신촌역 인근에 최고 49층 497가구 공급…재개발 통합심의 통과 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBELVc3QkpmeGZISjRIY3I4SEpCenQ3T0tMV3lfVGNrXzlvWjdfUjNaY3FqM2ttbks0SThHOTJoalV3MTd3N05aeGFzaHI5T3VPZDJvaDJzZlpBdw?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "4807f2f490",
+      "title": "서울 무교동 노후 빌딩 재개발…지상 25층 업무시설 들어선다",
+      "source": "뉴스1",
+      "published_at": "Fri, 18 Dec 2026 01:00:00 GMT",
+      "summary": "서울 무교동 노후 빌딩 재개발…지상 25층 업무시설 들어선다 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iUWsydzR5V1ZFYkFidWZRNkxuVGZXVDdxSUhVeWFtc2NGTHRYR2ZEemhvc3pQN2o0dFZDaWlzNEVtelMxTUthdlI0NlBxQUt5MDhmczdvbmJlT2M?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "c58dbc3c16",
+      "title": "[기획] 공공재개발 띄운 정부…서울시와는 ‘대립각’",
+      "source": "매일일보",
+      "published_at": "Thu, 17 Dec 2026 06:04:10 GMT",
+      "summary": "[기획] 공공재개발 띄운 정부…서울시와는 ‘대립각’ 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MTHozbE9qVUpPdDkyWTZzZG9GelhaQ1libTZjbWlQQmFkZXZQQnVNSC1NZTRZbTREOVRuaENEaGZvZkdELTRTTGhYcWd4WGRoMFg5NUNEbW1sU0ZxR2RFbkNNWW8?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "95bee135e9",
+      "title": "국내 최대 압구정3구역 재건축 통합심의 통과…5229가구 조성",
+      "source": "아시아경제",
+      "published_at": "Fri, 18 Dec 2026 01:00:00 GMT",
+      "summary": "국내 최대 압구정3구역 재건축 통합심의 통과…5229가구 조성 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vM1EydEU2d2lsUlBZQUFEcHE3YVh1REhtOWhGYTRjUS1tZ2NveG5IU1ExcHprb200dVEySnU3Zl9iNDBTMWhDUC1ENDJjWnFKdDhpcFppU3ZOVzQ3VmVGNg?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "b87be0e66c",
+      "title": "서울 노후 주거지 재개발 속도…공공기여·이주 대책이 관건",
+      "source": "매일경제 마켓",
+      "published_at": "Thu, 17 Dec 2026 07:59:42 GMT",
+      "summary": "서울 노후 주거지 재개발 속도…공공기여·이주 대책이 관건 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92YTFGOXNYMWRTai12OWN1MWxDZThBOFFIR0dKTWlIUUJ0TW1EUE53czJZdEhuSzhzbzdCZU1PdWRpY1lROGpOb0QwUmlmTjM2MHc?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "0ed091765b",
+      "title": "중개업소 한 곳당 매출 6000만원…부동산 서비스업 43% \"경영 성과 나빠\"",
+      "source": "조선일보",
+      "published_at": "Thu, 17 Dec 2026 23:39:00 GMT",
+      "summary": "중개업소 한 곳당 매출 6000만원…부동산 서비스업 43% \"경영 성과 나빠\" 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRVlZRVZ4M3BteXZybWxoeDY5MVQyOFYwd2RQb21IWHRWaTREZHFvQVYybEpuVlBTSUhwM2h6ekZLb1lqbjc1dEl0UVIxcW15Z1RSM05oOHQwV0xtYUFGLWcwSFk4eUFYbFZlbEpwakg3Yzd4MkVWb1BqZWItbm5HLURpYmNKWm1R?oc=5",
+      "districts": [
+        "중구"
+      ],
+      "category": "정책·세금"
+    },
+    {
+      "id": "4bf6b99e3a",
+      "title": "부동산업체 1년새 7300곳 줄었다…10곳 중 4곳은 \"경영 나빠\"",
+      "source": "이투데이",
+      "published_at": "Thu, 17 Dec 2026 21:00:00 GMT",
+      "summary": "부동산업체 1년새 7300곳 줄었다…10곳 중 4곳은 \"경영 나빠\" 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05TndkdlZudVRZdmZNeFlXSDN6cEpiUDViWTBkbjhmenpBN1BOU1ZOWHhjVjNCRHllcW5zcl9DLWdPLUhjTi1nNjZldTNScFBnYUthUA?oc=5",
+      "districts": [
+        "중구"
+      ],
+      "category": "정책·세금"
+    },
+    {
+      "id": "7e82c6ae59",
+      "title": "[이슈체크] 얼어붙는 부동산업계…작년 매출 212조, 사업체·종사자 감소",
+      "source": "조세금융신문",
+      "published_at": "Thu, 17 Dec 2026 23:13:09 GMT",
+      "summary": "[이슈체크] 얼어붙는 부동산업계…작년 매출 212조, 사업체·종사자 감소 조세금융신문",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JbG5PM21KNHN4aTFHc3hVbjJNTThnZXBVQmJ4eWZPaFc4NEVtX3ZQbDhiVTRfTmJvS2FQWldJYXdwQmJUZ1U3aHFEQzY5aXdSTkp5NWlXMW95dHREU1hnN2hIdw?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "976dcf26fa",
+      "title": "오늘의 인사-행정안전부, 국토교통부, 현대차그룹 외",
+      "source": "경향신문",
+      "published_at": "Thu, 17 Dec 2026 07:44:00 GMT",
+      "summary": "오늘의 인사-행정안전부, 국토교통부, 현대차그룹 외 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vUjVrckdSWExYb0RDZFlfSVd5bzc5Rld2OUdveVdyR2Q2QTlEV1RPQ2FhbkQzSWxUd3dBYVlEVGJNaXVXTkJNT1NUdk5Sc0UySlllYTNxX0VBd9IBX0FVX3lxTE42S1ZXLV9lYW5sRllDWUdqTGQtQmF1eUlkcEQ2MUU0Yml0YzN5QUY4SER0ZTd4eXk3QjZ0ZkktclFQdy1UZTVyN3VhM0xseGRoN2Y0M0RsaEtyUVFHUlRJ?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    }
+  ]
+}

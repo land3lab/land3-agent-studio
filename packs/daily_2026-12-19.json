@@ -1,0 +1,149 @@
+{
+  "pack_id": "daily_2026-12-19",
+  "cycle": "daily",
+  "label": "일간 부동산 브리핑 (2026.12.19)",
+  "collected_at": "2026-12-19T10:03:04+09:00",
+  "item_count": 12,
+  "hot_districts": [
+    [
+      "도봉구",
+      1
+    ],
+    [
+      "광진구",
+      1
+    ],
+    [
+      "중구",
+      1
+    ]
+  ],
+  "items": [
+    {
+      "id": "8d4bc4279a",
+      "title": "전국 재건축 단지 뭉친다…소송·대관 '투트랙' 총력",
+      "source": "아시아경제",
+      "published_at": "Fri, 18 Dec 2026 23:00:00 GMT",
+      "summary": "전국 재건축 단지 뭉친다…소송·대관 '투트랙' 총력 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LaVdPMDI5bGdvQUg4MU9QVHRSdzNWSUpsSmlTb0pFNHc0YWdtX0pmaUQ0UVR4NVJmQUpOLUpEcVU1bTZQdWlfQjl0dDlMWWEycS1jVUE2RmNYSmxEeEV5eg?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "b08f3dbbd2",
+      "title": "도봉구, 쌍문5구역 재개발 본궤도…최고 35층·1,087세대",
+      "source": "서울일보",
+      "published_at": "Fri, 18 Dec 2026 10:59:10 GMT",
+      "summary": "도봉구, 쌍문5구역 재개발 본궤도…최고 35층·1,087세대 서울일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RWElZWnF0M25LNXZEb19fOTdRXzFPS3NvcGlpSHdzcTFOMjVXTGlRWVpRaWpNdmlqaVlDWnRYa2hXeDRwWElfNjhxMmlrVlllaTZmQkNOQWZ5Z1hIUmpHY3hpeXNBR0NIQkIw0gFvQVVfeXFMUE5uemVseXVyZ01UZTNRWEpuZnRUTEFBWVBiQkMyUXFmQU1oVkFaZ0QwUzN2eTRJNmNyV2gwU0ZNSDdWR1M1SzN6TUhzRllzRDVsWVBUV0FNMGFEbHY1NVp1YklzN2tSMXNjZUxzTFhB?oc=5",
+      "districts": [
+        "도봉구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "f559c59907",
+      "title": "상가 15개 묶어 36% 깎아도 안 팔렸다… 재건축 조합의 고민",
+      "source": "Chosunbiz",
+      "published_at": "Fri, 18 Dec 2026 21:03:39 GMT",
+      "summary": "상가 15개 묶어 36% 깎아도 안 팔렸다… 재건축 조합의 고민 Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSEthRkYtNzFLVUFQUkV0dVk3Y3Ywc2xYN0hQckptSl9mVWlPZUhYVkxfN05Sc1ByVTNPUzU1Smd4RVNJZ0pXei1SN3hUTEJUNkVxRFphR1lPUGZnbmRKUkZoUFFnZlAyZUhMQm5pYVJNTWlnMC11d2trbGhsMmJ0bHFERVNuOFo5Tk92djE4ZllhRVRMeW43M9IBrAFBVV95cUxPUktqUnRnb3VuYy02VWhETGFKd2NPbV9SQlhwZTkzdzA2MXJfakduZDVzWkJvREVBODM2S1FEYWNvaTY5TzY3S1dfN1c1eE8zTmdKTEt4QzZqTmJzbkdTOWFxcFpWMzRqSUtSSTRqam8zS240VnlxUmZqM2VRaUk4RXZldlNna3hUN3hmaHNDTGs0dzZUMHk5ekNoZ1lxOU5LVzVfYlJfcXZGb1Fh?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "9d1550a6f2",
+      "title": "광진구 자양7구역, 최고 45층·1,065가구 재건축 추진…서울시 정비계획 변경안 가결",
+      "source": "업코리아",
+      "published_at": "Fri, 18 Dec 2026 23:19:14 GMT",
+      "summary": "광진구 자양7구역, 최고 45층·1,065가구 재건축 추진…서울시 정비계획 변경안 가결 업코리아",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SOEFtNWlubG1JWXRRT3FRaXRsVGtjMnVEcTlUTEJ3T3J6RnEtWXl1MmVoc0FRa0ZzZ0hJMTJLTkJrRWt6ODVYZmdtOEVIYWRQNFdsTk9TM21sVXVudFE4ZVdBRE83RDV2ZjB0bVF3?oc=5",
+      "districts": [
+        "광진구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "31a145b6bd",
+      "title": "“서울 재개발? 절대 중단은 없다”유산청장, 한양도성 유네스코 ‘청신호’에도 신중...왜",
+      "source": "YTN",
+      "published_at": "Fri, 18 Dec 2026 03:22:00 GMT",
+      "summary": "“서울 재개발? 절대 중단은 없다”유산청장, 한양도성 유네스코 ‘청신호’에도 신중...왜 YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HclhKVGwwVS1tcjNjTXh4UXU2Q3pjT2tiYVBVS0pkLWJqTm5PRFZsRGx3TEdwbTJXMDEyM3RzMEFILXg5dmotYVVFMm5kd20zLXU3cjh3UG8tWnZEaWc?oc=5",
+      "districts": [
+        "중구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "aae23bcd89",
+      "title": "\"이익 실현도 안 했는데 수억 내라니\"…재초환 반발 확산[재초환 부과 초읽기①]",
+      "source": "뉴시스",
+      "published_at": "Fri, 18 Dec 2026 21:00:00 GMT",
+      "summary": "\"이익 실현도 안 했는데 수억 내라니\"…재초환 반발 확산[재초환 부과 초읽기①] 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Sa1p2TmtpSVRmMXBieTB5RDNJdkNFQ3JCalp5S1B6RGJyMXJKRU1aMENBVWt5WTlHVjBSTVhqNUt0cXl1ZmJZT0RrZTVuQzdpOW5pRG53NmxCa1BURW5nQ9IBeEFVX3lxTFBITHpiTmlhMG5TeF9OVkltbC14QU93YkVhODdlQ0Jua2lXeG9ZN24ydl94N24wTkZUNmlaWTR4bXFEN0ZTVDFUQmFHb1pqTkZ0b2QycFR4ZFFjd2liZmRFNVNieXlaZF9wRzN3LVRHcGw2T0VsUjNRQw?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "cf25a04bdd",
+      "title": "압구정·목동 재건축 통합심의 통과…서울 주택·업무시설 공급 확대",
+      "source": "센머니",
+      "published_at": "Fri, 18 Dec 2026 06:18:15 GMT",
+      "summary": "압구정·목동 재건축 통합심의 통과…서울 주택·업무시설 공급 확대 센머니",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EWGZUb3ZNMnV3d3c1TjRRcnlaTGpRNi1fV3gtV1VqQnpwVkJlMTZwQlNmVmR1WTNPX0ozdTh1azJ5blhMdFFmTmkxNlRVbTdFX2NhQVJyYlVEVUZjVEhmLVBmbkdSbjRMSXJ2Vw?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "ef8b1f2615",
+      "title": "압구정3·목동8단지 1.3만가구 재건축 '탄력'",
+      "source": "한국경제",
+      "published_at": "Fri, 18 Dec 2026 08:02:06 GMT",
+      "summary": "압구정3·목동8단지 1.3만가구 재건축 '탄력' 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YYUxXeXZPOFVURlE0UEpVZlFHbHo5ZTg5ZzVoenJvNmdHNnFqTFJ3czYwQTFGd3ljQW9GUFdtdjktY2RWNjdsQS1fTzNJd19MUDJWYjNTRXZGZw?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "e06df9071e",
+      "title": "서울 전역·경기 12곳 토지거래허가구역 지정 6개월 연장",
+      "source": "대한민국 정책브리핑",
+      "published_at": "Fri, 18 Dec 2026 13:59:43 GMT",
+      "summary": "서울 전역·경기 12곳 토지거래허가구역 지정 6개월 연장 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04LWhKUHpucnZ1U3FVMUFod1BtODhSemNzV1lubzE0Z0JCREFId1VRV3d2T05xa2NRNnpaSWV5NlNUbnBzQWR5UjRQUmJqRXdmTGpIU3ptZ0xIQ1pSOGNkTFVGaEU5bk04LTVyTw?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "fbb525e477",
+      "title": "수도권 부동산 규제 그대로…서울 전역·경기 12곳 토허구역 6개월 연장",
+      "source": "시사저널",
+      "published_at": "Fri, 18 Dec 2026 05:41:54 GMT",
+      "summary": "수도권 부동산 규제 그대로…서울 전역·경기 12곳 토허구역 6개월 연장 시사저널",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTSm53Z0xEeHJ4N19MeWN3RGUwaFJmbmI5c01iQXpnUnczYlhZT08wRDd1M0VFeE9GOE9fVDdDWFE3V3dxR0xGcTFMVGVPS1VXcTl1RjROUGh3QTRoRVA5dEtQaTAzaEdSQ3FUR1hqQdIBc0FVX3lxTE1mWkhOMVpnU2lRUWJGNTBoZGVWNEtpMXdxbWhHazRhTExQenlQRTJZVkNqV0VndHI3Sl8yTmV4dzdqUHl1eTNBQXRoWnRxNVVQbzlrSl9iNVdaREVNX1FIaC1mbkoyaGpZNkJKY1gyLXRId1E?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "07b9bac751",
+      "title": "하남, 부동산 규제 내년 6월까지 2라운드",
+      "source": "하남일보",
+      "published_at": "Fri, 18 Dec 2026 18:56:50 GMT",
+      "summary": "하남, 부동산 규제 내년 6월까지 2라운드 하남일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzVnVLSW41dW1VQTZUektsWkVXYmVSQWtacEN4TUlDS2hSTk9FYjM5S1ZiaFR4NzlfVmk2MXRHYjM1ODA0NWR0em5KR01xbEJTVFJmY09yUlgxNE01bG9ndy1UenJ5My1EN2c?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "a76655ebde",
+      "title": "국토부, 부동산 규제 비판에 방어 논리…\"집값 상승이 수요 키워\"",
+      "source": "뉴스핌",
+      "published_at": "Fri, 18 Dec 2026 05:51:00 GMT",
+      "summary": "국토부, 부동산 규제 비판에 방어 논리…\"집값 상승이 수요 키워\" 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsRktVQUVBY2wtMjRJSkJjdC0wVi1hZGFtcERPZ1VwQ3dCUTgxQ0JIVU9namY5Y1dkWUR6M2g0Z2NGbjJGV2hNX0dXcWdKUHRvTkNWbkZEY2JhNUNo?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    }
+  ]
+}

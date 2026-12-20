@@ -1,0 +1,137 @@
+{
+  "pack_id": "daily_2026-12-20",
+  "cycle": "daily",
+  "label": "일간 부동산 브리핑 (2026.12.20)",
+  "collected_at": "2026-12-20T09:31:54+09:00",
+  "item_count": 12,
+  "hot_districts": [
+    [
+      "중구",
+      1
+    ]
+  ],
+  "items": [
+    {
+      "id": "d1b017b85b",
+      "title": "재건축 공식 '더 많이' 대신 '더 고급'…공급 위축 우려[재초환 부과 초읽기③]",
+      "source": "뉴시스",
+      "published_at": "Sat, 19 Dec 2026 23:00:00 GMT",
+      "summary": "재건축 공식 '더 많이' 대신 '더 고급'…공급 위축 우려[재초환 부과 초읽기③] 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DaFZiSE9oWExRN1FqVnBlSWRyaTBZN0d3UTRMV2hGZDB6OWd4czhXeVpWWWpUb0dnSFJSdmEzbWo1Yzl0bk5wajZ5dnlYWTJFMU5ZRGN1Qi1KWHM0N2RhRNIBeEFVX3lxTFBvSV9NNFJCUldNa2ZxSU9Wd1NBT1pFNEF1RUVMa1BaY0QwUEVNUTNGMEh3R1R6TzNSYkpzRDhTUElrV2paWjNRRHJfazFoNWRvNnBVS3ZoRllXdGJoTnRScm1sclpDOWc0MGUxbjNzZ282YjFWV093eA?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "adbf18949c",
+      "title": "[정비사업탐방] 노량진뉴타운 최대어 ‘1구역’ 이주 막바지…49층·3103가구 재개발 시동",
+      "source": "매일일보",
+      "published_at": "Sun, 20 Dec 2026 00:00:00 GMT",
+      "summary": "[정비사업탐방] 노량진뉴타운 최대어 ‘1구역’ 이주 막바지…49층·3103가구 재개발 시동 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6YkM0ZzlDb1NIQm41TnRqTm5qSFl1WG83V3NZalpCOVhfMXl4ZE50b2R0S0RTX2F5ZWRMWmdsRy0yMnFzajJoZmdwQnJGdUZYQWNvXzIwdXRuUkVoS0tIcTZjbnU?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "a4ab828b18",
+      "title": "진주·삼부·광장 등 여의도 재건축 아파트 속도...현대건설·GS건설 관심",
+      "source": "더구루",
+      "published_at": "Sat, 19 Dec 2026 15:00:07 GMT",
+      "summary": "진주·삼부·광장 등 여의도 재건축 아파트 속도...현대건설·GS건설 관심 더구루",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TRGxZczlOcC0tQ28wMTE0Y0hEempYNElmWWl6cGJ4WjAyS0xPdFNPMnpONlp6RGxzbkJaT3ZjdXFlN2o5bUd1OWoxZS1SVTFxRWJmaEpMT3hxcjZabl9TVnp3bw?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "667271ec72",
+      "title": "재개발 ‘1+1 분양’ 곳곳서 진통…노량진4구역 정족수 논란",
+      "source": "메트로신문",
+      "published_at": "Sat, 19 Dec 2026 23:22:38 GMT",
+      "summary": "재개발 ‘1+1 분양’ 곳곳서 진통…노량진4구역 정족수 논란 메트로신문",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aR1h5MzFDMVFYd1hqeUVDQ2M4d2RnMGRNemJZODIyZkhXQ212Tk5BTUJIMUk3R3B2OFVqdUJQbUhLRWQwTmJwVE9QeXdUeTdhLWFtZkZIVkpya08wbW9uWA?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "a5c894db7e",
+      "title": "대구 재건축 단지가 서울 '빅 10' 대신 지역 건설사 선호하는 이유?",
+      "source": "땅집고",
+      "published_at": "Fri, 18 Dec 2026 00:37:25 GMT",
+      "summary": "대구 재건축 단지가 서울 '빅 10' 대신 지역 건설사 선호하는 이유? 땅집고",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtUG8taHo4VzYyeWNxTGtxdUt2RXFXbW9FSFhqQ1l3Wjk3MHJ6NnNoLU1RbWRyOTFVRm5NTnR0ak1URTdDQmJaSmxyTGlneFFuUXBHOHlfYW1GMEN2ZUF0RDF6M3lEeVpMR1g4bEE5bFlBWkotYVJSNEFQN0FQc3fSAXNBVV95cUxNaTZPOWZZSi1IY1VGdGs4cEdtWTN2X3RhWUdEcG9xcy1QbjZCa09sQnRGUEtpSkJ6ZmNHT2NNSjJqemhaQTVWYk5IZ0J4a3NtRzk1QjcxU2tZeTBKX1hSaUZ1LVlFUm5LSkVYZHdkVmJkU0xJ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "31a145b6bd",
+      "title": "“서울 재개발? 절대 중단은 없다”유산청장, 한양도성 유네스코 ‘청신호’에도 신중...왜",
+      "source": "YTN",
+      "published_at": "Fri, 18 Dec 2026 03:22:00 GMT",
+      "summary": "“서울 재개발? 절대 중단은 없다”유산청장, 한양도성 유네스코 ‘청신호’에도 신중...왜 YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HclhKVGwwVS1tcjNjTXh4UXU2Q3pjT2tiYVBVS0pkLWJqTm5PRFZsRGx3TEdwbTJXMDEyM3RzMEFILXg5dmotYVVFMm5kd20zLXU3cjh3UG8tWnZEaWc?oc=5",
+      "districts": [
+        "중구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "30241055d3",
+      "title": "서울 압구정·목동 재건축 속도…신촌·신이문 포함 1만3000세대 공급 추진",
+      "source": "경인방송 뉴스",
+      "published_at": "Fri, 18 Dec 2026 01:58:53 GMT",
+      "summary": "서울 압구정·목동 재건축 속도…신촌·신이문 포함 1만3000세대 공급 추진 경인방송 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kb2V3MU5HRGRoRlplUzctNFlCZ3VQZ3VyWjB6blFzZXBUY0t1WUJpLU8wSi1YTkhzajgwQWxIeFFoSGtRbWw4UElUWWFwdFlSM1ZoTUpkRGd4a3dZZFpYSS1HejLSAWhBVV95cUxOMlREVWxUWXVaRjg5V0tibnJjYmRkOWd6R1BZTHRreTEzcV94bFN3d3A1YV9aVmZuXzdkcDlkcmdzQUoyRGh6azE2UktvLVk0ZlVEUzFmTGFCbmZacHRjdjUxVEtHNW9lbQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "a94698d2fc",
+      "title": "목동 이어서 상계·창동 재건축 시동…서울 동북권 정비사업 활기",
+      "source": "글로벌이코노믹",
+      "published_at": "Fri, 18 Dec 2026 01:03:48 GMT",
+      "summary": "목동 이어서 상계·창동 재건축 시동…서울 동북권 정비사업 활기 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV0gwNFVIek1SOUxucnIwU0t1NHpSOEMycmZTajdjXzlvQ3dxNXdacnctTTBqVXlQSkRTaDhHUHVuRkhtRGRqanVOSXlvNUYwYVAwS1RNR2NaZEV0TWdKVnVhVVl0dHI1czM0VTJ0OTBwVHl2OGI2N21McXFuX2lPcHZDRQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "e06df9071e",
+      "title": "서울 전역·경기 12곳 토지거래허가구역 지정 6개월 연장",
+      "source": "대한민국 정책브리핑",
+      "published_at": "Fri, 18 Dec 2026 13:59:43 GMT",
+      "summary": "서울 전역·경기 12곳 토지거래허가구역 지정 6개월 연장 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04LWhKUHpucnZ1U3FVMUFod1BtODhSemNzV1lubzE0Z0JCREFId1VRV3d2T05xa2NRNnpaSWV5NlNUbnBzQWR5UjRQUmJqRXdmTGpIU3ptZ0xIQ1pSOGNkTFVGaEU5bk04LTVyTw?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "fbb525e477",
+      "title": "수도권 부동산 규제 그대로…서울 전역·경기 12곳 토허구역 6개월 연장",
+      "source": "시사저널",
+      "published_at": "Fri, 18 Dec 2026 05:41:54 GMT",
+      "summary": "수도권 부동산 규제 그대로…서울 전역·경기 12곳 토허구역 6개월 연장 시사저널",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTSm53Z0xEeHJ4N19MeWN3RGUwaFJmbmI5c01iQXpnUnczYlhZT08wRDd1M0VFeE9GOE9fVDdDWFE3V3dxR0xGcTFMVGVPS1VXcTl1RjROUGh3QTRoRVA5dEtQaTAzaEdSQ3FUR1hqQdIBc0FVX3lxTE1mWkhOMVpnU2lRUWJGNTBoZGVWNEtpMXdxbWhHazRhTExQenlQRTJZVkNqV0VndHI3Sl8yTmV4dzdqUHl1eTNBQXRoWnRxNVVQbzlrSl9iNVdaREVNX1FIaC1mbkoyaGpZNkJKY1gyLXRId1E?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "a76655ebde",
+      "title": "국토부, 부동산 규제 비판에 방어 논리…\"집값 상승이 수요 키워\"",
+      "source": "뉴스핌",
+      "published_at": "Fri, 18 Dec 2026 05:51:00 GMT",
+      "summary": "국토부, 부동산 규제 비판에 방어 논리…\"집값 상승이 수요 키워\" 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsRktVQUVBY2wtMjRJSkJjdC0wVi1hZGFtcERPZ1VwQ3dCUTgxQ0JIVU9namY5Y1dkWUR6M2g0Z2NGbjJGV2hNX0dXcWdKUHRvTkNWbkZEY2JhNUNo?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "0aaccc90db",
+      "title": "국토교통부, 수도권 내 규제지역 유지 및 토지거래허가구역 6개월 연장",
+      "source": "누리일보",
+      "published_at": "Fri, 18 Dec 2026 06:11:06 GMT",
+      "summary": "국토교통부, 수도권 내 규제지역 유지 및 토지거래허가구역 6개월 연장 누리일보",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qOFc0VHBVdklfemRPd0JCRWRTaUs3UmdPR1RkblFtTFczSzhaWFFXT01XOVV1eFU4UlFpUEd6UmI0MGlLdTFlZVJuZVlJTVJ4TWV4RTNLaTdzbXZK?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    }
+  ]
+}

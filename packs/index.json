@@ -9,11 +9,11 @@
       "item_count": 12
     },
     "weekly": {
-      "pack_id": "weekly_2026-W51",
+      "pack_id": "weekly_2026-W52",
       "cycle": "weekly",
-      "label": "주간 부동산 요약 (2026년 51주차)",
-      "file": "weekly_2026-W51.json",
-      "collected_at": "2026-12-16T18:13:20+09:00",
+      "label": "주간 부동산 요약 (2026년 52주차)",
+      "file": "weekly_2026-W52.json",
+      "collected_at": "2026-12-21T10:11:50+09:00",
       "item_count": 20
     },
     "monthly": {
@@ -26,6 +26,14 @@
     }
   },
   "packs": [
+    {
+      "pack_id": "weekly_2026-W52",
+      "cycle": "weekly",
+      "label": "주간 부동산 요약 (2026년 52주차)",
+      "file": "weekly_2026-W52.json",
+      "collected_at": "2026-12-21T10:11:50+09:00",
+      "item_count": 20
+    },
     {
       "pack_id": "daily_2026-12-21",
       "cycle": "daily",
@@ -91,5 +99,5 @@
       "item_count": 25
     }
   ],
-  "updated_at": "2026-12-21T09:57:10+09:00"
+  "updated_at": "2026-12-21T10:11:51+09:00"
 }

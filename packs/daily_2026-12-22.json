@@ -1,0 +1,160 @@
+{
+  "pack_id": "daily_2026-12-22",
+  "cycle": "daily",
+  "label": "일간 부동산 브리핑 (2026.12.22)",
+  "collected_at": "2026-12-22T12:03:42+09:00",
+  "item_count": 12,
+  "hot_districts": [
+    [
+      "중구",
+      1
+    ],
+    [
+      "중랑구",
+      1
+    ],
+    [
+      "은평구",
+      1
+    ],
+    [
+      "구로구",
+      1
+    ],
+    [
+      "송파구",
+      1
+    ]
+  ],
+  "items": [
+    {
+      "id": "9d9cd9f327",
+      "title": "서울 재개발·재건축 등 9곳 6534가구 공급 길 열렸다…20년 표류 안암1구역도 통과",
+      "source": "경인방송 뉴스",
+      "published_at": "Tue, 22 Dec 2026 01:36:05 GMT",
+      "summary": "서울 재개발·재건축 등 9곳 6534가구 공급 길 열렸다…20년 표류 안암1구역도 통과 경인방송 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95c2pkTlJqRnNUaXhpYVhhaDRFdmwyM19WaFgwUEVYYzhmZjlvT29Da1VMcVlNaTdkVjFVVTBQcTJiQjd5NDlURnZxTk5RbEx6SFo0R1drTW5wOHNQTDNnY2lfZWvSAWhBVV95cUxQNWxib1psMndoN3p6X2dmc2ZWMjZoM2NXbWYzMzRXR3Q1R2Y0eDRYaEZpcGh4OU1TT0dId2xqMmROdThOemJ3ZUhDSVBsb3ZsQ3J5NzJpOEVMQk96VkJfd3NLb3FudEY2bQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "ae47b25930",
+      "title": "여의도 삼부아파트, 협력업체 선정하고 재건축 본격 추진",
+      "source": "한국주택경제신문",
+      "published_at": "Tue, 22 Dec 2026 01:42:01 GMT",
+      "summary": "여의도 삼부아파트, 협력업체 선정하고 재건축 본격 추진 한국주택경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91Q3BBZFVRN212Z0ZadVU1YTdHdVVHSUhkeVktelhVVjk3TzA2UUhXMWVsY0Vuc25wclp5YVYwYnBoZmhZaFVrdndiVHVfNEtvZjZoNGI3Sk1JVUppUjZpb2d0c1JCa3ll?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "744ca8800e",
+      "title": "특징주, 동원산업-서울고속버스터미널 재개발 수혜 테마 상승세에 5.97% ↑",
+      "source": "매일경제 마켓",
+      "published_at": "Tue, 22 Dec 2026 01:53:10 GMT",
+      "summary": "특징주, 동원산업-서울고속버스터미널 재개발 수혜 테마 상승세에 5.97% ↑ 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PREdabVZEekVCYmpaT2JMU2xXVWJiSVpCZFI5MGhEdjNaXzZlWW11OVo0dWVDdFZzVVlydWU0VzI3RjRHVjRBRjZDVHRYRGlaM0E?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "4b67d0b108",
+      "title": "중랑구, 면목본동 모아타운 전구역 사업시행계획 인가 완료",
+      "source": "연합뉴스",
+      "published_at": "Tue, 22 Dec 2026 02:09:41 GMT",
+      "summary": "중랑구, 면목본동 모아타운 전구역 사업시행계획 인가 완료 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ybTBfbnl2WlZnVUFpY2RrSU1NLU5PcTdYb1VSVENKY0QxN2g3ZUh3NC1GQnZWZHpLaFNvZWZKNmR1dXZwWXN1RHJqZmVIRVZSeVBkdXZrME1aZzTSAWBBVV95cUxOMEpBcVZmZzVhV1dOVS1vRE5LR0dYSUFUQXo0Y2daZnBFa2c0YV9MbllVYjVHMTcxR25hb2QtcjZDZVdwWFhvMVFEd296N21wcUJoS29FS25ienhDdDlJSkw?oc=5",
+      "districts": [
+        "중구",
+        "중랑구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "7e8f4043c6",
+      "title": "3억 미만으로 진입 가능한 은평구 역세권 재개발…시공사 입찰은 두 번 유찰",
+      "source": "땅집고",
+      "published_at": "Tue, 22 Dec 2026 01:07:35 GMT",
+      "summary": "3억 미만으로 진입 가능한 은평구 역세권 재개발…시공사 입찰은 두 번 유찰 땅집고",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkSklncl95aVpodXFmdG5VZFM0bjNDZ25jalYtbVp1blV4dmhTYU5rWXZhOTQyMXhiMnQzbnJxNFpvMUFQd1FYbVQ3anBaQURNQ3dfSjFoWDM0cUZkRHlFTGNBOFZUemZYSW16UVpCQnZreVXSAXNBVV95cUxQZEpJZ3JfeWlaaHVxZnRuVWRTNG4zQ2duY2pWLW1adW5VeHZoU2FOa1l2YTk0MjF4YjJ0M25ycTRabzFBUHdRWG1UN2pwWkFETUN3X0oxaFgzNHFGZER5RUxjQThWVHpmWEltelFaQkJ2a3lV?oc=5",
+      "districts": [
+        "은평구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "040f122f1b",
+      "title": "신당10구역, 최고 33층·1388가구로 재개발…역사공원도 조성",
+      "source": "머니투데이",
+      "published_at": "Tue, 22 Dec 2026 01:22:46 GMT",
+      "summary": "신당10구역, 최고 33층·1388가구로 재개발…역사공원도 조성 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zSG4tR3dDWHo2SVIwZTVkZjh0TDF5cmZGbUJoMHlFaG01Y01ya1FPQ19SZ2V0R1pqQk5nU0lzNFF2M0g4Mmx1Zlk2Rm51Znh2a2NfNUhrS2hwbXZSaEJEcG4xZXpJYWJfT2fSAW9BVV95cUxPNnRhRzd2NlowNm1mSXlSMW9va3JaWEFtbEphbTBsdzYzOXAxMVpkUkhXdDVya01hVC1mZEE3VVJjaDdXQklRczg1eU5xSXo2ejFKXzBWV2xuNFl5U0pVcjZHQjVVMDVyeDhWVVZFbWs?oc=5",
+      "districts": [
+        "구로구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "878ece921c",
+      "title": "서울시정비사업연합회, ‘65개 정비구역’으로 성장…“내년 ‘역세권·모아타운’까지 외연 확대”",
+      "source": "디벨로퍼뉴스",
+      "published_at": "Tue, 22 Dec 2026 01:52:43 GMT",
+      "summary": "서울시정비사업연합회, ‘65개 정비구역’으로 성장…“내년 ‘역세권·모아타운’까지 외연 확대” 디벨로퍼뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CWTFHM3F1Z054ZmZUMUh0TEJwMFBORzBWRV9aVDdJNEM3NzFZMG10VjBqMUxQQWZuSUZvLWllZGFNZ2FPM0tIeTZ3YW95MklBN3JzUzQ2RDJRLTUwanpFdHZJaDJSQ3Va?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "dd41fe06b9",
+      "title": "신반포12차·송파미성 등 재건축 속도…서울 7곳서 ‘5914가구’ 공급 탄력 [부동산360]",
+      "source": "헤럴드경제",
+      "published_at": "Tue, 22 Dec 2026 01:00:00 GMT",
+      "summary": "신반포12차·송파미성 등 재건축 속도…서울 7곳서 ‘5914가구’ 공급 탄력 [부동산360] 헤럴드경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XNUxFRFVIVF9HQWduWUEwOHZpSUVsRkg2VEVGbjBkdHE4WkVLSXpCeDlWQlJwN1BEOFEyQk1oZUh6TkJ4czlvN2owVFV4QW10bXFLVUln?oc=5",
+      "districts": [
+        "송파구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "67e0a9ba29",
+      "title": "성남시, 토지거래허가구역 연장에 유감",
+      "source": "서울경제",
+      "published_at": "Tue, 22 Dec 2026 00:28:37 GMT",
+      "summary": "성남시, 토지거래허가구역 연장에 유감 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0YWJlSElxTHk4R3hsaS1Od004d1ZoYndlRGJNbXJoOG44NDhoSHNEWHdJaEV0dXpvTGNiTnljZE9JdmQyVmJjZ0FRMmM0TXd0ZGfSAVNBVV95cUxNSTctMmQxMXVUSmRaQWdxNWhjSk11cTdabEdLMG1TTFcxaWdlenJRYzlCQmd5MVZCaklRR0NoclVNZ0paQXp3bHdFUHdOWDBfSWVITQ?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "1a6d9e4ad5",
+      "title": "성남시, 국토부 아파트 토지거래허가구역 6개월 연장에 유감 표명",
+      "source": "매일일보",
+      "published_at": "Mon, 21 Dec 2026 22:15:15 GMT",
+      "summary": "성남시, 국토부 아파트 토지거래허가구역 6개월 연장에 유감 표명 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VSlFWM05Oc1VFdHA5UGFzWXBmOTNZTjhUSFhvX2Vid0d6TE5rQUEtaDRMQk40X19CYVM5aXlmZW53Z1dZRmNzWEpmSmFIRnhvZ2hPaURyLWxjd3hJN1NFcDItSWQ?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "16e75bfd9d",
+      "title": "성남시, 토지거래허가구역 연장 ‘유감’…임대차 불안 우려",
+      "source": "브릿지경제",
+      "published_at": "Tue, 22 Dec 2026 00:09:00 GMT",
+      "summary": "성남시, 토지거래허가구역 연장 ‘유감’…임대차 불안 우려 브릿지경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoWWJoTFFVNnhtTTdpdjB3dEtfSmxVVzNtYlV5TVVjNWlYSllOTFo2NzUtRG54XzhVeEhwV0xWOW9aRmw0UnZtaFpBQWlnWDVUNU1FTldYYmJ4UQ?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "1338279a3f",
+      "title": "성남시, 토지거래허가구역 6개월 연장에 유감…“지정 해제 지속 건의”",
+      "source": "비욘드포스트",
+      "published_at": "Mon, 21 Dec 2026 22:50:17 GMT",
+      "summary": "성남시, 토지거래허가구역 6개월 연장에 유감…“지정 해제 지속 건의” 비욘드포스트",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHRnJuOHB4UzVudTZWOXdvV09GWnBfTlQxZTR0U3Q1cDRHcE5uMTFxd0dJdTJiR0plNWNMXy1mT2VRVkJaYWR6R2d3V0Vyc3hQa01ta2dUWlhGbmlBbW1PSDhJYXFLeWYyQ1FOMlV6dHZ5R2JlTmJvYTBMZkI?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    }
+  ]
+}

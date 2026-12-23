@@ -1,0 +1,149 @@
+{
+  "pack_id": "daily_2026-12-23",
+  "cycle": "daily",
+  "label": "일간 부동산 브리핑 (2026.12.23)",
+  "collected_at": "2026-12-23T10:58:56+09:00",
+  "item_count": 12,
+  "hot_districts": [
+    [
+      "금천구",
+      1
+    ],
+    [
+      "강남구",
+      1
+    ],
+    [
+      "중구",
+      1
+    ]
+  ],
+  "items": [
+    {
+      "id": "7f72896fd0",
+      "title": "시흥4구역, 최고 30층 아파트 2,530세대로 재개발",
+      "source": "한국주택경제신문",
+      "published_at": "Wed, 23 Dec 2026 01:40:17 GMT",
+      "summary": "시흥4구역, 최고 30층 아파트 2,530세대로 재개발 한국주택경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3RVZvMFpMYXg3WHR6cXdLZ0xyZTVZRkluRTk2X2hsRTZBZDk1RGxvNzlLZEFnVy1FV1NZQmZGTEJUeFlNNVBTbVE3TVVDX0VFMjNNVDNKMXBPM1MyVVdyMkUwaWRkSFoy?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "4e73faef13",
+      "title": "서울시 통합심의, 재건축·재개발 7개 사업 통과… 5,914세대 주택공급 속도",
+      "source": "서울아파트신문",
+      "published_at": "Wed, 23 Dec 2026 00:52:56 GMT",
+      "summary": "서울시 통합심의, 재건축·재개발 7개 사업 통과… 5,914세대 주택공급 속도 서울아파트신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TMkNYSVVTaGl6azRSZENsTlBSRjNrdWVkLW4wODJmNmVmRmlvWTVoN0xYclo5QTBGYnF5a29UNlpKb2V4OUxVWmgxdDNFZW1mLVBkczBJS2pNVUtKZHRKbklNVjZvZ1MxejNV?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "f06973a065",
+      "title": "연말 두 달새 1만5000가구 착공 준비…서울 정비사업 속도 붙었다 [코주부]",
+      "source": "서울경제",
+      "published_at": "Tue, 22 Dec 2026 21:29:00 GMT",
+      "summary": "연말 두 달새 1만5000가구 착공 준비…서울 정비사업 속도 붙었다 [코주부] 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90V0I1U1licTNHcXc3VDVJT2NwMk5jUDBBcVZlTllFQUJsTkpTUmt4TEFDVE9tTFI3b3BCMV9NeGpMT3lXMG9EbVdoY1JIcWRMdmfSAVNBVV95cUxOV1U0X3hiOHRhVFZLM3kweEs2aHBFaFBuSmlmNFQ4NS0wdlRnenh3cEwzUzY3dlBFUHBzOEdKNHlJTEFVVV9yaHg3REFvekc0eklZYw?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "0454ef5e0b",
+      "title": "금천구 시흥4구역, 공공재개발 통해 최고 30층·2530가구 단지로",
+      "source": "뉴스1",
+      "published_at": "Wed, 23 Dec 2026 01:00:00 GMT",
+      "summary": "금천구 시흥4구역, 공공재개발 통해 최고 30층·2530가구 단지로 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VcS1RQ1dMWTVFUGZoT2J5ZGlWRC10bGduVERpc3ZMWS1XTGl1M1dWRlNnbHh1N2ZMN2g2Z0tBeFBTdzlBVi1lM1Rwcm9pY0JYV053QmNVUFlVS3c?oc=5",
+      "districts": [
+        "금천구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "ba07139232",
+      "title": "내년 준공 30년 서울 아파트 4만4700가구…규제 완화에 정비사업 기대",
+      "source": "뉴스핌",
+      "published_at": "Tue, 22 Dec 2026 21:00:00 GMT",
+      "summary": "내년 준공 30년 서울 아파트 4만4700가구…규제 완화에 정비사업 기대 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vckQ3cFBwTkhpVFAwNmdndkhYVVBSbkNnQ3JmRHlQQndnTW1VMDkwSE9BRnR5OWg5MWNSU2YzMkRlX3VrbnJZbnZ5MHJvampkWFl5TXJOdUZYcDdh?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "2ce63c68fb",
+      "title": "[장혜원의 부동산현장] “아파트와 같이 가고 싶다”…올림픽선수촌 상가, 참여 207명 전원 통합재건축 찬성",
+      "source": "에너지경제신문",
+      "published_at": "Tue, 22 Dec 2026 21:00:00 GMT",
+      "summary": "[장혜원의 부동산현장] “아파트와 같이 가고 싶다”…올림픽선수촌 상가, 참여 207명 전원 통합재건축 찬성 에너지경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44TXhnLTNDX2p3dnVOVDdGZDYyZHpSYU0wa2R6Wlp6Q3pSbEJ0eTR1Qy1EQ29RWHJTZHZBTndDOG1iWG56U1RYbkVlZ1FyeHlkY0RVMmdDZklleUE?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "11542c0a27",
+      "title": "목동·잠실에 분당·평촌 가세 … 재건축 수주전 내년에도 계속 ‘후끈’",
+      "source": "매일경제",
+      "published_at": "Tue, 22 Dec 2026 20:00:00 GMT",
+      "summary": "목동·잠실에 분당·평촌 가세 … 재건축 수주전 내년에도 계속 ‘후끈’ 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SdElnOXRRZDVvS3R6MXY5Q1lMVVJ1cGVVNGNqUFJ5R1VGaFk2SHNqazVSQ2xTZllVU2NVX09pNUFIb3dIX1FDTGdSUnF1cldCRDJLUTR1Sjc?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "e941974b3a",
+      "title": "서울 강남구, 대한민국 도시행정 대상 수상…재건축 인허가 기간 단축",
+      "source": "여성종합뉴스",
+      "published_at": "Wed, 23 Dec 2026 00:51:45 GMT",
+      "summary": "서울 강남구, 대한민국 도시행정 대상 수상…재건축 인허가 기간 단축 여성종합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XYUw1ek92Sk5pQWtKd1RUWnhDMlpxV21BTF9kcjc5aTZFSXhCU0s2NUpMdnNhMEdNQVc2WFJJUF9wVGR4MTFMMFlRekNKQzVQMHZ1TGstT0tuVmRia2hyeVQ2Sk9mVHZWbkU0STh1NA?oc=5",
+      "districts": [
+        "강남구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "45e5094dfe",
+      "title": "野 \"연소득 1억 5천만 원도 공공임대 대상?\"",
+      "source": "국제뉴스",
+      "published_at": "Wed, 23 Dec 2026 01:18:51 GMT",
+      "summary": "野 \"연소득 1억 5천만 원도 공공임대 대상?\" 국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xTHhvZHNQenJodERIdVRCWVlPUm9pRXBFb0cyQkRnWDI3eVFRdGhQdHhQbmxkUk9halA3RWZWcFNCWXpBOV8tZHZRTnZUYTE5TVEtWWh3aDJiaTBXeXE3RHphdVlVcm1WaVY5MmJn?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "a8652f2ba4",
+      "title": "11월 서울 아파트 실거래, 매매·전월세 '동반 감소'",
+      "source": "한국경제",
+      "published_at": "Tue, 22 Dec 2026 08:31:07 GMT",
+      "summary": "11월 서울 아파트 실거래, 매매·전월세 '동반 감소' 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMZDV5eV9Cb1UyUFFtZ1REQkRpQ21PaF9ua3VhNkdpM3B3bkJsZEcxS3pEaUtOY2w5aW9HVmE3VXc0RV9JUzlFQTFjcXpHWlpaalBBaU9WZV9jQQ?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "ef325484c1",
+      "title": "[안중열 직썰로 본 2026 부동산] ‘압박·유예·엇박자’ 세 번의 변곡점…돌아온 건 ‘전세의 역습’",
+      "source": "직썰",
+      "published_at": "Tue, 22 Dec 2026 21:00:00 GMT",
+      "summary": "[안중열 직썰로 본 2026 부동산] ‘압박·유예·엇박자’ 세 번의 변곡점…돌아온 건 ‘전세의 역습’ 직썰",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wM1lwd1BudUs5VmN6UFdHV0FySXFlai1hY1prdEZXaW9fdHFlc0d2NVJEREN0dEFEemV1czJvQjV0d2hZSF9RQnNSQURDXzdfZTlFNFFaR3B5N0ZlUlhiZDRuSHdsX2FR0gFsQVVfeXFMUHBMVWY0MHNhNVpMVGdqMnV5VW9PRTUzUHl6Zmt6WW9HaFpJOGEwX2FFNVhUVVpaczlENnFIemJxcGtkUkZ0Z0FrSW90S0s2bWFxNzlFZkZpazNrUktCYUJiUkZqaC1ZbmlCSVVf?oc=5",
+      "districts": [
+        "중구"
+      ],
+      "category": "정책·세금"
+    },
+    {
+      "id": "bdfd918a57",
+      "title": "국토부, 철도 지하화로 도시를 다시 잇는다",
+      "source": "부동산신문",
+      "published_at": "Tue, 22 Dec 2026 12:58:57 GMT",
+      "summary": "국토부, 철도 지하화로 도시를 다시 잇는다 부동산신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hNzZSMHFBMWxyODFMNEJYOWZKem9HdHZWVmM1MWwzdWw5Z2R0dElIXzFrLTI2U2tKQlo1UnQxMW9scEJ4TlRpTDBUb09FZkpfVllDWTBRU1RjVGR5N1Zad25HbDZhX29T?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    }
+  ]
+}

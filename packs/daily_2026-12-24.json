@@ -1,0 +1,150 @@
+{
+  "pack_id": "daily_2026-12-24",
+  "cycle": "daily",
+  "label": "일간 부동산 브리핑 (2026.12.24)",
+  "collected_at": "2026-12-24T11:17:26+09:00",
+  "item_count": 12,
+  "hot_districts": [
+    [
+      "중구",
+      2
+    ],
+    [
+      "금천구",
+      1
+    ],
+    [
+      "중랑구",
+      1
+    ]
+  ],
+  "items": [
+    {
+      "id": "916de37f92",
+      "title": "천호우성, 최고 15층 아파트 635세대로 재건축",
+      "source": "한국주택경제신문",
+      "published_at": "Thu, 24 Dec 2026 01:25:23 GMT",
+      "summary": "천호우성, 최고 15층 아파트 635세대로 재건축 한국주택경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mU2Zuc00waWFvMV9GdHJXcEJyLUdMZlVYMXBkUnNuWjJVSzNVME43YTRabk00alpnc3VQUkVhZ3FJemM0eVNUbnNZT2t6N2NnYWhINFE2cWJJTnJXWmdnSURRWUVLSFJZ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "a4e8b0b447",
+      "title": "일산 재건축 속도 낸다…내년 3만여 가구 정비구역 지정",
+      "source": "서울신문",
+      "published_at": "Wed, 23 Dec 2026 23:35:06 GMT",
+      "summary": "일산 재건축 속도 낸다…내년 3만여 가구 정비구역 지정 서울신문",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fa2I2SGVwYi1GTWZGY2d3LUU4c1RnVUlEY2hFSWg5UTA2dTBKaHl3akh6clRzOWJ5OWFiNTNIRl9sNzhHZHpYTlZyVHprb2NXV2w3VGJhYTd1SGh2TG9jY25GdVpqNHE1OTNOVm5kQQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "0218875d54",
+      "title": "고시촌 1번지, 천지개벽 시작됐다…21년만에 재개발 첫 삽 뜬 신림",
+      "source": "매일경제",
+      "published_at": "Wed, 23 Dec 2026 21:44:34 GMT",
+      "summary": "고시촌 1번지, 천지개벽 시작됐다…21년만에 재개발 첫 삽 뜬 신림 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OOWZXRlhaYzlON3JsbEd3c1pqaEpLQkE3Vm1leDFPX0JIVHc2ZWFBUURxT0RSMTk2akFJVDdibEkxY2ItYnQwb00wMDk0OEF1OExMLW12Z0Q?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "24c59aaa8d",
+      "title": "군포 노후계획도시 재건축 본궤도",
+      "source": "서울경제",
+      "published_at": "Wed, 23 Dec 2026 23:59:11 GMT",
+      "summary": "군포 노후계획도시 재건축 본궤도 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fS2xBZVpCRElMTWJvZGNSRGFyZTdNN05XbjNpZ0VoYW56ME5CTjVlT2tSUEVDNHRTUzU3d3cwbktScjZCUUhKOUh2RGttbDI2WHfSAVNBVV95cUxNTEM1UmxsLWFYcnh1NlkyR0o5NGFiWno4eXQySFRWUEVBR1lLZWE3YTVNNGRZQUhZeEI2RXN3Q3lMVlVhdjNZYWdhcFBLRE51NUxXbw?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "0e08332ee3",
+      "title": "금천·신촌 재개발로 2967가구 공급",
+      "source": "매일일보",
+      "published_at": "Wed, 23 Dec 2026 11:34:21 GMT",
+      "summary": "금천·신촌 재개발로 2967가구 공급 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uWEJSNTVkRTB6UDhxdlJ2UzB5XzNublBxd2t2NlBSTTBYdGdyTUtKZXFuOVNpc1pwZ0M3RU56RWlBdzNxcElfSmtrRW1EcW5pUjA5NjBtUXBkaHpPR2g3NFIyaXY?oc=5",
+      "districts": [
+        "금천구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "5138c79d55",
+      "title": "‘재건축 연한 도래’ 창동·상계 택지지구…고밀복합개발 추진",
+      "source": "이데일리",
+      "published_at": "Thu, 24 Dec 2026 01:00:05 GMT",
+      "summary": "‘재건축 연한 도래’ 창동·상계 택지지구…고밀복합개발 추진 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYWJzZTk3Z3lYbU9iZWdoWWR5Qnk0NU1uVTlLM1NfYWVNdTF3eHNCYnlISnpCVXZkaEYzUHdUaUtJLXNtT0R6MDM4Q3cxMUNiMGtWZkxPTTQ5TjNjYXpRZ3cyMXhDazNxVEVUdGZGV211UE0wS05BQTQ1LVFIYTltZQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "5e5d9aefae",
+      "title": "서울 재건축 10곳 상가와 동행…은마·올림픽선수촌은 줄다리기",
+      "source": "KPI뉴스",
+      "published_at": "Wed, 23 Dec 2026 08:37:09 GMT",
+      "summary": "서울 재건축 10곳 상가와 동행…은마·올림픽선수촌은 줄다리기 KPI뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvdmhHNm50NDFMTWFuQ25RNEtBdzVjVlp3dW44VEZVVlhiMUczT0hqZW5ldlpvc0g5MmFWU1lGZllSY3J6dEVsN0t5em4xTmFlV0RBcGl3Z9IBU0FVX3lxTE1mTDNEMF9kOWhiZFBoRGFoUlhPMFVfeEc4ODlZUEItbXZleHNxbFNnTFNGeXlUYUFnZVFuWDdJTkJoU0JUVVpWOUp5bDIxZHFCQ2VR?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "cd2cf3807c",
+      "title": "중랑구 상봉13구역 재개발, 1249세대 시공자 입찰공고…예정공사비 5553억원",
+      "source": "데일리하우징",
+      "published_at": "Thu, 24 Dec 2026 00:43:00 GMT",
+      "summary": "중랑구 상봉13구역 재개발, 1249세대 시공자 입찰공고…예정공사비 5553억원 데일리하우징",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GQ3Y4b0daWUFPNVJKNE1TUXNVX212TUVmYlI3Y0tNcktSZDNxcllPakhKWlBzSWdtNy10bVhnMjZxYUNPcEFqWGd6TDRESmpBckJrMWNIdHQ4VndmMlVrNUZqeDAyYU5JeTFYdA?oc=5",
+      "districts": [
+        "중구",
+        "중랑구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "ed2f587563",
+      "title": "\"불법투기 기대수익률 낮춘다\"…李대통령, 부동산감독원 서두르는 이유",
+      "source": "KB Think",
+      "published_at": "Wed, 23 Dec 2026 22:20:12 GMT",
+      "summary": "\"불법투기 기대수익률 낮춘다\"…李대통령, 부동산감독원 서두르는 이유 KB Think",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QVUJqdXJVM2VCbGNmZWFtcDNFb3FfZFdHOG15emk0WVRGMEhhS1N6VlJwVG54bGwxdG44ZFhqdFRzdXhjblFnTVZoeUlhMEhZd2Zub18wN05qbDZSOFpPb2p0Zm5ER3BEdTduLXNsYXFRZw?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "437ce37f30",
+      "title": "공공임대 3개월 이상 공실, 소득·자산 따지지 않고 무주택자 공급",
+      "source": "https://www.thedailyeconomy.kr/",
+      "published_at": "Thu, 24 Dec 2026 00:13:54 GMT",
+      "summary": "공공임대 3개월 이상 공실, 소득·자산 따지지 않고 무주택자 공급 https://www.thedailyeconomy.kr/",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rV1Roa2JCLWhMUHo2LWNCYmtxcWdtTk5qaFBTM0ZxMDFYRnJLVGY4eHY4Ql9XMHZ6WmFtZm1pUjJ0RWxjUHE4cHpKZm1TeVlsYnpxNnNMTHZqS29sRXFCUzRkNjNVTDRRZWM4Q0xhcGc?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "facc0565d0",
+      "title": "토지 80% 확보한 지주택 434곳 중 5곳뿐…“지주조합원 도입해야”",
+      "source": "에너지경제신문",
+      "published_at": "Wed, 23 Dec 2026 09:01:22 GMT",
+      "summary": "토지 80% 확보한 지주택 434곳 중 5곳뿐…“지주조합원 도입해야” 에너지경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sWjZILUFiX0xDNnNIRVhCWFh3cHpNUHFEeDlpV0VsNUtYTHI3anZaemNzTzBiY1g4MUNBUmlQM3o2NFBPQTJhWk50WUJwNW91WGRldWF6LU5EZmc?oc=5",
+      "districts": [
+        "중구"
+      ],
+      "category": "정책·세금"
+    },
+    {
+      "id": "45e5094dfe",
+      "title": "野 \"연소득 1억 5천만 원도 공공임대 대상?\"",
+      "source": "국제뉴스",
+      "published_at": "Wed, 23 Dec 2026 01:18:51 GMT",
+      "summary": "野 \"연소득 1억 5천만 원도 공공임대 대상?\" 국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xTHhvZHNQenJodERIdVRCWVlPUm9pRXBFb0cyQkRnWDI3eVFRdGhQdHhQbmxkUk9halA3RWZWcFNCWXpBOV8tZHZRTnZUYTE5TVEtWWh3aDJiaTBXeXE3RHphdVlVcm1WaVY5MmJn?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    }
+  ]
+}

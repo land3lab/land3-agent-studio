@@ -1,0 +1,148 @@
+{
+  "pack_id": "daily_2026-12-25",
+  "cycle": "daily",
+  "label": "일간 부동산 브리핑 (2026.12.25)",
+  "collected_at": "2026-12-25T11:12:53+09:00",
+  "item_count": 12,
+  "hot_districts": [
+    [
+      "강남구",
+      4
+    ],
+    [
+      "성북구",
+      1
+    ]
+  ],
+  "items": [
+    {
+      "id": "b1b713fecd",
+      "title": "서울 재개발·재건축 3만1188가구 착공…1년 새 2배로",
+      "source": "매일일보",
+      "published_at": "Thu, 24 Dec 2026 08:35:45 GMT",
+      "summary": "서울 재개발·재건축 3만1188가구 착공…1년 새 2배로 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QMXpHT0s2eTlsV0k2UG1senQ1TWJ5bVFfb0xsdHBkOVR6Smp4clFscmUydWZGY1R1VzZfVXpiTU9Xamh0bEtUaVliemstYUxKR3lQb2trLXlCWnpnTHNCOFFwQmc?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "295272448c",
+      "title": "“새 아파트 못 들어가요”…분담금·갈등에 ‘재개발 취소’",
+      "source": "KBS 뉴스",
+      "published_at": "Thu, 24 Dec 2026 12:42:00 GMT",
+      "summary": "“새 아파트 못 들어가요”…분담금·갈등에 ‘재개발 취소’ KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51b0cxTTNUS3N6RGtua1dsdUxGRl9xNHN4M0Q0U0RaQkwxRWZxVzF0aUxjVDJoYk5QODBIZHVfenFJTXFHaUVZRmY0YUctU1hVa1ZWR0lKa3kwaU1NQkk4X1hwMXdPQQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "eaa2729f18",
+      "title": "서울 시흥4구역·신촌역세권 재개발 본격화",
+      "source": "토목신문",
+      "published_at": "Thu, 24 Dec 2026 08:54:42 GMT",
+      "summary": "서울 시흥4구역·신촌역세권 재개발 본격화 토목신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXRTRfNmRLRXlfcEt0eTFHNEt0bldQaHZZY1lMSlhRdmNJWUZlRGVUZFZCeTR5aGlVR1NCMkpRLUI5LTlvNnphSjQzZnc4NUNLN28xTDhLRUFaTlBzWndYa3o0bUNlWEg5QUE?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "9978028b04",
+      "title": "구청장이 매일 챙긴 재건축 성과 톡톡…강남구, 서울시 정비사업 종합평가 ‘우수’",
+      "source": "서울자치신문",
+      "published_at": "Thu, 24 Dec 2026 11:49:23 GMT",
+      "summary": "구청장이 매일 챙긴 재건축 성과 톡톡…강남구, 서울시 정비사업 종합평가 ‘우수’ 서울자치신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZUWt4eGN1NjlTQWVoWWJockJNb1lySDBWbE44VGtKOWhlU1d1bU1HOWlDRlJUMnBPTi0wLUpmbTVhc1lKMU8yMDl4WnBVOUJ3QzR0SXBoUVg5SEI0dVB4Zl9ONnpaXzFs?oc=5",
+      "districts": [
+        "강남구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "5ac396b036",
+      "title": "서울시 “재개발·재건축 3만세대 착공 지켰다”",
+      "source": "한국주택경제신문",
+      "published_at": "Thu, 24 Dec 2026 05:16:17 GMT",
+      "summary": "서울시 “재개발·재건축 3만세대 착공 지켰다” 한국주택경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XNGE5TTBNMjA3c3RRUjRZbU9nMUVUdzRzQ1pMZVVzT0lNbC03SnM0NW84OWdHVTQ5a2Q2RFNLUXhuRjZZRTNiTm9ETnpJbFBZY1psS0V4a0h0aTZFbUpRV0RRQW4tTW5V?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "dd0e4951a0",
+      "title": "강남구, 서울시 정비사업 종합평가 ‘우수’…은마·개포 등 인허가 기간 대폭 단축",
+      "source": "미디어써치",
+      "published_at": "Thu, 24 Dec 2026 23:10:31 GMT",
+      "summary": "강남구, 서울시 정비사업 종합평가 ‘우수’…은마·개포 등 인허가 기간 대폭 단축 미디어써치",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nLWVoRlJVWmE0NE5tMW9rVlg2SGxmWEFPR0dTUlRGMkd4aG1zRzY2enpOcGhLMUxaMUVLVXptZW1RS0wzZVloUW1ZdnozbmRqek9tcG5oSnhvZGx1NXdYVnk5U3NMQzRjdDlTUU50dWY?oc=5",
+      "districts": [
+        "강남구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "91fb3ff73a",
+      "title": "'재건축 찬바람'에 은마 30억선 깨졌다...서울 집값 4주째 하락",
+      "source": "ABC뉴스",
+      "published_at": "Thu, 24 Dec 2026 20:48:03 GMT",
+      "summary": "'재건축 찬바람'에 은마 30억선 깨졌다...서울 집값 4주째 하락 ABC뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85U2kxWmhyMGZhbFVQOHJzeDluMUhyTnhaZGFIYzB3WjhfSU4tOXJ1bjQwQWkwQ0tlTjlucmdmWmxCWnA3Nmg0Qi1rM0NqSXB3UzNaYnBCUkJzZGdnX2oxTkNoUdIBZ0FVX3lxTFBvcWhITF9RWFBGWVJ3YUFXamFtWkM5UmRtMVJ4R2FuNXJRYXcwaXJ6UkwxdElpSndNVjd0TWszTVNsQllNeWUyYzVWeW5VRXVjNy10YVRlVTF2U080c3ZWYmNCeHpEY2s?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "def884b64c",
+      "title": "서울시, 올해 재개발·재건축 3만 1188호 착공…\"목표 초과 달성\"",
+      "source": "cpbc News",
+      "published_at": "Thu, 24 Dec 2026 06:45:00 GMT",
+      "summary": "서울시, 올해 재개발·재건축 3만 1188호 착공…\"목표 초과 달성\" cpbc News",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0b0dNNDBZSkRhN3NMSV9GaDdWV3JUdzV6SHNaRzBqQVFnSmlQN3owelF4aHR5Q2ZwVndnaUlQUzQ2ZFhLaWFmM292VTU5a0k5?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "580d9be5b9",
+      "title": "은마 30억 깨지고 강남 밖도 5억 '뚝'…서울 심상찮다",
+      "source": "한국경제",
+      "published_at": "Thu, 24 Dec 2026 09:40:33 GMT",
+      "summary": "은마 30억 깨지고 강남 밖도 5억 '뚝'…서울 심상찮다 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iYkFIbGg2Y3daWHRWQndZRlc4bXJHUUJHUmR1amlsbXhDbVhBcTMybDFJTndzdU9JcU9jWjF3SEh4LWpaa3A0RlZGaHFBMDNJMzNGTkkyU2F0Zw?oc=5",
+      "districts": [
+        "강남구"
+      ],
+      "category": "정책·세금"
+    },
+    {
+      "id": "6a042e0403",
+      "title": "국토교통부, 공공임대주택의 입주 문턱을 낮춰 국민의 실질적인 주거 안정을 도모",
+      "source": "정경시사 FOCUS",
+      "published_at": "Thu, 24 Dec 2026 09:30:16 GMT",
+      "summary": "국토교통부, 공공임대주택의 입주 문턱을 낮춰 국민의 실질적인 주거 안정을 도모 정경시사 FOCUS",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ic1RMSmFJU1hXM1Rmc0JvMXdKQzdVeXNpR2x1aWtpU19IVlN1NzNYY0Q4cjJlLUN6OC1saERCTHpuM1FSREdmalNZZjFGMk5oMWZHR0o0cEpyM1oxRDJOeFpJcGZpLTVL?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "36aa016f05",
+      "title": "이재명 정부 집값 역설… 강남 하락·성북 급등",
+      "source": "뉴스로드",
+      "published_at": "Thu, 24 Dec 2026 07:01:38 GMT",
+      "summary": "이재명 정부 집값 역설… 강남 하락·성북 급등 뉴스로드",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9POERqMDltU1JJbG9KbXB2YU5qUm5xd2kxN2cyMjZ2dHlVOXJVd25feTk4ZDhaRTVIVlpTak5UY0ctb0hsWk1DQkhQczFJNktCdGl4STlTMTVOUGU4STZSWm4xa2pUTmRDMHBN0gFvQVVfeXFMUG45Sk55RFB0VHE0RDQwYjVfdjJ6SHZqeVZ1c0lpeGVQMW03Ny1SRExQWUNHVUd3U0o3T3RzX1NfRVJDMW1EMjdxdHdzMGJkRHVMSzVvSzh4S1l2SGt5aWJ0TkpyR1daeTBGTE5wQU5v?oc=5",
+      "districts": [
+        "강남구",
+        "성북구"
+      ],
+      "category": "정책·세금"
+    },
+    {
+      "id": "2973f860e0",
+      "title": "토허제 6개월만 연장한 이유가 2028년 총선 때문?",
+      "source": "주간경향",
+      "published_at": "Thu, 24 Dec 2026 02:09:00 GMT",
+      "summary": "토허제 6개월만 연장한 이유가 2028년 총선 때문? 주간경향",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iRXo3NU9hMGZzWFcyYVFua1VlOGt3bHI0XzJYaXc2U0lHMFoxLWtYTVNvVGN5WFdURGM1WWJCVDNaY0pKZUpfbFVXd2VJU2VtZ28zYmFuWnZJNFVRaXc?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    }
+  ]
+}

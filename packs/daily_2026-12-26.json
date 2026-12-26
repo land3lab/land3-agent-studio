@@ -1,0 +1,145 @@
+{
+  "pack_id": "daily_2026-12-26",
+  "cycle": "daily",
+  "label": "일간 부동산 브리핑 (2026.12.26)",
+  "collected_at": "2026-12-26T11:03:43+09:00",
+  "item_count": 12,
+  "hot_districts": [
+    [
+      "강남구",
+      2
+    ],
+    [
+      "구로구",
+      1
+    ]
+  ],
+  "items": [
+    {
+      "id": "303ad932fb",
+      "title": "잘나가던 재건축 날벼락 맞았다…상가가 애물단지 된 까닭 [이슬기의 새집다오]",
+      "source": "한국경제",
+      "published_at": "Sat, 26 Dec 2026 01:00:02 GMT",
+      "summary": "잘나가던 재건축 날벼락 맞았다…상가가 애물단지 된 까닭 [이슬기의 새집다오] 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tZ2FLZUJvNk11cVpYS2dBVGFRVU1NR3FSdWpSNkx3bXZFN21sRFhPQ1dodWVOXzFEV1RXWkJNLXJDcThVdUpDRnJOTkhNY0VlMGd6WUVtOUhHUQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "68045e4223",
+      "title": "서울시, 올해 재개발·재건축 3만 1,188호 착공… 주택공급 목표 104% 달성",
+      "source": "고령자주택신문",
+      "published_at": "Fri, 25 Dec 2026 13:46:51 GMT",
+      "summary": "서울시, 올해 재개발·재건축 3만 1,188호 착공… 주택공급 목표 104% 달성 고령자주택신문",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBva1pvem9KOFpneG56ZXBWbzVxYmdJdHVyNVg0T19xblNuV0U0Z3ZlNG5BeDhkR1ZqV3B2N2cxZC1sNUNzNFpBa1NvM0g5TUw4Tnh0MUpfWUNUV2w3LV9IN3lsNEpyaklLeXhpM3kyelExQQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "b856487130",
+      "title": "구청장이 매일 챙긴 재건축 성과 톡톡…강남구, 서울시 정비사업 종합평가 ‘우수’",
+      "source": "서울시티",
+      "published_at": "Fri, 25 Dec 2026 07:45:45 GMT",
+      "summary": "구청장이 매일 챙긴 재건축 성과 톡톡…강남구, 서울시 정비사업 종합평가 ‘우수’ 서울시티",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xZEFHOVFxS3paNFpIWDZqdjVPT3dJUmppNGdmY09XR09iYl8xZ01RbFAxTGc5MEVib1NVX0hWMUpSV2dERzhRN1JjNkpTLWFjRkNXTm9veWVRak53S2NJcllyT2xaSUZIYnpGWm1MVQ?oc=5",
+      "districts": [
+        "강남구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "b1b713fecd",
+      "title": "서울 재개발·재건축 3만1188가구 착공…1년 새 2배로",
+      "source": "매일일보",
+      "published_at": "Thu, 24 Dec 2026 08:35:45 GMT",
+      "summary": "서울 재개발·재건축 3만1188가구 착공…1년 새 2배로 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QMXpHT0s2eTlsV0k2UG1senQ1TWJ5bVFfb0xsdHBkOVR6Smp4clFscmUydWZGY1R1VzZfVXpiTU9Xamh0bEtUaVliemstYUxKR3lQb2trLXlCWnpnTHNCOFFwQmc?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "32c36fc1a5",
+      "title": "높여 지은 게 족쇄로…30년 노후 아파트 5.4만가구 난항[재건축의 역설②]",
+      "source": "뉴시스",
+      "published_at": "Fri, 25 Dec 2026 20:30:00 GMT",
+      "summary": "높여 지은 게 족쇄로…30년 노후 아파트 5.4만가구 난항[재건축의 역설②] 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qQjd5dzZDQVlVTnJYb0F4c3AzR2VKSTBmMTNabjZYX1RVSHpiUjlxdlRWRFlwMjF0cHVVeWRmV3dfRHJCUkxYOUk2LXExWXlKLUZWRUxtT1hlYnZBejJCONIBeEFVX3lxTFB0SVhscWN1QmtDN1dXakFVM1Q5LVU4LTVyUzJOZEFIbDVEY2o1bi1OemVna0VFUm9yZ0hqT2pPWEphVlZIYVk3QUJMM0xXcGVYVGkyd2tNb0ZZOWl5Z29ydjQ3QmxnN19xcTc5Y1RkY0FMc2Y4S3VjSA?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "50be0a64c9",
+      "title": "강남 재건축 매매가 하락 은마 29억 잠실주공 39억 거래",
+      "source": "기독일보",
+      "published_at": "Sat, 26 Dec 2026 01:37:27 GMT",
+      "summary": "강남 재건축 매매가 하락 은마 29억 잠실주공 39억 거래 기독일보",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53QzB3ZmlEVnlkRUZiVTFLakFkYU55T3A4eXRBRFlWOXE2aXhOcmpxa1BkTFJWSEtnZjVqQ29pdUNHSUZfV2dnV0ZHeFhFblVLT2RCOXBBONIBXEFVX3lxTE83ZTRKY1FlTExDZExyckhDZmhRR1Fsa1R5QXUxUGR2cmFUcFhxTkNqdVFvc2MzVTZzYWloQmp0UTRBNkc5Mm1ORnpmSGRnYWZvclhoVzZkYmN1YW1D?oc=5",
+      "districts": [
+        "강남구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "52bb505a47",
+      "title": "[시장추적] 12월 GS건설의 폭풍 재건축·재개발 수주...반등 승부수인가, 독인가?",
+      "source": "https://www.moneystorm.kr/",
+      "published_at": "Fri, 25 Dec 2026 08:57:40 GMT",
+      "summary": "[시장추적] 12월 GS건설의 폭풍 재건축·재개발 수주...반등 승부수인가, 독인가? https://www.moneystorm.kr/",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oS0ROa1FKQ1E0R3FMV28zdUI4X0tUUnpyWWNBMndubi0tZGM5UXdSQW5iREVyak9uUDBMbFk5MWlFNnFTVWRMVEpLcmtWUmQ3VzYzai01RTJ6MXBwUkpndFgteVF0NlRTS1Qw?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "2da319bad3",
+      "title": "창동역 일대 재건축 속도… 1만4000가구서 2만가구로",
+      "source": "Chosunbiz",
+      "published_at": "Fri, 25 Dec 2026 21:00:00 GMT",
+      "summary": "창동역 일대 재건축 속도… 1만4000가구서 2만가구로 Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbVdpTXlaU2VFbWFxZGctVjNScDZveTFMdTA3OTlvbTVVellyMGc0ai1GWFBCZnI5bFl6QVN6S3l1S1dGb3pITG9ma3g3MmlmeUF1NGk1TVlOU3dKX0VmM3pMaTMyZV9TUkZhVjZ2eWR5bnp2c1VCazA2aklSS3I3ODRQZDg1eXVyYmsxYURrVUxtazRDRlNGZ9IBrAFBVV95cUxNZ3hicWZadVJsS1ZFUHlLeDJvYUFLU3BQMFVtQnJsVWpTZkt2QVVpV09VTjAtd3JxQ3BsamwwNVd5OWxPNGFndDg1UXRxTXVfRURwb1V3Uno5Qks3T2UtOWZVYm9FQWZaX3lOZjZqWC1UNWo1dWN0NzJHcGJuZURaVHNQTXZxVGNQNkhOWnFwWVBrSnpLVXRoNGM3NkpFZTZIOU0wTEw1d2kyQ0Ru?oc=5",
+      "districts": [
+        "구로구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "98c342c606",
+      "title": "쪼개지는 LH…200조 부채 배분·주택공급 재원이 난제",
+      "source": "한국경제",
+      "published_at": "Fri, 25 Dec 2026 08:34:51 GMT",
+      "summary": "쪼개지는 LH…200조 부채 배분·주택공급 재원이 난제 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03WmRkeWdVSUZrd25Edk5lU2R6TEZhUkRwQ3V2aHRFQmhocFBMaDYyVmpVdWQyY0FNOXRZdTVnU0tFTHQ2QURUbTBVc2VGRkJzaWVLRF9qZnVqUQ?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "62b702a3b4",
+      "title": "2027년 부동산 급매물 늘어나나…종부세 개편에 고가주택 부담 커지고 시장 양극화 우려",
+      "source": "시사프리즘",
+      "published_at": "Fri, 25 Dec 2026 08:23:54 GMT",
+      "summary": "2027년 부동산 급매물 늘어나나…종부세 개편에 고가주택 부담 커지고 시장 양극화 우려 시사프리즘",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KaU9wUkMtT0NtZW5YS3RrYWctb2YzYTNUMkxFcjFkcFlGY3lpMFdsOVZlUHd2U3VXUEo5elVLeGJBZHZjUXRKQ2Fud1Bzc25mZWp4cktHY1hLNEdOS214MjBod1dJNUdo?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "565487b007",
+      "title": "公기관 떠난 자리에 닥공? 빨라야 7년 … 유휴부지 개발 산 넘어 산",
+      "source": "뉴데일리 경제",
+      "published_at": "Thu, 24 Dec 2026 02:23:58 GMT",
+      "summary": "公기관 떠난 자리에 닥공? 빨라야 7년 … 유휴부지 개발 산 넘어 산 뉴데일리 경제",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vR3RPZFJHa3dFNlVkNFlFeGJ5MU8tQnA1eF9KNTA2cEwyM0VURmpKMmNBRjduT3p0R1ZXLVhPdGllVVZGQlBlc2xkX3h5ZXlFOThzb2ZWZzJjWjhzRDdvVUtxeGkzeGxjV2FPeTE1elRZRGFqdXRQeTFuVdIBgAFBVV95cUxNV0lRV0tSYmJlMjVnY21vSXpjMUMwOUs4RmRJVFY0and1LU9FUWdIUVJRbUVZMzIycFhsUjM3RE9VMnJNQTU1bmVDT05Ya085T2xxRWo5ZnlvRUF6WU9JWFRLWVhlYmdFaXBEVVRKbnYzWEdIOU1uVGI0aWZhWW4yWA?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "499566d464",
+      "title": "김정재 의원 , 11 년 연속 NGO 모니터단 선정 ‘ 국정감사 우수의원 ’ 수상 !",
+      "source": "GBN 경북방송",
+      "published_at": "Fri, 25 Dec 2026 08:49:31 GMT",
+      "summary": "김정재 의원 , 11 년 연속 NGO 모니터단 선정 ‘ 국정감사 우수의원 ’ 수상 ! GBN 경북방송",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41NUExZzQydkRKZlBrVkxJcnZoVU90a2ZCT040dkJOUjVPUEVTSDkzQmYxcnpvdVZ6dms3OG1Udi1LYUh3UjZUMk5nWWNVUQ?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "pack_id": "daily_2026-12-27",
+  "cycle": "daily",
+  "label": "일간 부동산 브리핑 (2026.12.27)",
+  "collected_at": "2026-12-27T10:14:05+09:00",
+  "item_count": 12,
+  "hot_districts": [
+    [
+      "용산구",
+      1
+    ],
+    [
+      "성동구",
+      1
+    ]
+  ],
+  "items": [
+    {
+      "id": "5962963d1c",
+      "title": "[정비사업탐방] 835가구 재개발 착공 앞둔 노량진 4구역, 1+1 분양가 논란에 갈등 심화",
+      "source": "매일일보",
+      "published_at": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "summary": "[정비사업탐방] 835가구 재개발 착공 앞둔 노량진 4구역, 1+1 분양가 논란에 갈등 심화 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92YmVWLTRsMXVkVVBqdF8wWTZIWmowNExjRFNXdDQ4UjlJb2s5S0dNbkFoSFJYSVFEWTVQS2tGcTFKLVU2MklHMm5MRmdMMEJTX3N1XzJHTTlfWnJ4Y3YwQzRRcjQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "4fbef29e3d",
+      "title": "\"재건축하면 돈 번다더니\"…분담금·재초환에 달라진 셈법[재건축의 역설③]",
+      "source": "뉴시스",
+      "published_at": "Sat, 26 Dec 2026 20:00:00 GMT",
+      "summary": "\"재건축하면 돈 번다더니\"…분담금·재초환에 달라진 셈법[재건축의 역설③] 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qcjR6cUFqQUFoalIwZGlEa0pvci1ULUMwWmI4SkhoX1VYdUJkdldTX29rLS1tRF9RbWFjYjAycHRTVTBlLVBIaUNXSzZqSEhiNEs3cjNuNjhLdFNqWHJBWdIBeEFVX3lxTE1lRmZvWENZMHhSS0YzaHprbTVOOElGQVlxckNRWXRNc3FEeW9uZU1ib0QzNFZRUUs5Q1pyWElleHo1WTQ5RHFUc1JPQWhoQ0duNXNrTU1YWU90dER1S2x2b181a0hlUlZhZHNQMU1lc3RsOEx6X2J6ZA?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "d09eb5a30d",
+      "title": "재건축 수주 역대 최대…커지는 지역별 공급 격차",
+      "source": "파이낸셜포스트",
+      "published_at": "Sat, 26 Dec 2026 21:00:00 GMT",
+      "summary": "재건축 수주 역대 최대…커지는 지역별 공급 격차 파이낸셜포스트",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrMU5lRW5KelRUdlRiU3RKVVVEMV8yQVd3V0ZmSjF4aHZnUzQ0dlhqam9JaFhyVHNoUWJ4bTJhMlpyMWR0Snlubm5LSGNRdkRVMWVYVFZ1NjFialRlWFVOcW55NmdjVGFQN3E1V0NtRXRhTFZf?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "a7ac9a8f88",
+      "title": "“재건축조합 공공주택 유상 공급도 취득세 비과세 대상”",
+      "source": "법치뉴스",
+      "published_at": "Sat, 26 Dec 2026 09:34:03 GMT",
+      "summary": "“재건축조합 공공주택 유상 공급도 취득세 비과세 대상” 법치뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrVVh2OFNfOXlMbzNlZ0ZMT09TX2l5dWRMUUp5THQtX290YlFvdU9ad1FIcUhvNU50YmtfWl9Vd2t6cU9aa3pNQ0lQcmtpWUktLW9OazBqWEFoVGU3QUhFTUI5NUfSAWhBVV95cUxPQ2dzd2p0bEpBZ09YLVBYYjQ5RjBBd0pTb0pfcGtiMHV4bjBYZnJOTjBCblFvMDcwdmRodlZNMEttMkd2RzlsUEc0ejJSam9wT2NzQlNrOXdVUkdFdlJlNGNKRlNZU09fNg?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "eb8ef350b3",
+      "title": "한남1구역 재개발, 외교부 부지 해법 찾았다…‘先구역지정·後부지협의’ 추진",
+      "source": "디벨로퍼뉴스",
+      "published_at": "Sat, 26 Dec 2026 07:05:28 GMT",
+      "summary": "한남1구역 재개발, 외교부 부지 해법 찾았다…‘先구역지정·後부지협의’ 추진 디벨로퍼뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fZ0UyS01ieURBVDlrWlkxMEhFcU1tOEZ6WVBzLXhJNXRTNkc4MWNQekVraUdxaDdESDFhNEdsMzhNYndqR3ZrVG1wTDlZZDVnQVk2UmI0YkUwOVI4ejZtMGhXM0JmeFdQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "c60e591b78",
+      "title": "[속보]상계5구역 재개발, 사업시행계획안 수립… 참석 조합원 98% 넘는 671명 압도적 찬성",
+      "source": "하우징타임즈",
+      "published_at": "Sat, 26 Dec 2026 07:50:00 GMT",
+      "summary": "[속보]상계5구역 재개발, 사업시행계획안 수립… 참석 조합원 98% 넘는 671명 압도적 찬성 하우징타임즈",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pZ21LNVM0bEJwWU82U1BoS2ZzY3JkaDllRHcwUTIwRzdlT25CdTZtZGJGdkpiZllNQlJjRXotSGxXZHV4dnhTQXl2NThYYmQ4YlR4ZndCYjlVQkt3Y3czVlo4SmJ2ai1rUU05Wmh1UWk?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "ac84c29657",
+      "title": "용산 원효로1가, 최고 40층·2743가구 재개발 추진…정비계획 재공람 마쳐",
+      "source": "베타뉴스",
+      "published_at": "Sat, 26 Dec 2026 11:24:04 GMT",
+      "summary": "용산 원효로1가, 최고 40층·2743가구 재개발 추진…정비계획 재공람 마쳐 베타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yMmZmLVRRWDlFWmkwZ21NeENmRW1GMmQ1bHpKY0JGWGh3czZIVTYwS2d0c3pPcjBBSWs1S3dXcnlIOTRFY3pSNlBWQmRBOWhlMkc1RTlyRTFOaTdGRzJOTk1aNV8?oc=5",
+      "districts": [
+        "용산구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "70e44cdd1f",
+      "title": "‘제일 두려운 건 미분양, 믿을 건 재건축’…건설 CEO 41%가 꼽은 돌파구 [부동산360]",
+      "source": "헤럴드경제",
+      "published_at": "Sat, 26 Dec 2026 22:00:00 GMT",
+      "summary": "‘제일 두려운 건 미분양, 믿을 건 재건축’…건설 CEO 41%가 꼽은 돌파구 [부동산360] 헤럴드경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FQ0h6WWRaT2c5NjFCbERNazVKTkF5LXFkR2pkVWVGRWg5RVN3d2NZUHVBN2U4N1hFYjhfOFJUcDl5Nk9KS0gtcFhyOWZ4S3E1MktRWjB3?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "40e82894be",
+      "title": "공공기관 종전 부동산 민간에 팔아 이전비용 마련…핵심 부지는 공공으로",
+      "source": "뉴스핌",
+      "published_at": "Sat, 26 Dec 2026 21:00:00 GMT",
+      "summary": "공공기관 종전 부동산 민간에 팔아 이전비용 마련…핵심 부지는 공공으로 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95bXhFbEJ0REpJWTN4b3lhY0tLeXBNaURVTHFNc3V3YjVscW81M21qZjFFZWttN0w5NXpqR2dCQ1hqUVVwT2FzWXVjWnFBZ1JPUEZadlcyckpLVWtK?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "5136d93315",
+      "title": "복기왕 의원, 주택공급 촉진 위한 지역주택조합 제도 개선 토론회 개최",
+      "source": "충남일보",
+      "published_at": "Sun, 27 Dec 2026 00:42:06 GMT",
+      "summary": "복기왕 의원, 주택공급 촉진 위한 지역주택조합 제도 개선 토론회 개최 충남일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZbzNvU1lvOFZXNjBYZGdIZGVENmRHUjNSNjNkRVRSS2lwbFF5RmIxdmRrdUMwUFEzUHpoRTZsZGJmUHlpVC1Bd0VIQmtmNmdWa19pYXFLYk9WaG1acERYb0NIX3lrVlRvVTdncTM2YWFlOWs?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "f5f15f93ca",
+      "title": "성동구 송정동 건영 59.21㎡ 10억 7천만원 거래… 최근 3년 신고가 [MAI부동산]",
+      "source": "매일경제",
+      "published_at": "Sat, 26 Dec 2026 05:51:20 GMT",
+      "summary": "성동구 송정동 건영 59.21㎡ 10억 7천만원 거래… 최근 3년 신고가 [MAI부동산] 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wWmZ2eVBZcG9pSHFKRlRLUVFvRnd0ZU8tWmE2ZHJDUXp4SkotMUpBYWREQTFrV2VibzRoVHNzdnZ5WFdfOWVzWU11MTc1NWdRVmotVmR6NzQ?oc=5",
+      "districts": [
+        "성동구"
+      ],
+      "category": "정책·세금"
+    },
+    {
+      "id": "98c342c606",
+      "title": "쪼개지는 LH…200조 부채 배분·주택공급 재원이 난제",
+      "source": "한국경제",
+      "published_at": "Fri, 25 Dec 2026 08:34:51 GMT",
+      "summary": "쪼개지는 LH…200조 부채 배분·주택공급 재원이 난제 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03WmRkeWdVSUZrd25Edk5lU2R6TEZhUkRwQ3V2aHRFQmhocFBMaDYyVmpVdWQyY0FNOXRZdTVnU0tFTHQ2QURUbTBVc2VGRkJzaWVLRF9qZnVqUQ?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    }
+  ]
+}

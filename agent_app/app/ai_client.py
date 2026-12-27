@@ -14,7 +14,7 @@ from . import config, db, media_renderer, pack_sync, prompt_builder, publisher
 DEFAULT_MODELS = {
     "gemini": "gemini-2.5-flash",
     "openai": "gpt-4o-mini",
-    "anthropic": "claude-3-5-haiku-latest",
+    "anthropic": "claude-haiku-5-5",
 }
 
 

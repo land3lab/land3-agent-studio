@@ -1,0 +1,234 @@
+{
+  "pack_id": "weekly_2026-W53",
+  "cycle": "weekly",
+  "label": "주간 부동산 요약 (2026년 53주차)",
+  "collected_at": "2026-12-28T11:03:39+09:00",
+  "item_count": 20,
+  "hot_districts": [
+    [
+      "강남구",
+      4
+    ],
+    [
+      "종로구",
+      1
+    ],
+    [
+      "성북구",
+      1
+    ]
+  ],
+  "items": [
+    {
+      "id": "b1b713fecd",
+      "title": "서울 재개발·재건축 3만1188가구 착공…1년 새 2배로",
+      "source": "매일일보",
+      "published_at": "Thu, 24 Dec 2026 08:35:45 GMT",
+      "summary": "서울 재개발·재건축 3만1188가구 착공…1년 새 2배로 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QMXpHT0s2eTlsV0k2UG1senQ1TWJ5bVFfb0xsdHBkOVR6Smp4clFscmUydWZGY1R1VzZfVXpiTU9Xamh0bEtUaVliemstYUxKR3lQb2trLXlCWnpnTHNCOFFwQmc?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "1ab079fc61",
+      "title": "[도심권] 종로구 행촌동 210-2 일대 재개발",
+      "source": "분야별 정보",
+      "published_at": "Mon, 21 Dec 2026 07:49:11 GMT",
+      "summary": "[도심권] 종로구 행촌동 210-2 일대 재개발 분야별 정보",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10X2w2d0x2MXRLbmtYcGcwLXdYTktzRDhINGJxekpoemJhdW5kYTAxUFAtZ2t0UUN0MEZHMHdtWmJna1lWc0doS0s1VHBPOHA1b3h0UXF1NnZZQ1Z5UUlZ?oc=5",
+      "districts": [
+        "종로구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "7af996e310",
+      "title": "내년 서울 민간아파트 분양 52% 늘지만…88%가 재개발·재건축",
+      "source": "동아일보",
+      "published_at": "Sun, 27 Dec 2026 06:37:00 GMT",
+      "summary": "내년 서울 민간아파트 분양 52% 늘지만…88%가 재개발·재건축 동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44NVNZVTNSTkdfUDZCQTJQSldwZmNCZDd4OTI5eFhFbWNjNHloV2ZDVlFLem1kdE53QVFWTUppTEVyWGtUTkVQMUx2SWh3dFNLdjhWN1hfRTk4TndCQnJyYjRCOG5hSmlVWmdOMkY5aXB5Vmx6MkHSAWZBVV95cUxOTmJuaXlabzJLNjd2bWRNdjZadlBqekoyS2tIc29vVDlORUo3WjV4YUdrYlB5QV90cWExaU9MOVpMU2t6THdmeDdReWpHdXdTVkhNamtPTjhZb19mMnJGbEhLN1Z0Vmc?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "5ac396b036",
+      "title": "서울시 “재개발·재건축 3만세대 착공 지켰다”",
+      "source": "한국주택경제신문",
+      "published_at": "Thu, 24 Dec 2026 05:16:17 GMT",
+      "summary": "서울시 “재개발·재건축 3만세대 착공 지켰다” 한국주택경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XNGE5TTBNMjA3c3RRUjRZbU9nMUVUdzRzQ1pMZVVzT0lNbC03SnM0NW84OWdHVTQ5a2Q2RFNLUXhuRjZZRTNiTm9ETnpJbFBZY1psS0V4a0h0aTZFbUpRV0RRQW4tTW5V?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "5e5d9aefae",
+      "title": "서울 재건축 10곳 상가와 동행…은마·올림픽선수촌은 줄다리기",
+      "source": "KPI뉴스",
+      "published_at": "Wed, 23 Dec 2026 08:37:50 GMT",
+      "summary": "서울 재건축 10곳 상가와 동행…은마·올림픽선수촌은 줄다리기 KPI뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvdmhHNm50NDFMTWFuQ25RNEtBdzVjVlp3dW44VEZVVlhiMUczT0hqZW5ldlpvc0g5MmFWU1lGZllSY3J6dEVsN0t5em4xTmFlV0RBcGl3Z9IBU0FVX3lxTE1mTDNEMF9kOWhiZFBoRGFoUlhPMFVfeEc4ODlZUEItbXZleHNxbFNnTFNGeXlUYUFnZVFuWDdJTkJoU0JUVVpWOUp5bDIxZHFCQ2VR?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "8c97c671c9",
+      "title": "서울시-전국재건축조합연대 간담회…\"공급막는 재초환 재검토해야\"",
+      "source": "매일경제 마켓",
+      "published_at": "Mon, 28 Dec 2026 01:30:00 GMT",
+      "summary": "서울시-전국재건축조합연대 간담회…\"공급막는 재초환 재검토해야\" 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qT1Jzb1JaY3dldVUwR0VhUHlSTHh1QlRTRWlwbUZkWjhhOE82RHJaaU0yQXJwTWxhYzlhV2lHMDBocElYNng2a3VSREhMelg2aGc?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "1a1163a9c6",
+      "title": "서울 재건축 연한 도래 아파트 5.4만가구 용적률 걸림돌",
+      "source": "기독일보",
+      "published_at": "Sun, 27 Dec 2026 01:21:38 GMT",
+      "summary": "서울 재건축 연한 도래 아파트 5.4만가구 용적률 걸림돌 기독일보",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkOFpBUTA3ZjNmdUl4M3A4TlhWZjBDb1o0bGdtdmpuYjZuUDFxTFlRc3VIZmF0Y3ZzcG40N0kwVExwRWJQZVlxYzNwTkJGdmlyTG9SZmlMY9IBXEFVX3lxTE52czRkZlA5TGI1V3NMeVdQV3JDYk9WX01nYUdmLUxsenVibjVKTnBnR1EzejJXRUF6UTRMejRqS2VMamdjanZtMWlkazV3MmZBZzNETF9xZUZEUWdn?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "31d84e725c",
+      "title": "서울 재건축 부담금 4.4조 육박…오세훈 \"재초환 전면 재검토\"",
+      "source": "아시아경제",
+      "published_at": "Mon, 28 Dec 2026 01:31:29 GMT",
+      "summary": "서울 재건축 부담금 4.4조 육박…오세훈 \"재초환 전면 재검토\" 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42ekExcmVySmNjZlJSa2VLdVlDdWc1N0ctdkFDN2MwMnBQNmxhcUp0d0V1cjg0WFM5WWxJQ2lreHBRQkgzOTJWUjVaSXdqSlVfNzFrejVGb2RKMHdQLXhtaQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "84ea7732d7",
+      "title": "서울 시흥4구역·신촌역세권 재개발 본격화…2967가구 공급",
+      "source": "국토교통신문",
+      "published_at": "Thu, 24 Dec 2026 09:09:51 GMT",
+      "summary": "서울 시흥4구역·신촌역세권 재개발 본격화…2967가구 공급 국토교통신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yRDlIQ2NNYXN6YTdQcmQ5MmZGR01oSXdWZjBETF9ERkRVQ1lVNnhIREM3cGM5TDJYelpabmROMkdkS3VzWF9EOVhEbGdIYjdtaF94UDFmMV9wZHBEOWREN1hoaHZqSjA?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "1a954a5927",
+      "title": "모아타운 묶어 대단지로… 서울 '하늘채 타운' 확산",
+      "source": "파이낸셜뉴스",
+      "published_at": "Sun, 27 Dec 2026 09:39:07 GMT",
+      "summary": "모아타운 묶어 대단지로… 서울 '하늘채 타운' 확산 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uaDh0MUhtRGhtclJPalpKMGVxQno4V2lVNE4tY3FWOTI4WjdyWG9ldF9WRHpnQ1k1N1ItWnJqWUxUS3BNdXZpQTJ6QWdmMVZpTV80bE9mYlEzQQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "b856487130",
+      "title": "구청장이 매일 챙긴 재건축 성과 톡톡…강남구, 서울시 정비사업 종합평가 ‘우수’",
+      "source": "서울시티",
+      "published_at": "Fri, 25 Dec 2026 07:45:45 GMT",
+      "summary": "구청장이 매일 챙긴 재건축 성과 톡톡…강남구, 서울시 정비사업 종합평가 ‘우수’ 서울시티",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xZEFHOVFxS3paNFpIWDZqdjVPT3dJUmppNGdmY09XR09iYl8xZ01RbFAxTGc5MEVib1NVX0hWMUpSV2dERzhRN1JjNkpTLWFjRkNXTm9veWVRak53S2NJcllyT2xaSUZIYnpGWm1MVQ?oc=5",
+      "districts": [
+        "강남구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "d7de892f04",
+      "title": "공공기관 174곳 지방 간다는데…서울역·수서역에 쏠리는 눈 [시장톡]",
+      "source": "한국경제",
+      "published_at": "Thu, 24 Dec 2026 04:30:02 GMT",
+      "summary": "공공기관 174곳 지방 간다는데…서울역·수서역에 쏠리는 눈 [시장톡] 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vSmw1SUFYY0ZCMU5JYWRLSEtKWU8tTTB1T29RNHpUNDF1cHRreUlOcVV0ZjRpVmM2QS1UeE5PSUp2dDZiaG5wT2ppSkgzYVJ3VkN6MWlhN3BfZw?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "d9b0463bb0",
+      "title": "文 정부 국토부장관 \"강남 집값 잡기로는 실패…주거 복지 강화해야\"",
+      "source": "스트레이트뉴스",
+      "published_at": "Sat, 26 Dec 2026 08:00:00 GMT",
+      "summary": "文 정부 국토부장관 \"강남 집값 잡기로는 실패…주거 복지 강화해야\" 스트레이트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50bm1WdVhROGNkVnBGbVVrNW15SjNJdmhqZkxwenEzTzZqbnN5V1hleUZHRk9XanpUb3Jjd3RvVTBkVFBoLU12Y0F3RVQ4cUVfQnJjUWVOWEFoMy0zcUVLYXhNb01nYi1acDU1N1NMOXQzQkU?oc=5",
+      "districts": [
+        "강남구"
+      ],
+      "category": "정책·세금"
+    },
+    {
+      "id": "6b3f6a340e",
+      "title": "서울 전역·경기 12곳 토지거래허가구역 6개월 연장…수도권 부동산 규제 유지",
+      "source": "https://www.thedailyeconomy.kr/",
+      "published_at": "Mon, 21 Dec 2026 06:15:31 GMT",
+      "summary": "서울 전역·경기 12곳 토지거래허가구역 6개월 연장…수도권 부동산 규제 유지 https://www.thedailyeconomy.kr/",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCdFlmdmtnWWxoWUZjQVZlbVp6ZGlFRE90bVJoNTlkRl9HMk16OTliY1pRMUNwcm9lcWJrTEZONVhheEhZOGluRVZOT3VZdlo2RHZHUW9ZXzQzOVUxNk81aDNJZUdseUJhN1IzWm55My0?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "1a6d9e4ad5",
+      "title": "성남시, 국토부 아파트 토지거래허가구역 6개월 연장에 유감 표명",
+      "source": "매일일보",
+      "published_at": "Mon, 21 Dec 2026 22:15:15 GMT",
+      "summary": "성남시, 국토부 아파트 토지거래허가구역 6개월 연장에 유감 표명 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VSlFWM05Oc1VFdHA5UGFzWXBmOTNZTjhUSFhvX2Vid0d6TE5rQUEtaDRMQk40X19CYVM5aXlmZW53Z1dZRmNzWEpmSmFIRnhvZ2hPaURyLWxjd3hJN1NFcDItSWQ?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "bb90d6728b",
+      "title": "[정지서의 조곤조곤] '강남불패'라는 이름의 풋옵션",
+      "source": "KB Think",
+      "published_at": "Sun, 27 Dec 2026 23:42:13 GMT",
+      "summary": "[정지서의 조곤조곤] '강남불패'라는 이름의 풋옵션 KB Think",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kM1NTUkR3WklUcU5CYXh5X1Y0eE41Nm9vajdQWERCTEc4MTVMMEgtSl9qd1dYUlFrNUkzSXdlYzQ1dFhlZmxVVWpRUzE2bnB5NHIzLVREN3I1VExmOHpzaUFsTTVaT0tmTXZxLXFEUUVMZw?oc=5",
+      "districts": [
+        "강남구"
+      ],
+      "category": "정책·세금"
+    },
+    {
+      "id": "1a7cd70064",
+      "title": "[성명] 주택연금-안심신탁 연계, 부동산거품 지지대 역할 우려한다",
+      "source": "경제정의실천시민연합",
+      "published_at": "Mon, 21 Dec 2026 05:20:06 GMT",
+      "summary": "[성명] 주택연금-안심신탁 연계, 부동산거품 지지대 역할 우려한다 경제정의실천시민연합",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1PYlV5WnFEeHZhTnpjVWswYXNnMHAtV2hGTWppSzg0ZnptYnNMaFREZy02Yk16UzFOZ2VnYXlJOGFIb0Z6MFhr?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "a4df1bfbe9",
+      "title": "[기자수첩] 15억 선 그어 집값 잡는다더니…기준선 밑 매수 쏠림 키웠다",
+      "source": "센머니",
+      "published_at": "Sun, 27 Dec 2026 01:18:00 GMT",
+      "summary": "[기자수첩] 15억 선 그어 집값 잡는다더니…기준선 밑 매수 쏠림 키웠다 센머니",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EN1R2NUN6T0RnNG1rY21WVXNkdWxmaFcycmptc2Zaa3czNnVPRmY3NnZyZnRzTUk4UjVnSnlnRWo1aGE1MTFDS09OTHljMGJiaFM5dEtVZko1ckRldWZNQUF6cVlVQlpFRmxISA?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "4330dfd581",
+      "title": "내년 전국 집값 0.6% 하락 전망…주택 공급 부족에 2028년 급등 가능성",
+      "source": "서울뉴스통신",
+      "published_at": "Wed, 23 Dec 2026 06:45:00 GMT",
+      "summary": "내년 전국 집값 0.6% 하락 전망…주택 공급 부족에 2028년 급등 가능성 서울뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05bXRMLVZxLTRvbUtVQVFqNjk0MmJoR003WE1Ddm5qN3M4RXlxOWV4SlBPakc1cmFQUENDbzdieWFXMWtXYllBaEhxUnJzYWUtNWdUd2VyYTZWWFU2cEhoTDJUVFBXaUhDRmtrbQ?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "36aa016f05",
+      "title": "이재명 정부 집값 역설… 강남 하락·성북 급등",
+      "source": "뉴스로드",
+      "published_at": "Thu, 24 Dec 2026 07:01:38 GMT",
+      "summary": "이재명 정부 집값 역설… 강남 하락·성북 급등 뉴스로드",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9POERqMDltU1JJbG9KbXB2YU5qUm5xd2kxN2cyMjZ2dHlVOXJVd25feTk4ZDhaRTVIVlpTak5UY0ctb0hsWk1DQkhQczFJNktCdGl4STlTMTVOUGU4STZSWm4xa2pUTmRDMHBN0gFvQVVfeXFMUG45Sk55RFB0VHE0RDQwYjVfdjJ6SHZqeVZ1c0lpeGVQMW03Ny1SRExQWUNHVUd3U0o3T3RzX1NfRVJDMW1EMjdxdHdzMGJkRHVMSzVvSzh4S1l2SGt5aWJ0TkpyR1daeTBGTE5wQU5v?oc=5",
+      "districts": [
+        "강남구",
+        "성북구"
+      ],
+      "category": "정책·세금"
+    }
+  ]
+}

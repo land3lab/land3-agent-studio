@@ -1,0 +1,145 @@
+{
+  "pack_id": "daily_2026-12-28",
+  "cycle": "daily",
+  "label": "일간 부동산 브리핑 (2026.12.28)",
+  "collected_at": "2026-12-28T10:57:43+09:00",
+  "item_count": 12,
+  "hot_districts": [
+    [
+      "강남구",
+      2
+    ],
+    [
+      "노원구",
+      1
+    ]
+  ],
+  "items": [
+    {
+      "id": "8c97c671c9",
+      "title": "서울시-전국재건축조합연대 간담회…\"공급막는 재초환 재검토해야\"",
+      "source": "매일경제 마켓",
+      "published_at": "Mon, 28 Dec 2026 01:30:00 GMT",
+      "summary": "서울시-전국재건축조합연대 간담회…\"공급막는 재초환 재검토해야\" 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qT1Jzb1JaY3dldVUwR0VhUHlSTHh1QlRTRWlwbUZkWjhhOE82RHJaaU0yQXJwTWxhYzlhV2lHMDBocElYNng2a3VSREhMelg2aGc?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "31d84e725c",
+      "title": "서울 재건축 부담금 4.4조 육박…오세훈 \"재초환 전면 재검토\"",
+      "source": "아시아경제",
+      "published_at": "Mon, 28 Dec 2026 01:31:29 GMT",
+      "summary": "서울 재건축 부담금 4.4조 육박…오세훈 \"재초환 전면 재검토\" 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42ekExcmVySmNjZlJSa2VLdVlDdWc1N0ctdkFDN2MwMnBQNmxhcUp0d0V1cjg0WFM5WWxJQ2lreHBRQkgzOTJWUjVaSXdqSlVfNzFrejVGb2RKMHdQLXhtaQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "36d8534a4b",
+      "title": "팔지도 않은 집에 억대 부담금… 재건축 비상",
+      "source": "매일일보",
+      "published_at": "Mon, 28 Dec 2026 01:42:30 GMT",
+      "summary": "팔지도 않은 집에 억대 부담금… 재건축 비상 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RbzQ3ZVRFaVVMVHJEWVctbmNpMktZQ2tEN2VINEJpYkpSVHVaYi0tVlRlVFVlNENUU09zak5RS0ZTZHdDbTdaOTZOYWZlS09xRGd4STNSVkxvd1VNZFFyNDJRNXk?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "5de3e971dc",
+      "title": "서울 재건축 부담금 4조3595억 예상…市 \"재초환 전면 재검토 촉구\"",
+      "source": "뉴스1",
+      "published_at": "Mon, 28 Dec 2026 01:30:00 GMT",
+      "summary": "서울 재건축 부담금 4조3595억 예상…市 \"재초환 전면 재검토 촉구\" 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CRW8tRTVkaGtfa2JQSTZGN2ljSHJKeHNRcTFHbElpRExaMXFDR0toZG5jSW9GN29DMV9SZ1QzajlPWlJOS1AtaEtGeVFkcHFOSDgwYkd2M1dlN28?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "6be5a3fa91",
+      "title": "오세훈, 전국 재건축 조합과 한목소리…\"재초환 재검토해야\"",
+      "source": "뉴스핌",
+      "published_at": "Mon, 28 Dec 2026 01:30:00 GMT",
+      "summary": "오세훈, 전국 재건축 조합과 한목소리…\"재초환 재검토해야\" 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxYjR6YWcyWnp0ZDhSN2JBMHVuSlRGTVBGeW9pRkVTMEpqUEY5Z01Zd1VlQ1lJTEhHZkw3bWtqNHlGT05YeHJ1WHp2VVZ2TEhQUlJpbTFfcU1kWDNw?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "504baddf55",
+      "title": "노원구, 재건축 속도전… 서울시 정비사업 종합평가 우수",
+      "source": "한국주택경제신문",
+      "published_at": "Mon, 28 Dec 2026 01:29:02 GMT",
+      "summary": "노원구, 재건축 속도전… 서울시 정비사업 종합평가 우수 한국주택경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJQXA5RHRpUm10WXhuZWR2REFHUlVfV05tZUJpaDR6SktJaDNTQ3plN0JOSHVZUHZHZTQwVjJpRDdfaHBNdWNKb3NYazNKbWcxYUF4RktIaElld0xyTDlFR3hwaTE0QW0w?oc=5",
+      "districts": [
+        "노원구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "409329c320",
+      "title": "서울 재개발·재건축 31만 가구 착공 계획, 2030~31년에 절반 넘게 몰렸다",
+      "source": "고령자주택신문",
+      "published_at": "Mon, 28 Dec 2026 01:23:32 GMT",
+      "summary": "서울 재개발·재건축 31만 가구 착공 계획, 2030~31년에 절반 넘게 몰렸다 고령자주택신문",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uU2lGakxxblVKSDZON0pJTmNBLU15NlBpZGJlSXZQYTZraTB1MUJJMHJOM0ZocGlaN2NnTUo0c0toSmpHVEhza2hycEJsYi1aaEtCM3h1Z2VUa09mQnhZZThpbzgwcmxOd1V6aXV2NFFVZw?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "3e11d607d2",
+      "title": "강남 재건축 부담금 부과 D-2… 오세훈, 재건축조합과 긴급 간담회",
+      "source": "조선일보",
+      "published_at": "Mon, 28 Dec 2026 01:41:00 GMT",
+      "summary": "강남 재건축 부담금 부과 D-2… 오세훈, 재건축조합과 긴급 간담회 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdWx1UlI1S0pEdkIyS2Njb0hYQUpQZkZHdkZHVkpycHRYdmFldTNmWF9Ja19nTmc1Slk5eVRyM3ZHRUNwaHVVR2JFSUVxMmxBdW9nN25RODlpU2tESWlMVXZfVUw1VXZ4Mk5VYl84aGEtc25HcGFpdGd0dTltcm9rR1M0ZHR2Sl95bm1uZUc4RHI?oc=5",
+      "districts": [
+        "강남구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "bb90d6728b",
+      "title": "[정지서의 조곤조곤] '강남불패'라는 이름의 풋옵션",
+      "source": "KB Think",
+      "published_at": "Sun, 27 Dec 2026 23:42:13 GMT",
+      "summary": "[정지서의 조곤조곤] '강남불패'라는 이름의 풋옵션 KB Think",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kM1NTUkR3WklUcU5CYXh5X1Y0eE41Nm9vajdQWERCTEc4MTVMMEgtSl9qd1dYUlFrNUkzSXdlYzQ1dFhlZmxVVWpRUzE2bnB5NHIzLVREN3I1VExmOHpzaUFsTTVaT0tmTXZxLXFEUUVMZw?oc=5",
+      "districts": [
+        "강남구"
+      ],
+      "category": "정책·세금"
+    },
+    {
+      "id": "f9197ee56a",
+      "title": "한 달 만에 2억 넘게 빠졌다…은마아파트 집주인들 '울상' [시장톡]",
+      "source": "한국경제",
+      "published_at": "Sun, 27 Dec 2026 21:30:04 GMT",
+      "summary": "한 달 만에 2억 넘게 빠졌다…은마아파트 집주인들 '울상' [시장톡] 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qQWFBVDJpd18xSkhUTURRRHFBZEVKVkVmMVBiRVZMaU9lTjFidl9uLU9qS2V6Q1g2cUNRNnJMcWJpaFZETG1RLS1zeXk3Y3d4UFBRbjFRR1BHUQ?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "c417bdb35c",
+      "title": "내년 서울 집값 ‘보합·완만한 상승’ 전망…대출 규제·美 금리 변수",
+      "source": "서울뉴스통신",
+      "published_at": "Sun, 27 Dec 2026 23:30:00 GMT",
+      "summary": "내년 서울 집값 ‘보합·완만한 상승’ 전망…대출 규제·美 금리 변수 서울뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9COFhfQVBUNHRPbEw2c2dxaExzb1ZSTjJpa290NFY3YXFyQmFfNmRyYnhfc0Z0X2oxZ2hwLUpBdm00bGNUYV9ZRmFsMFUzSEpIRm5EYUhjenZzOENXNURwTGZ3ampUOW9EanlIZg?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "d187dd3d4d",
+      "title": "지방 준공 후 미분양 2만3000가구…취득세 감면 연장 ‘불투명’",
+      "source": "https://www.thedailyeconomy.kr/",
+      "published_at": "Mon, 28 Dec 2026 00:34:14 GMT",
+      "summary": "지방 준공 후 미분양 2만3000가구…취득세 감면 연장 ‘불투명’ https://www.thedailyeconomy.kr/",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEWERlMW1WTjJMcUVpUm9VNk5QYS1xajZUYzRmWGZOZWFXOXM1UDJSenJjX24ydWNLeVdoek1BM2ZBVGgyZUFHZGVzMEVScGF0RDB1aWdsM25laEN6M0RDOGx6OEdEMGp2aHQzcVdGNk4?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    }
+  ]
+}

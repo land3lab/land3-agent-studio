@@ -1,11 +1,11 @@
 {
   "latest": {
     "daily": {
-      "pack_id": "daily_2026-12-27",
+      "pack_id": "daily_2026-12-28",
       "cycle": "daily",
-      "label": "일간 부동산 브리핑 (2026.12.27)",
-      "file": "daily_2026-12-27.json",
-      "collected_at": "2026-12-27T10:14:05+09:00",
+      "label": "일간 부동산 브리핑 (2026.12.28)",
+      "file": "daily_2026-12-28.json",
+      "collected_at": "2026-12-28T10:57:43+09:00",
       "item_count": 12
     },
     "weekly": {
@@ -26,6 +26,14 @@
     }
   },
   "packs": [
+    {
+      "pack_id": "daily_2026-12-28",
+      "cycle": "daily",
+      "label": "일간 부동산 브리핑 (2026.12.28)",
+      "file": "daily_2026-12-28.json",
+      "collected_at": "2026-12-28T10:57:43+09:00",
+      "item_count": 12
+    },
     {
       "pack_id": "daily_2026-12-27",
       "cycle": "daily",
@@ -147,5 +155,5 @@
       "item_count": 25
     }
   ],
-  "updated_at": "2026-12-27T10:14:06+09:00"
+  "updated_at": "2026-12-28T10:57:46+09:00"
 }

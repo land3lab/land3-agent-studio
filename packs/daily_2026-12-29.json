@@ -1,0 +1,153 @@
+{
+  "pack_id": "daily_2026-12-29",
+  "cycle": "daily",
+  "label": "일간 부동산 브리핑 (2026.12.29)",
+  "collected_at": "2026-12-29T13:08:27+09:00",
+  "item_count": 12,
+  "hot_districts": [
+    [
+      "서대문구",
+      1
+    ],
+    [
+      "영등포구",
+      1
+    ],
+    [
+      "중구",
+      1
+    ],
+    [
+      "중랑구",
+      1
+    ]
+  ],
+  "items": [
+    {
+      "id": "afd9b5c4a7",
+      "title": "[서울시 팩트브리핑] 전 시장 재임 시절 재개발·재건축 사업이 대거 무산돼 주택공급 기반이 무너진 것이 사실입니다",
+      "source": "서울특별시",
+      "published_at": "Tue, 29 Dec 2026 00:49:01 GMT",
+      "summary": "[서울시 팩트브리핑] 전 시장 재임 시절 재개발·재건축 사업이 대거 무산돼 주택공급 기반이 무너진 것이 사실입니다 서울특별시",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXY3ZDSGp0VkViU0YzN1M4Nm5zSlBfMHo4alFPNFE1VXJmVkxReGFJdnFTaXdsZkwtV05hQnlNVVg2SDhOSFlyQXlDUGJiQmNqYTBJLWtWZ0s?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "4f171303fd",
+      "title": "서울 재건축에 드리운 '4.3조원' 부담…공급 확대 변수로 떠오른 재초환",
+      "source": "더퍼블릭",
+      "published_at": "Tue, 29 Dec 2026 02:06:38 GMT",
+      "summary": "서울 재건축에 드리운 '4.3조원' 부담…공급 확대 변수로 떠오른 재초환 더퍼블릭",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KVVlQYllFMFJ3aWRuM3JtV1NHYzVCbVFMcXpqZ0EzV1V6YVMzRHdITTdELUlKWWFWTURfc1JRdC1PUUlldlhxaW5icWJFLVFxVDNwc0hwZDZwZDBHU2daTUthS1V1VWFVem840gFvQVVfeXFMTTJ1bjZuQlNjRGJWRklNQW5vTkx4b2hLenk4c3FFeTRjckRlSjNYZDJwajFMRmlURjZFR2ZKWmZaR0tqdEpJT2NpY2hUZlA3dDVoeTBja1JBRE8ybWx2SW1jbXlaOF81X1VQaUdNSkFZ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "e7ef4dfa06",
+      "title": "서울시, 이주비 대출 확대·재개발 용적률 완화 등 법 개정 건의",
+      "source": "KBS 뉴스",
+      "published_at": "Tue, 29 Dec 2026 02:31:33 GMT",
+      "summary": "서울시, 이주비 대출 확대·재개발 용적률 완화 등 법 개정 건의 KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUVDZ2emVNR3dyOW9lQUVkRWh6UW9rSjFyWjNrekVTaXU0akFHX004QVJWOWpNQVdnWWVQTFdKZEhEMlRzeEtEM01abWlOM3NFS2xsY0FCTHFQal94bVdRRGxyaGtEREN4d29LWjN3?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "3fd4d32469",
+      "title": "도림1구역, 공공재개발 건설업자 현설에 2개사 참석",
+      "source": "한국주택경제신문",
+      "published_at": "Tue, 29 Dec 2026 01:43:03 GMT",
+      "summary": "도림1구역, 공공재개발 건설업자 현설에 2개사 참석 한국주택경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10c0owZW5DSjg4bHk5ZHk5VnAzemJGMjNFX2pEd01ZX3RHZEtpcHlSbEtHTjdJWjJKUGUxZEZvX3FmSkViVnFHWHNUVXRVSlBoSVdwQ1JtYTVObzFxbWR0cTZuZ21rc3Fh?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "a156236c90",
+      "title": "서울시, 주택공급 가로막는 재초환 전면 재검토 촉구… 전국 재건축조합과 긴급 간담회",
+      "source": "서울시티",
+      "published_at": "Mon, 28 Dec 2026 22:08:01 GMT",
+      "summary": "서울시, 주택공급 가로막는 재초환 전면 재검토 촉구… 전국 재건축조합과 긴급 간담회 서울시티",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93ekRXM094SUJ1Z3plTkI2cHZfZVRycmczUFFRTFJJYWlua0hzaEZJMlNKMUpfd1YwVUVTU3JXZmZsbVhnaFJYckJvek82R3Q0LWYyY1dBTmZQZHlGRmIxZlFXaWtHRkxCaG9JTW1VRQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "64d616d7a3",
+      "title": "서대문 좌원상가·영등포 영진시장, 재개발 사업시행 인가",
+      "source": "연합뉴스",
+      "published_at": "Tue, 29 Dec 2026 02:52:37 GMT",
+      "summary": "서대문 좌원상가·영등포 영진시장, 재개발 사업시행 인가 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrZDNwOWN3VXhMUzZxOWYzNlZDazlkbjNWeV9OOFFUQWtDRTZWQS1fRElQSll6eDczOFJwNnRMNTRLcU1XN0tCMHN3QkVpekdhdkdMRXhRSmhzM0HSAWBBVV95cUxPanAybU1JVVJ2ZjM5NTl4M1U3M1Z1YmREOFpIcy1CNGdBNmRPcUVQWnJ2U0Y4LXZXLWY1TkptVVd3NUJMNzZRdmhWb29HNnJETnFTNVc2WDZ5OEtRRnRsYVA?oc=5",
+      "districts": [
+        "서대문구",
+        "영등포구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "1c1686a5b4",
+      "title": "재개발 발목 잡힐라…서울시, 한양도성 세계유산 등재 철회까지 ‘초강수’(종합)",
+      "source": "이데일리",
+      "published_at": "Tue, 29 Dec 2026 02:39:24 GMT",
+      "summary": "재개발 발목 잡힐라…서울시, 한양도성 세계유산 등재 철회까지 ‘초강수’(종합) 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWWdvcUZuRnExbE4xUVYxanR6VWdKazlGY01hSVRZa0IxMURUYkx1QnBEZHc5ZDNuQU5VUWxuYVlPQXQ4T0FzbTlKaUxsZlkxdkc4ZFdjQXUtQTN4SVluaVBpVTI2SWt4Nkszc0w2YlROTkl2OEJsLWdUemlyMlFuRg?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "2b5606e1e1",
+      "title": "중랑구, 중화5구역 공공재개발 정비사업 서울시 통합심의 통과",
+      "source": "문화일보",
+      "published_at": "Mon, 28 Dec 2026 21:55:19 GMT",
+      "summary": "중랑구, 중화5구역 공공재개발 정비사업 서울시 통합심의 통과 문화일보",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBScU9CSjNzb3BzOGlFZVdWRDBlcnZvSnNSVXctMmRibmYyQ0VGZHRMaFBhaXBvSnY3OXNHNEk1U3V5eWFJcDdpMHIzeTZKcXRV?oc=5",
+      "districts": [
+        "중구",
+        "중랑구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "839ac6e98e",
+      "title": "[기자수첩] 국토교통부 미확정이라더니 나흘 만에…수도권 허가구역 묶어둬",
+      "source": "센머니",
+      "published_at": "Tue, 29 Dec 2026 01:16:01 GMT",
+      "summary": "[기자수첩] 국토교통부 미확정이라더니 나흘 만에…수도권 허가구역 묶어둬 센머니",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsbjRMaFBrWThxMHFtMXFIWUtaZ2NBTUxQODVDM1F4WkJLQjJab0xOZko4OExHSVdzd1dHd2E0cEFTN2lTcTY1SmpFZmtxQWc?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "6ada1a962a",
+      "title": "\"전세 2억 줘도 원룸 못 구해\"…서울서 방 구하다 '한숨'",
+      "source": "한국경제",
+      "published_at": "Tue, 29 Dec 2026 01:12:26 GMT",
+      "summary": "\"전세 2억 줘도 원룸 못 구해\"…서울서 방 구하다 '한숨' 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HR2pucTNWaGI4OGpUbVl6RlVKQUxYWmktb2YtMnR2N0xwc1NyeVFFeDlOVFUxTjl2bjNSb2xXQmtLcXI0d3luQzR2WU9ob3BiSUNjWHBVNXZodw?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "c578f677fc",
+      "title": "[아유경제_부동산] 아파트 단지 내 공공보행통로 ‘상시 개방’… 국토부, 지구단위계획수립지침 개정",
+      "source": "아유경제",
+      "published_at": "Tue, 29 Dec 2026 02:52:42 GMT",
+      "summary": "[아유경제_부동산] 아파트 단지 내 공공보행통로 ‘상시 개방’… 국토부, 지구단위계획수립지침 개정 아유경제",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NdEh6bHFGdGVjekpBbEdLZlN0a25vYUpIT1lxTzE4dTc2enlqU1JkQ21sYUFoUTRfYTlySDc3b3pHX25QYUFGRzdFZjZRNHl1U1lSN0hSOGRhX3lUN0lrMFB1dzdDTEtWeUZF?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "e53ff844cd",
+      "title": "아파트·빌라 한계 넘을 도심블록형 기본주택 논의",
+      "source": "스페셜경제",
+      "published_at": "Tue, 29 Dec 2026 02:30:25 GMT",
+      "summary": "아파트·빌라 한계 넘을 도심블록형 기본주택 논의 스페셜경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIdVZIOUhjOVBXVDUyQVRDN0p2cGdXZ09OQ1RjNUFiM0pCWkNQR3VjbmZEcVFTTWRuaHZtcFlvbWt5Z0xpSThIeHhGdF9uR3VHM29QTkVNNHN2RWJsU1QwUE5yVnFZbmY2bVhLVA?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    }
+  ]
+}

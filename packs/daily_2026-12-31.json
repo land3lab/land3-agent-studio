@@ -1,0 +1,149 @@
+{
+  "pack_id": "daily_2026-12-31",
+  "cycle": "daily",
+  "label": "일간 부동산 브리핑 (2026.12.31)",
+  "collected_at": "2026-12-31T11:13:42+09:00",
+  "item_count": 12,
+  "hot_districts": [
+    [
+      "강남구",
+      4
+    ],
+    [
+      "용산구",
+      1
+    ]
+  ],
+  "items": [
+    {
+      "id": "905adb0c31",
+      "title": "5억 빌라, 33억 됐다…재개발 고수가 찍은 ‘서울 빌라’ 19곳",
+      "source": "중앙일보",
+      "published_at": "Wed, 30 Dec 2026 10:20:15 GMT",
+      "summary": "5억 빌라, 33억 됐다…재개발 고수가 찍은 ‘서울 빌라’ 19곳 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sNXFWUDJNazFQTUg0UGcxeGhJdjM1bHlYdHBZbjNHekZvd0UtZFVsS25fM3ZWVFVlR0VHMC1lck5VRHVGWkZiYmN2TTd1QlU4VkRFQXJR?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "51730c624b",
+      "title": "반포현대 재건축 부담금 175억…강남권 첫 부과",
+      "source": "경북매일",
+      "published_at": "Thu, 31 Dec 2026 01:35:00 GMT",
+      "summary": "반포현대 재건축 부담금 175억…강남권 첫 부과 경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ScE9hVDZ0VFc2WEZrblZEeEoyMTZuUXVzcFR4TlJ4UEhoVTY2dnVIQWNDektLSEh6RnlwT09tUjFPWVFVbmxwRy1oWGJvWjh3blp2MXF3Ukt2dw?oc=5",
+      "districts": [
+        "강남구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "1033fb63f7",
+      "title": "[부동산 프리즘] 강남 재건축 첫 재초환 현실화…반포현대 1인당 2억1850만원 부과",
+      "source": "https://www.moneystorm.kr/",
+      "published_at": "Thu, 31 Dec 2026 00:04:16 GMT",
+      "summary": "[부동산 프리즘] 강남 재건축 첫 재초환 현실화…반포현대 1인당 2억1850만원 부과 https://www.moneystorm.kr/",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fNFJxVDBUTzJoYzFKenhVSFl4aWtrTkhjVUFCdVk4YXB3OGxTdzRGeFdYR2paM0hzUlRESjF6TU50V2hnNkxWekV5djFCRGN2UkJVNVFZamktZUNzc0Z2cnhHeW5wdU8wVXdB?oc=5",
+      "districts": [
+        "강남구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "347a033b42",
+      "title": "조합원당 2.2억 부담금 폭탄…서울 53개 재건축 단지 긴장",
+      "source": "서울경제",
+      "published_at": "Thu, 31 Dec 2026 00:41:34 GMT",
+      "summary": "조합원당 2.2억 부담금 폭탄…서울 53개 재건축 단지 긴장 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzY1R0NlJiYVdiajZjMHpsTXZxYVQ2MzR0NTJZNElwZ2F2bDBYWnU3OGlGQVA1b3VXcXRZbUNoYXo2THJUck1SOXp0QVQ0dktoQ3fSAVNBVV95cUxPcTZfclAzOU5xUnN4WDI5TEMxcEJiWFpfYThweVRqYTNMaDFNcXZxWUhIYUFuY2FGcGd2Q0F1RUZCUXAxUm0xUDk1U1JsRW1WV1p1UQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "d5bf992b5b",
+      "title": "반포현대에 날아든 2억짜리 고지서…강남 재건축 ‘부담금 폭탄’ 현실화",
+      "source": "주간조선",
+      "published_at": "Wed, 30 Dec 2026 15:02:13 GMT",
+      "summary": "반포현대에 날아든 2억짜리 고지서…강남 재건축 ‘부담금 폭탄’ 현실화 주간조선",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hZHRVcGlTNS1mSEJHNmV3am15R0x3dG9XRmZyQ3VjSkU1R3cxVFFLeXFTSHo0QkVzeU91dHlqUjN0YVgxSm80NUppQU1reWk5THhLZGxQSHJkc2M1ZXQ3eG9oZGxRREZuOFRJ?oc=5",
+      "districts": [
+        "강남구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "763f45842b",
+      "title": "'강남 1호' 반포현대 재초환 부담금 부과…1인당 2억1천850만원",
+      "source": "연합뉴스",
+      "published_at": "Wed, 30 Dec 2026 22:30:20 GMT",
+      "summary": "'강남 1호' 반포현대 재초환 부담금 부과…1인당 2억1천850만원 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvSGFWRlpsYTZUYktUdHZOUVZ5eEY3RVVESGhFY3M0eTd1S21zXzd4bVZsaExwWVNoRU1BZXBYbWd5Sk1LanhCNV9qQWRSZy1ueEdXUVBBZ1VSbVXSAWBBVV95cUxPUzNTb3plTXA3WW1VR1dZcWZDblFFaUNVVUVsS3dZYndGRjh1eDhOMjdkTi1wR3lZRFBsc1BkT0U4eUhkUExJNDdTam5FQnpuU3dhVEpsSGxBOEJhU2FYeUY?oc=5",
+      "districts": [
+        "강남구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "f8dd9729a8",
+      "title": "재건축 초과이익환수 본격화하나...반포현대 조합원당 2.2억원",
+      "source": "M이코노미뉴스",
+      "published_at": "Wed, 30 Dec 2026 23:47:26 GMT",
+      "summary": "재건축 초과이익환수 본격화하나...반포현대 조합원당 2.2억원 M이코노미뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvYmY3UGZmZXZmRDFoZDF1cGZEWnp0TEttVDZWZHo2NURvaUh1cUNlcEdmLXVjdU5tQ19YVmZ3UEJhamQ5cmN4c1l5a1EtTGdmY3VyeFBsQVRYQ0FLUERpTE9WcFVHdnc?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "a5641ee815",
+      "title": "용산 원효로1가 역세권, 정비구역 지정…최고 40층·2743세대 재개발",
+      "source": "디벨로퍼뉴스",
+      "published_at": "Thu, 31 Dec 2026 02:05:26 GMT",
+      "summary": "용산 원효로1가 역세권, 정비구역 지정…최고 40층·2743세대 재개발 디벨로퍼뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JSHVCNlBsakladjFLNmhzZF9fNWZ6ZmxQTXRla2NxNFdpQ3p0Si0wQVBseTNMWXVNeEpLelN2VmNZcEMyU0p5WFYwM2F1SlpXaUZXbkdLRFRkS0xzQ3pJT1RXNUdJN3V4?oc=5",
+      "districts": [
+        "용산구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "ee53ffb7df",
+      "title": "한국부동산원, 국토부 공직복무관리 평가 우수기관 선정",
+      "source": "매일일보",
+      "published_at": "Wed, 30 Dec 2026 07:02:00 GMT",
+      "summary": "한국부동산원, 국토부 공직복무관리 평가 우수기관 선정 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DOHMtQm9YSUNVV0diU1F5UkhQekJuQy1ndFpLbGRKNk5yazVzOFBwdUJiMVBvQmYzX1plWnhHcERDZENxQjdWUUlqZ2xFWjhBQnNmZHNKNm10THQ1OFdiakJ1ZW0?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "8352bf9175",
+      "title": "부동산원, 국토부 공공기관 공직 업무 평가 '우수 기관'",
+      "source": "신아일보",
+      "published_at": "Wed, 30 Dec 2026 07:03:07 GMT",
+      "summary": "부동산원, 국토부 공공기관 공직 업무 평가 '우수 기관' 신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6T0RqdVFhWHNOQjlOQWh2SmRMcUU2Xzc5bktmOExfQ2t1ckNmaVNHb2hGRWsxS0xPWl9Yd1JNekxXUTVvLVpTcDNqanFrMEpFdnhpZlg4ZWJDd3VMRWpJQ0tNMXlUV0RneVpkQTlsNmY?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "6e04d2b459",
+      "title": "한국부동산원, 2026년 국토교통부 산하 공공기관 공직복무관리업무 추진실적 평가 우수 기관 선정돼",
+      "source": "내외일보",
+      "published_at": "Wed, 30 Dec 2026 15:03:25 GMT",
+      "summary": "한국부동산원, 2026년 국토교통부 산하 공공기관 공직복무관리업무 추진실적 평가 우수 기관 선정돼 내외일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hUm1DNXlSdGdNMXJrX2tjM3h6aklZV2V6V0t3RDRkSVR1SzQyaVVvNlVOWk50ai1hbFhPSGc1WldEZC1qWWJHQmtqcWRINkhuVG1ZaTVEMWh3eWRWM3c0OVJNZTBVZHc0OFZGeG5NNA?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "18fac516d5",
+      "title": "한국부동산원, 국토부 공직복무관리 평가 ‘우수 기관’ 선정",
+      "source": "스포츠동아",
+      "published_at": "Wed, 30 Dec 2026 09:02:55 GMT",
+      "summary": "한국부동산원, 국토부 공직복무관리 평가 ‘우수 기관’ 선정 스포츠동아",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Tc29SX0Jqc1hlT21sY2Z2Sk45UXY2QUFzNzkwdzNxQmNJME9oY1JYY1A4RHhfOWYySzlLZ0k2Q3BzbUlLTjZPdm9LbC1ZMGtHT0M0Q2xrWG1EZ0VYR1hsdnhtaUljd0xVTi1fN1poa2h4Zw?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    }
+  ]
+}

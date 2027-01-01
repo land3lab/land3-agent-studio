@@ -1,0 +1,143 @@
+{
+  "pack_id": "daily_2027-01-01",
+  "cycle": "daily",
+  "label": "일간 부동산 브리핑 (2027.01.01)",
+  "collected_at": "2027-01-01T11:30:08+09:00",
+  "item_count": 12,
+  "hot_districts": [
+    [
+      "동대문구",
+      1
+    ],
+    [
+      "노원구",
+      1
+    ]
+  ],
+  "items": [
+    {
+      "id": "edad5b089b",
+      "title": "[신년기획 / 건설업 현주소①] 목동·잠실·분당 재건축 본격화···공사비·분담금이 변수",
+      "source": "서울파이낸스",
+      "published_at": "Fri, 01 Jan 2027 00:30:00 GMT",
+      "summary": "[신년기획 / 건설업 현주소①] 목동·잠실·분당 재건축 본격화···공사비·분담금이 변수 서울파이낸스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CNUJ5aUxtNXZERUNrY3h1VjM5ZkxhdDAtV3lHUWZoLXRkc2lqTzlvMWMtWjlFd29VTUdibXY2TVF5YnRiV2xkckZVSjNNMXo1R3B4cnJpVVpsV2hycWNMRmhBcUFpZVh1bFE?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "0e46b0703d",
+      "title": "서울 전셋값 100주째 상승… 재건축 이사철 분산한다",
+      "source": "매일일보",
+      "published_at": "Thu, 31 Dec 2026 11:00:00 GMT",
+      "summary": "서울 전셋값 100주째 상승… 재건축 이사철 분산한다 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MUjFrN182a05LTU5aMmNCUzZzM0dKUUdaRkdrbTNvSTZjR09ZYTNuX3hORUVjc0pCcG5lUFdZX2RCdTNyb2c0OWJHMnQ3S1V4WVpyMkpWT3hNZzQ4Y3I0Nm0teS0?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "76514af84c",
+      "title": "새해 첫달 청약, 과천주공 재건축 등 전국 9329가구",
+      "source": "비즈워치",
+      "published_at": "Thu, 31 Dec 2026 22:37:03 GMT",
+      "summary": "새해 첫달 청약, 과천주공 재건축 등 전국 9329가구 비즈워치",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3UmVfbk1UMzhoYWFNZHJuQW1rY19vdHJMTTUzeGJrTUd5TTZmM09vNFRUYmg4QXRHZGhHbUwxS3Y4OHBraE1XOWRfaHVHZGdzS3dVM1prZzB3NjZBM3N3bGlBa3d1MmMzS3VNQUg4dUQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "9631875941",
+      "title": "[동대문구 주택정비형 공공재개발] 전농9구역 공공재개발, 서울시 통합심의서 보류",
+      "source": "한국도시환경헤럴드",
+      "published_at": "Thu, 31 Dec 2026 22:00:00 GMT",
+      "summary": "[동대문구 주택정비형 공공재개발] 전농9구역 공공재개발, 서울시 통합심의서 보류 한국도시환경헤럴드",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44ZXJtLURhZDJkWlh5QzBEMHhSV2FkeU5WSG5hQTFKbGVUZy1PWDdrSG04YlF2ZWNIWDVheF9aeUE0dEdreWw4aXdNSUd6c1I4Mmh6ZkV6di1YeEg2VEZnRG1EQ3pGdGducXV6YV9R0gFwQVVfeXFMT0hERFZMaUk4QmhCWi1BeGU2WXljeEpfcHRiTWx6a0MxWUo4YUlhMWxQS0kxazFTZjd2X2FJWjlqWGNCaWhCWkJoQ2o1MnBJLXNNNElOY2NhTGdFRWh1VTJuV3FvRnVXaF9DbnNYZmEyMA?oc=5",
+      "districts": [
+        "동대문구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "905adb0c31",
+      "title": "5억 빌라, 33억 됐다…재개발 고수가 찍은 ‘서울 빌라’ 19곳",
+      "source": "중앙일보",
+      "published_at": "Wed, 30 Dec 2026 10:20:15 GMT",
+      "summary": "5억 빌라, 33억 됐다…재개발 고수가 찍은 ‘서울 빌라’ 19곳 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sNXFWUDJNazFQTUg0UGcxeGhJdjM1bHlYdHBZbjNHekZvd0UtZFVsS25fM3ZWVFVlR0VHMC1lck5VRHVGWkZiYmN2TTd1QlU4VkRFQXJR?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "ee87c4430a",
+      "title": "[간추린 경제] 1. 재건축 부담금 '2억' 2. 서울 아파트 전셋값 보합‥매매가 5주째 하락",
+      "source": "MBC 뉴스",
+      "published_at": "Thu, 31 Dec 2026 08:02:01 GMT",
+      "summary": "[간추린 경제] 1. 재건축 부담금 '2억' 2. 서울 아파트 전셋값 보합‥매매가 5주째 하락 MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10MThZMTRnak52UWVWU2FKd01YMlN1NDN1Zk9hUF9YWElxSFpPYnJRU3E1V2w5b1RWVlgwZkRKNXQyc1ppUHZOR19VR1FRTmNuYVJkakZMd2JmbnRSNzBrMVZheExNcnZNOE1uQU90S1dFR3Z0U3NzZEdR0gF6QVVfeXFMUExXR2NnR1hEWUNRZHlaTDdMNlZmMVhRSzI4VWUtQlNlZ1oya2xMSVg3aEdLQW5QU0pNb0xDYTFEX2ZDbl9wUVNhMGNXYzlyZUZJZ0c5ZllZWTlHRnlCalVVRnl6UlhhaUZWbU1uMEtJTkV3dzR4Zmk0cmc?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "f1c38e0cee",
+      "title": "창신10구역 재개발, 신탁 시행자 지정 동의율 75% 재달성",
+      "source": "하우징헤럴드",
+      "published_at": "Thu, 31 Dec 2026 08:03:39 GMT",
+      "summary": "창신10구역 재개발, 신탁 시행자 지정 동의율 75% 재달성 하우징헤럴드",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05MS1udmxTRl9FVGFEVVJaa0p3QWdDck4xN2gxMjRnR203UUViMkVBZk51ajZJdnpVcEpRRzQtWG04LXVrVUJ1cUxCeTFrNlY0UkV4Y2lCNTI4T1J0UnlMb0RHWDR2SXJjR3ZBR2QxSm5yZEE?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "e45309eebc",
+      "title": "노원구, 서울시 정비사업 종합평가 ‘우수’ 로 재건축 속도 높인다",
+      "source": "(노원뉴스) 나우온",
+      "published_at": "Thu, 31 Dec 2026 12:15:35 GMT",
+      "summary": "노원구, 서울시 정비사업 종합평가 ‘우수’ 로 재건축 속도 높인다 (노원뉴스) 나우온",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TRmU0UHRtQTItajcwbzZvQzVZNjRZRnN3ZDZwb0s2RkVJMHNNRVJiaERHamJpYkZISmZQcDhjLUp3WU5NRXA0XzRzZm9tRlU4YWJuM04xb0RkeE1zQWUzSzNva2tabzlqUnfSAW5BVV95cUxOS2owRzJLMkhac3BpMWZZR043NUxXVFhJNVNaX0JUd3QzV1R5Z3hscmtUSFM0T29jQkxOcVdJeWx6aHRWRnN6NDVzUGVhSnlNTWpCT1g5VG45a1ZqV0NKTXRpQldYVFRHeVJrWlNkQQ?oc=5",
+      "districts": [
+        "노원구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "8e903ac0e3",
+      "title": "[인사] 국토교통부",
+      "source": "뉴스핌",
+      "published_at": "Fri, 01 Jan 2027 01:39:00 GMT",
+      "summary": "[인사] 국토교통부 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XOGVlcm5jeHR2T3VYeXZLNmUzcHF2M04zQUlMZDZrb0xNYjVXbFpCbnlPbUFURGphckdWX1dTWnlad2JMdnRzVGtxeFZheGhmNW1mT0ZkZWVPdXVT?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "013b526f13",
+      "title": "[신년사] 홍지선 \"주택공급 전격전…부동산 투기엔 엄정 대응\"",
+      "source": "더팩트",
+      "published_at": "Fri, 01 Jan 2027 00:00:03 GMT",
+      "summary": "[신년사] 홍지선 \"주택공급 전격전…부동산 투기엔 엄정 대응\" 더팩트",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yaHpEXy10eFExLW5HbmhraV91dnFfYnM0bGc4NFZmVEE5VEJEQ2hqVVM0ZUpyTmZTRzdDUG44WVdYMjM2UXYwU0tFN21CWE1hM1FPT1lLUmlrUdIBVEFVX3lxTE84aHVudDJfOWNwZUV5dF81MGV4LUowMlNjb1F1bU5iZ1lraXBXWmxDVTFlY01ONVU3dmxFdHF1SEw1MkhUOGxsNnplend2dEk4d3dYTw?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "6f5e26eed4",
+      "title": "국토부 \"주간 아파트값 통계, 전문가는 조정·국민은 공표 원해\"(종합)",
+      "source": "매일경제 마켓",
+      "published_at": "Thu, 31 Dec 2026 06:45:00 GMT",
+      "summary": "국토부 \"주간 아파트값 통계, 전문가는 조정·국민은 공표 원해\"(종합) 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zSmo0UEJLdWhtTEFQSWxEQ0wwYW1fUkNla1JfMWZCVEpya25ERlpWNHZhcUFad2k4LXBLTktsYUxPNFNRQ3EyNnhTYzRCMFY1LUE?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "407fbb713b",
+      "title": "홍지선, 주택공급·공공기관 이전 전격전.. 국토정책 대전환 > 뉴스",
+      "source": "지데일리",
+      "published_at": "Fri, 01 Jan 2027 00:41:00 GMT",
+      "summary": "홍지선, 주택공급·공공기관 이전 전격전.. 국토정책 대전환 > 뉴스 지데일리",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kbC0tb2tteE1oVFFaa1JVTlBrNWFBNjVPemRodkhHMXdJdk1LeVRremZqNk52b0VfLVBlVjRrdWdNRjRVSWJvWkd0VmVzOWNwd1Jsa1JVSld1TFlteFBuOGFra2FrcU9XdmtGUQ?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    }
+  ]
+}

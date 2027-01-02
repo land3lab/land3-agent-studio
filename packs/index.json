@@ -17,15 +17,23 @@
       "item_count": 20
     },
     "monthly": {
-      "pack_id": "monthly_2026-12",
+      "pack_id": "monthly_2027-01",
       "cycle": "monthly",
-      "label": "월간 시장 리포트 (2026년 12월)",
-      "file": "monthly_2026-12.json",
-      "collected_at": "2026-12-16T18:13:20+09:00",
+      "label": "월간 시장 리포트 (2027년 01월)",
+      "file": "monthly_2027-01.json",
+      "collected_at": "2027-01-02T11:42:01+09:00",
       "item_count": 25
     }
   },
   "packs": [
+    {
+      "pack_id": "monthly_2027-01",
+      "cycle": "monthly",
+      "label": "월간 시장 리포트 (2027년 01월)",
+      "file": "monthly_2027-01.json",
+      "collected_at": "2027-01-02T11:42:01+09:00",
+      "item_count": 25
+    },
     {
       "pack_id": "daily_2027-01-02",
       "cycle": "daily",
@@ -203,5 +211,5 @@
       "item_count": 25
     }
   ],
-  "updated_at": "2027-01-02T11:27:52+09:00"
+  "updated_at": "2027-01-02T11:42:02+09:00"
 }

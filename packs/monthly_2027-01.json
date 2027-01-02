@@ -1,0 +1,267 @@
+{
+  "pack_id": "monthly_2027-01",
+  "cycle": "monthly",
+  "label": "월간 시장 리포트 (2027년 01월)",
+  "collected_at": "2027-01-02T11:42:01+09:00",
+  "item_count": 25,
+  "hot_districts": [
+    [
+      "강남구",
+      1
+    ]
+  ],
+  "items": [
+    {
+      "id": "e06df9071e",
+      "title": "서울 전역·경기 12곳 토지거래허가구역 지정 6개월 연장",
+      "source": "대한민국 정책브리핑",
+      "published_at": "Fri, 18 Dec 2026 13:59:43 GMT",
+      "summary": "서울 전역·경기 12곳 토지거래허가구역 지정 6개월 연장 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04LWhKUHpucnZ1U3FVMUFod1BtODhSemNzV1lubzE0Z0JCREFId1VRV3d2T05xa2NRNnpaSWV5NlNUbnBzQWR5UjRQUmJqRXdmTGpIU3ptZ0xIQ1pSOGNkTFVGaEU5bk04LTVyTw?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "6f5e26eed4",
+      "title": "국토부 \"주간 아파트값 통계, 전문가는 조정·국민은 공표 원해\"(종합)",
+      "source": "매일경제 마켓",
+      "published_at": "Thu, 31 Dec 2026 06:45:00 GMT",
+      "summary": "국토부 \"주간 아파트값 통계, 전문가는 조정·국민은 공표 원해\"(종합) 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zSmo0UEJLdWhtTEFQSWxEQ0wwYW1fUkNla1JfMWZCVEpya25ERlpWNHZhcUFad2k4LXBLTktsYUxPNFNRQ3EyNnhTYzRCMFY1LUE?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "ee53ffb7df",
+      "title": "한국부동산원, 국토부 공직복무관리 평가 우수기관 선정",
+      "source": "매일일보",
+      "published_at": "Wed, 30 Dec 2026 07:02:00 GMT",
+      "summary": "한국부동산원, 국토부 공직복무관리 평가 우수기관 선정 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DOHMtQm9YSUNVV0diU1F5UkhQekJuQy1ndFpLbGRKNk5yazVzOFBwdUJiMVBvQmYzX1plWnhHcERDZENxQjdWUUlqZ2xFWjhBQnNmZHNKNm10THQ1OFdiakJ1ZW0?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "276a178251",
+      "title": "\"은퇴 후에도 강남 살 줄 알았는데…\" 결국 집 내놓는 사연 [시장톡]",
+      "source": "한국경제",
+      "published_at": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "summary": "\"은퇴 후에도 강남 살 줄 알았는데…\" 결국 집 내놓는 사연 [시장톡] 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5UGZWOVdRb1U3ai1zR2g0a2ZNckRwc0psYnVjSG95T3JYYUpiOG5OaVNPZjBmVDBVMGNWMTVIbUNXMUR5S2Ryd1drQ1pWUDdnVFJNZEpTZ1dnQQ?oc=5",
+      "districts": [
+        "강남구"
+      ],
+      "category": "정책·세금"
+    },
+    {
+      "id": "6b3f6a340e",
+      "title": "서울 전역·경기 12곳 토지거래허가구역 6개월 연장…수도권 부동산 규제 유지",
+      "source": "https://www.thedailyeconomy.kr/",
+      "published_at": "Mon, 21 Dec 2026 06:15:31 GMT",
+      "summary": "서울 전역·경기 12곳 토지거래허가구역 6개월 연장…수도권 부동산 규제 유지 https://www.thedailyeconomy.kr/",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCdFlmdmtnWWxoWUZjQVZlbVp6ZGlFRE90bVJoNTlkRl9HMk16OTliY1pRMUNwcm9lcWJrTEZONVhheEhZOGluRVZOT3VZdlo2RHZHUW9ZXzQzOVUxNk81aDNJZUdseUJhN1IzWm55My0?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "9c3fed47e6",
+      "title": "서울·경기 12곳 토허구역 1년 연장 유력…전월세 불안 우려",
+      "source": "산경투데이",
+      "published_at": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "summary": "서울·경기 12곳 토허구역 1년 연장 유력…전월세 불안 우려 산경투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UajNoN1RlUWFlOGlqN1MwTHA3VFZJVHhucHlXbzZQNkhEU2tuaHdfdkhUbzd1QkhQbnJOc1hqVktkSVVRenZ4OXY0VzJIdXFoUnl0aEtfNnBfalZza05YdDFKdjl6UGRtb2I3Z0tKT2zSAXRBVV95cUxOWU1pdEc3TGJFNmw0NEtmbFZpLUdqY0JHaU1pUGhsWTRVODJ6ajkwX0lTYUEtWE5zQ1U2M1UySldsM1FhcTh0Q1NidUg2MWtXQkVROUNuQk5wUFY5VG9ialFmb19pNnhoN0JiMzc5YkVjTTdUOQ?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "46fc3d5f5f",
+      "title": "한국부동산원, 국토부 공직복무관리 평가 우수기관에 선정",
+      "source": "비즈트리뷴",
+      "published_at": "Thu, 31 Dec 2026 07:10:00 GMT",
+      "summary": "한국부동산원, 국토부 공직복무관리 평가 우수기관에 선정 비즈트리뷴",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fLTJ1ZHQ5R3kxUk9ONGpzb2hRY28tTUZpQlNUOXJkaW1acU5HZG9WTjc4M0tNbFBvTlIyMlJfakxaOUl6Y1ptS2ZyRzJQemUzMkNqdDExYUdjallGREI4dzd4MGktdlgtT25BWV80bDQ?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "8352bf9175",
+      "title": "부동산원, 국토부 공공기관 공직 업무 평가 '우수 기관'",
+      "source": "신아일보",
+      "published_at": "Wed, 30 Dec 2026 07:03:07 GMT",
+      "summary": "부동산원, 국토부 공공기관 공직 업무 평가 '우수 기관' 신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6T0RqdVFhWHNOQjlOQWh2SmRMcUU2Xzc5bktmOExfQ2t1ckNmaVNHb2hGRWsxS0xPWl9Yd1JNekxXUTVvLVpTcDNqanFrMEpFdnhpZlg4ZWJDd3VMRWpJQ0tNMXlUV0RneVpkQTlsNmY?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "8e903ac0e3",
+      "title": "[인사] 국토교통부",
+      "source": "뉴스핌",
+      "published_at": "Fri, 01 Jan 2027 01:39:00 GMT",
+      "summary": "[인사] 국토교통부 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XOGVlcm5jeHR2T3VYeXZLNmUzcHF2M04zQUlMZDZrb0xNYjVXbFpCbnlPbUFURGphckdWX1dTWnlad2JMdnRzVGtxeFZheGhmNW1mT0ZkZWVPdXVT?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "fbb525e477",
+      "title": "수도권 부동산 규제 그대로…서울 전역·경기 12곳 토허구역 6개월 연장",
+      "source": "시사저널",
+      "published_at": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "summary": "수도권 부동산 규제 그대로…서울 전역·경기 12곳 토허구역 6개월 연장 시사저널",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTSm53Z0xEeHJ4N19MeWN3RGUwaFJmbmI5c01iQXpnUnczYlhZT08wRDd1M0VFeE9GOE9fVDdDWFE3V3dxR0xGcTFMVGVPS1VXcTl1RjROUGh3QTRoRVA5dEtQaTAzaEdSQ3FUR1hqQdIBc0FVX3lxTE1mWkhOMVpnU2lRUWJGNTBoZGVWNEtpMXdxbWhHazRhTExQenlQRTJZVkNqV0VndHI3Sl8yTmV4dzdqUHl1eTNBQXRoWnRxNVVQbzlrSl9iNVdaREVNX1FIaC1mbkoyaGpZNkJKY1gyLXRId1E?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "f7700a06b0",
+      "title": "\"집 기다리는 시간 하루라도 줄인다\"…이성훈 LH 사장, 정책통에서 주택 공급 사령탑으로 [CEO 탐구생활]",
+      "source": "이투데이",
+      "published_at": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "summary": "\"집 기다리는 시간 하루라도 줄인다\"…이성훈 LH 사장, 정책통에서 주택 공급 사령탑으로 [CEO 탐구생활] 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sdFB2YTdhSS1vVDdYN29hSjBjb19BWm1nN1lSRWI0Q3h2aHRKZEptSklRaXpJMnBwZmVQRnhlNFRqRjg0bERPVG5kc0lFbGVNNkl5Zw?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "544ff6868d",
+      "title": "5년 새 드론 불법비행 1천667건 적발…2㎏이하 소형 드론 80%",
+      "source": "연합뉴스",
+      "published_at": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "summary": "5년 새 드론 불법비행 1천667건 적발…2㎏이하 소형 드론 80% 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fYVk2ZU9GMGZqQWV0NFZNTjZlaENrZmNPbU5nSlJ5N0NadlpnMVUtb0xFVmlTMVprcmxORnVfdEh6S1d0b0ZoTVNpeUpjLTk3aWNhVUM2RWk1T0XSAWBBVV95cUxQN2IyWlZvM09PUWNLd0NRaWNnM0J5R3R6YXY3WjFueE5kbUdHZ1Fzb1NzM0drblE5azByTklBa1NUN3Ryb2JGSFdzeExNX2UyVVFDSVhETm5xYlpiYzhhMWs?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "d6a2e43933",
+      "title": "“2027년은 건설 AI 도입 원년” “설계-시공-유지관리 전 주기 활용”",
+      "source": "동아일보",
+      "published_at": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "summary": "“2027년은 건설 AI 도입 원년” “설계-시공-유지관리 전 주기 활용” 동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SVXR6TmZHeTFkeTJFd3NzQngwcWRUejliTnVqMW5lV01JTmNTOXdGaFBPZmZLbjA1R3R2VE03T1pvVTBjVnROTWFJMktJck9fWVk4eDcwQlFlakl4ZnN1d1dNTGJBOGpqb1MzcVEzSVhHZFItRXfSAWZBVV95cUxOME0yVzU3VkxaRFFyVG41VUlmdXM0ZVdBRnJneTZxUTkwYXBoc0MxZ01iX0hqZEQxT0d4bXVWY1pDMTJKUFlrR0YwOGZmVXFlRUNpVHZDdmdYUkNVTmV0VFR5YmJ4RHc?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "4560092561",
+      "title": "토지대장·지적도 한 장으로 통합…내년 3월부터 발급",
+      "source": "대한민국 정책브리핑",
+      "published_at": "Wed, 09 Dec 2026 07:57:33 GMT",
+      "summary": "토지대장·지적도 한 장으로 통합…내년 3월부터 발급 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9scEFLdXlBVm5LX3pSMUJCVmVROEVIUWhrR1pBUVFQcFlQUm1teXBFOFZQVGs1eDFVZXV0c21pY1QtdVhIVmJoZkpQSExwUGM5MjZqMXpKZ1ZWcHhlTm13MGhMdTd5ejZiU2pSbw?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "004135d568",
+      "title": "집값 잡으려 갭투자 막았는데…세입자들까지 '속앓이' [시장톡]",
+      "source": "한국경제",
+      "published_at": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "summary": "집값 잡으려 갭투자 막았는데…세입자들까지 '속앓이' [시장톡] 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IU0FOWDQzZXZwRHdtSUdpWWxQZlAyb3l4QUxLdXFoX3AzTnl0V2JXTUp3SVNuTjlsQ3YyZmJ3U3RVelE0MzVwLVl6NzJybzMxU05kVVQwaDQxdw?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "54212d0d9c",
+      "title": "서울 아파트 매매가격 5주 연속 하락…전세 보합",
+      "source": "연합뉴스TV",
+      "published_at": "Thu, 31 Dec 2026 23:55:00 GMT",
+      "summary": "서울 아파트 매매가격 5주 연속 하락…전세 보합 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNUjVpZnFyNzZIRW5ibWhWeEJiNGN0TWVYRE1maUcxbzZ5R2RrM19ZNm1kRWVpbC1aaGtOZ085aVVBNWRKcE5NQlhUQXhXZU1FR2EwTzNDd3VmVkR3TzRTWG1UeVlxamM?oc=5",
+      "districts": [],
+      "category": "시장·임대차"
+    },
+    {
+      "id": "5324daf9dc",
+      "title": "서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합)",
+      "source": "연합뉴스",
+      "published_at": "Thu, 31 Dec 2026 10:01:13 GMT",
+      "summary": "서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합) 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aelcydUVBcVlsVDdDUFVhaXJEeW82ZXk5Y1Uwem1QbTlpNVdic09Lc2x3MXN2WmMxeElBVU9OcEZmN25vclRYMnN6UUlUbThWRlhlclludWJKNjTSAWBBVV95cUxPY3RTX2hZcURFeVRkVG9INTY0WmxLT05RTGRzYS13akswSUVtc19CQUdMRWNsTUYyNVVJQWxqSkRLTUlyOGdKTHgtd0lTQnpvZ3E3ODJqOTBuVjNEWTlHUmY?oc=5",
+      "districts": [],
+      "category": "시장·임대차"
+    },
+    {
+      "id": "194508292e",
+      "title": "서울 아파트 매매 한 달 새 27% 급감…전세 거래는 1년 새 40% 줄어",
+      "source": "에너지경제신문",
+      "published_at": "Tue, 22 Dec 2026 05:35:37 GMT",
+      "summary": "서울 아파트 매매 한 달 새 27% 급감…전세 거래는 1년 새 40% 줄어 에너지경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0WVdLaTdEMWpRLWlQV2ZnSmxXemlpRnA4MEgzUnREdW1mcHJ0LTV5SHNZN0dzRlhWYXd4WkhHaXlUVTdDUTZmMjRQRW13UTlCeTNtdkVpTjdaSEk?oc=5",
+      "districts": [],
+      "category": "시장·임대차"
+    },
+    {
+      "id": "8338bbc2a3",
+      "title": "매매도 전세도 월세도 줄었다…서울 아파트 거래 ‘뚝’",
+      "source": "매일경제",
+      "published_at": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "summary": "매매도 전세도 월세도 줄었다…서울 아파트 거래 ‘뚝’ 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qQXZPR1hVWFBZR3Rybjg2bWUyc21LTHJ4ckN5NWkyRnRMQ2l2RFVVTmtVS1RkRFdtRUdkbmNyRGdqX2x5akZxcnpaUVpWbHR4TTNWag?oc=5",
+      "districts": [],
+      "category": "시장·임대차"
+    },
+    {
+      "id": "17e6b099f4",
+      "title": "“같은 서울 아파트 전세인데”···신규·갱신 보증금 격차 56% 확대",
+      "source": "시사저널e",
+      "published_at": "Tue, 29 Dec 2026 08:19:37 GMT",
+      "summary": "“같은 서울 아파트 전세인데”···신규·갱신 보증금 격차 56% 확대 시사저널e",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QR1FNclNIbWRZdnFUZXgzS3RYZ2ZmLU05X1dNQnY3cWdHaXpCcnJFblhVQWNOLTRObnVtWnJSZk9EY0FCS2pHODdScGJ2eWJsbnRmM1R0UUZsOVhBZXBnU05xVWRtM1NJcUt5LWVoNEI4Z9IBdkFVX3lxTFBRNEFEMEdoaGJET1NoQjE1aVlVZ1E0TDQzT0duMDh3UVNUcWxvdjM2cWgtZ3dBY3ViWlpVOTlmUTVfVnpzaWktTHpKa0FrTG52WFRyMUNmeU5KaE1UWFVSb2xIeFVMUnhvdVFZQThYNkc5aDl5aGc?oc=5",
+      "districts": [],
+      "category": "시장·임대차"
+    },
+    {
+      "id": "b493d784e9",
+      "title": "서울 아파트값 4주째 하락…전세는 98주 연속 상승",
+      "source": "조선일보",
+      "published_at": "Thu, 24 Dec 2026 08:00:00 GMT",
+      "summary": "서울 아파트값 4주째 하락…전세는 98주 연속 상승 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3dGT1ljRE1kTC1kVjVsNXdoTnVubnBNaW1fMVRuWEFJN05MNDN0Z2pDVjhZYVNiUUlOQ1hWZ1JBOWM0X2I5TXE5V1lvbVR2RWx6RWR3Q3VTOFhjeDZ3WEJ6d2pJemJzdjRzU3Z3OTZJLUNSNmd6VkdKa1FnTHRfUU1fNzUxZnY5?oc=5",
+      "districts": [],
+      "category": "시장·임대차"
+    },
+    {
+      "id": "210beeaf8f",
+      "title": "서울 아파트값 5주째 하락…전세가격도 보합 전환",
+      "source": "코리아리포트",
+      "published_at": "Thu, 31 Dec 2026 07:21:11 GMT",
+      "summary": "서울 아파트값 5주째 하락…전세가격도 보합 전환 코리아리포트",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0N0hiQjdwYUJzdWl5bmNJT1FRemtyb0VaQ2U1bkxCaXB1b2lyZUx3MXV6OFZKUnhqS1Y5d2ZNdFhwR3NqTEhWcWxUUG5ocVlvQzhqQVA2OUZ6alF5ZmZ2S2xxQURzMTluQ1BYNWFiSnI?oc=5",
+      "districts": [],
+      "category": "시장·임대차"
+    },
+    {
+      "id": "a8652f2ba4",
+      "title": "11월 서울 아파트 실거래, 매매·전월세 '동반 감소'",
+      "source": "한국경제",
+      "published_at": "Tue, 22 Dec 2026 08:31:07 GMT",
+      "summary": "11월 서울 아파트 실거래, 매매·전월세 '동반 감소' 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMZDV5eV9Cb1UyUFFtZ1REQkRpQ21PaF9ua3VhNkdpM3B3bkJsZEcxS3pEaUtOY2w5aW9HVmE3VXc0RV9JUzlFQTFjcXpHWlpaalBBaU9WZV9jQQ?oc=5",
+      "districts": [],
+      "category": "시장·임대차"
+    },
+    {
+      "id": "97a5cb996e",
+      "title": "서울 집값 상승폭 3분의 1로 줄었다… 12월 아파트 시장에 무슨 일이?",
+      "source": "KB Think",
+      "published_at": "Tue, 29 Dec 2026 00:14:00 GMT",
+      "summary": "서울 집값 상승폭 3분의 1로 줄었다… 12월 아파트 시장에 무슨 일이? KB Think",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03SDRiT1dMdGxmckVKb2s0Qk8wUkhkYm9FS0tVRmtqa2xoTHZTV2lxX25naVVPZDFxVXFuN1R2ME90d2ZmU0JNaTRhNjJBWVRWNXpNWmpWZnpvZGtl?oc=5",
+      "districts": [],
+      "category": "시장·임대차"
+    },
+    {
+      "id": "fb05fb25e4",
+      "title": "서울 아파트 매매·전세 동반 약세…집값 조정 본격화",
+      "source": "www.ebn.co.kr",
+      "published_at": "Thu, 31 Dec 2026 10:33:06 GMT",
+      "summary": "서울 아파트 매매·전세 동반 약세…집값 조정 본격화 www.ebn.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnMWpRTmtnUU9kejhFc1hOVlNXTnRIdWhWQ3JFTzY2M2YwMDJuMmpuaEFTSFVOMUhWcHJzSjY3Z1ZrVjNocXpuSGJxZlhPc3B6TG5QQXVaaHdwNXdLejRCR2ttR2xDNXBz?oc=5",
+      "districts": [],
+      "category": "시장·임대차"
+    }
+  ]
+}

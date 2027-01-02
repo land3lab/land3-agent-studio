@@ -1,0 +1,137 @@
+{
+  "pack_id": "daily_2027-01-02",
+  "cycle": "daily",
+  "label": "일간 부동산 브리핑 (2027.01.02)",
+  "collected_at": "2027-01-02T11:27:50+09:00",
+  "item_count": 12,
+  "hot_districts": [
+    [
+      "강남구",
+      1
+    ]
+  ],
+  "items": [
+    {
+      "id": "ab58aaa902",
+      "title": "천정부지로 뛰는 재건축 비용 … 강남 은마, 가구당 9억 필요",
+      "source": "매일경제",
+      "published_at": "Fri, 01 Jan 2027 08:33:25 GMT",
+      "summary": "천정부지로 뛰는 재건축 비용 … 강남 은마, 가구당 9억 필요 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81bUMycUl2OGcxX3VHRWRHYzV0ZGVnbnRTMTlWQmFhNmxsVkpJN1BWWThRUFhyN05zX0VQN2h5V19ZV2liN2k1U1NWVVVMZUtYTlozZmJBcWY?oc=5",
+      "districts": [
+        "강남구"
+      ],
+      "category": "정비사업"
+    },
+    {
+      "id": "0e46b0703d",
+      "title": "서울 전셋값 100주째 상승… 재건축 이사철 분산한다",
+      "source": "매일일보",
+      "published_at": "Thu, 31 Dec 2026 11:00:00 GMT",
+      "summary": "서울 전셋값 100주째 상승… 재건축 이사철 분산한다 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MUjFrN182a05LTU5aMmNCUzZzM0dKUUdaRkdrbTNvSTZjR09ZYTNuX3hORUVjc0pCcG5lUFdZX2RCdTNyb2c0OWJHMnQ3S1V4WVpyMkpWT3hNZzQ4Y3I0Nm0teS0?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "3b7270a8dc",
+      "title": "가락프라자 재건축, 사업시행계획 변경인가…전용 84㎡ 486세대 공급",
+      "source": "디벨로퍼뉴스",
+      "published_at": "Fri, 01 Jan 2027 05:42:17 GMT",
+      "summary": "가락프라자 재건축, 사업시행계획 변경인가…전용 84㎡ 486세대 공급 디벨로퍼뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wcFYyYW9QRkdnSlJXUUszZTlTWFRqR1phTUlOeWZQZ09jY0ZkMzJEdldKeXlTUHlGamFsemo5TzIyRUZkcGR4Z2RZR0dWVDAxWFZkQUp5bkJibUQxSDJaUExvSDI2clE4?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "76514af84c",
+      "title": "새해 첫달 청약, 과천주공 재건축 등 전국 9329가구",
+      "source": "비즈워치",
+      "published_at": "Thu, 31 Dec 2026 22:37:03 GMT",
+      "summary": "새해 첫달 청약, 과천주공 재건축 등 전국 9329가구 비즈워치",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3UmVfbk1UMzhoYWFNZHJuQW1rY19vdHJMTTUzeGJrTUd5TTZmM09vNFRUYmg4QXRHZGhHbUwxS3Y4OHBraE1XOWRfaHVHZGdzS3dVM1prZzB3NjZBM3N3bGlBa3d1MmMzS3VNQUg4dUQ?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "ee87c4430a",
+      "title": "[간추린 경제] 1. 재건축 부담금 '2억' 2. 서울 아파트 전셋값 보합‥매매가 5주째 하락",
+      "source": "MBC 뉴스",
+      "published_at": "Thu, 31 Dec 2026 08:02:01 GMT",
+      "summary": "[간추린 경제] 1. 재건축 부담금 '2억' 2. 서울 아파트 전셋값 보합‥매매가 5주째 하락 MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10MThZMTRnak52UWVWU2FKd01YMlN1NDN1Zk9hUF9YWElxSFpPYnJRU3E1V2w5b1RWVlgwZkRKNXQyc1ppUHZOR19VR1FRTmNuYVJkakZMd2JmbnRSNzBrMVZheExNcnZNOE1uQU90S1dFR3Z0U3NzZEdR0gF6QVVfeXFMUExXR2NnR1hEWUNRZHlaTDdMNlZmMVhRSzI4VWUtQlNlZ1oya2xMSVg3aEdLQW5QU0pNb0xDYTFEX2ZDbl9wUVNhMGNXYzlyZUZJZ0c5ZllZWTlHRnlCalVVRnl6UlhhaUZWbU1uMEtJTkV3dzR4Zmk0cmc?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "f33944b283",
+      "title": "전농8구역, 재개발 사업시행인가",
+      "source": "한국주택경제신문",
+      "published_at": "Thu, 31 Dec 2026 04:22:53 GMT",
+      "summary": "전농8구역, 재개발 사업시행인가 한국주택경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBESFRkc2h1dV92X2xtUTNaeWRuQnBDd3RueTdLQ0ZnbWMyZ1pMc0lBc2lwa0U5ZTJ2ZmwxVHZiTWFaclNWM2tnZXZncjNXVHVLNW1iZDhfMUdzbHE3RzdhUVJsQVZiTmgz?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "04115ea999",
+      "title": "서울 아파트값 5주 연속 내리막…관망세 속 재건축 단지 하락 주도",
+      "source": "파이낸셜뉴스",
+      "published_at": "Thu, 31 Dec 2026 05:00:00 GMT",
+      "summary": "서울 아파트값 5주 연속 내리막…관망세 속 재건축 단지 하락 주도 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JeGRwd2pscm9NZkswOU14anBJYmVubmV1YlYyOUJjYlFSeC12aUhyWDVlXzFfNVl2TVNZMTZxMElnR3A1UXhhX05McC0xMmNMbGpRUEl2WDBGZw?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "edad5b089b",
+      "title": "[신년기획 / 건설업 현주소①] 목동·잠실·분당 재건축 본격화···공사비·분담금이 변수",
+      "source": "서울파이낸스",
+      "published_at": "Fri, 01 Jan 2027 00:30:00 GMT",
+      "summary": "[신년기획 / 건설업 현주소①] 목동·잠실·분당 재건축 본격화···공사비·분담금이 변수 서울파이낸스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CNUJ5aUxtNXZERUNrY3h1VjM5ZkxhdDAtV3lHUWZoLXRkc2lqTzlvMWMtWjlFd29VTUdibXY2TVF5YnRiV2xkckZVSjNNMXo1R3B4cnJpVVpsV2hycWNMRmhBcUFpZVh1bFE?oc=5",
+      "districts": [],
+      "category": "정비사업"
+    },
+    {
+      "id": "3d79c38e16",
+      "title": "[국토부 현안] 공공기관 2차 지방이전,",
+      "source": "국토교통신문",
+      "published_at": "Sat, 02 Jan 2027 01:00:36 GMT",
+      "summary": "[국토부 현안] 공공기관 2차 지방이전, 국토교통신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PSjF4dElfczhZRDV3SnIxeUFTX0NEaFEyZmlnY1NQYW02WlVzTlpMRXpNU2JCbmdQNFRKeWZwdjZqSEJRY0tHckFORDgtbkZaOUZ4T0VqZ2lBSkxpWFZSRURpc3FQV1k?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "a9d0a19377",
+      "title": "[신년사] 홍지선 국토부 장관 “공공·민간 공급역량 총동원… 주택공급 전격전”",
+      "source": "국토일보",
+      "published_at": "Fri, 01 Jan 2027 13:55:01 GMT",
+      "summary": "[신년사] 홍지선 국토부 장관 “공공·민간 공급역량 총동원… 주택공급 전격전” 국토일보",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3bDF2TUVxaWpELUY3QVlVTWhjTnRVc3VGTmQ2eVpmaEgxYUJ2a2czbFhUODBqTWMzOENwMEk3WkpTekQzSnpLRG1JVlQ4eWRDVmthWm11ai1yQmRQMmNzdG1wNA?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "3e7c935c3e",
+      "title": "홍지선 국토장관 “올해 주택공급 전격전…입주까지 챙긴다”",
+      "source": "아시아투데이",
+      "published_at": "Fri, 01 Jan 2027 05:28:05 GMT",
+      "summary": "홍지선 국토장관 “올해 주택공급 전격전…입주까지 챙긴다” 아시아투데이",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XRjdDUUVQU3AxbDJpbWRxZDFRZDA3d1JPQ0RMTTNUYy0xYWE4V0FFb0dUVzJhYW9fVUZ6YmlvOGg1aWEyVUN6dHRITUt4Z1ViVlZzZVljYlEyT3diejhvaEtiN3FEdUNfT3FVaF9R?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    },
+    {
+      "id": "3df362667a",
+      "title": "[신년사] 홍지선 국토장관 \"공공·민간 주택공급 역량 총동원...양극화 완화 주력\"",
+      "source": "조세금융신문",
+      "published_at": "Fri, 01 Jan 2027 08:50:29 GMT",
+      "summary": "[신년사] 홍지선 국토장관 \"공공·민간 주택공급 역량 총동원...양극화 완화 주력\" 조세금융신문",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85b0dvNHVxUkh4X2Z3eGwzZllFYXJwZGtna0FWZWdBdVMxNjN5VXRjX0pfZjNqdXhkR0daV1pOWGRjc1UxM1JqNjU3R3pOY0ZNcFFGWXROa1RrM1dQdXRnSA?oc=5",
+      "districts": [],
+      "category": "정책·세금"
+    }
+  ]
+}
